@@ -1,0 +1,23 @@
+Form ID,Item ID,Label,STS short name,STS SeqNo,Match,Note
+DM,BRTHDAT,Date of birth,DOB,65,same,
+DM,DMAGE,Age at surgery,Age,70,same,
+DM,SEX,Sex,Gender,75,related,"same concept, STS uses numeric codes"
+PREOP,ADMDAT,Date of index admission,AdmitDt,305,same,
+PREOP,HEIGHT,Height,HeightCm,330,same,
+PREOP,WEIGHT,Weight,WeightKg,335,same,
+PREOP,CREAT,Last serum creatinine before surgery,CreatLst,605,same,
+PREOP,DIALYS,On dialysis before surgery,Dialysis,375,same,
+PREOP,DIABETES,Diabetes,Diabetes,360,related,"STS splits presence (Diabetes) and control (DiabCtrl, seq 365)"
+PREOP,PRVCSURG,Previous cardiac surgery,PrCVInt,665,related,"STS counts any prior cardiovascular intervention, PCI included"
+PREOP,NYHA,NYHA class,ClassNYH,915,same,
+PREOP,LVEF,Left ventricular ejection fraction,HDEF,1545,same,
+PREOP,RECMI,Myocardial infarction within 90 days,MIWhen,890,related,STS records timing bands after PrevMI (seq 885)
+PREOP,URGENCY,Urgency,Status,1975,related,STS wording and salvage definition differ slightly
+INTRAOP,SURGDAT,Date of surgery,SurgDt,310,same,
+INTRAOP,CPBTIME,Bypass time,PerfusTm,2400,same,
+INTRAOP,XCLAMP,Aortic cross-clamp time,XClampTm,2435,same,
+POSTOP,DSCHDAT,Hospital discharge date,DischDt,7006,same,
+POSTOP,DSCHSTAT,Status at discharge,DischMortStat,7007,same,
+POSTOP,NEWRRT,New dialysis after surgery,CRenDial,,related,STS post-op dialysis requirement
+FU30,MORT30,Status at 30 days after surgery,Mt30Stat,7001,same,
+FU30,READM30,Readmitted within 30 days,Readmit,7140,related,check the STS readmission window definition

@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:xlink="http://www.w3.org/1999/xlink" FileType="Snapshot" FileOID="F.R01.1.1" CreationDateTime="2026-12-13T09:00:00" ODMVersion="1.3.2" Description="R-01 Acute kidney injury after cardiac surgery with bypass (fictional, synthetic)">
+<Study OID="ST.R01">
+<GlobalVariables><StudyName>R-01 Acute kidney injury after cardiac surgery with bypass</StudyName><StudyDescription>Chart review of adult cardiac operations with bypass, 2019 to 2024. One event per patient: the index admission.</StudyDescription><ProtocolName>R01</ProtocolName></GlobalVariables>
+<BasicDefinitions>
+<MeasurementUnit OID="MU.1" Name="years"><Symbol><TranslatedText xml:lang="en">years</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.2" Name="cm"><Symbol><TranslatedText xml:lang="en">cm</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.3" Name="kg"><Symbol><TranslatedText xml:lang="en">kg</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.4" Name="kg/m2"><Symbol><TranslatedText xml:lang="en">kg/m2</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.5" Name="mg/dL"><Symbol><TranslatedText xml:lang="en">mg/dL</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.6" Name="mL/min"><Symbol><TranslatedText xml:lang="en">mL/min</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.7" Name="%"><Symbol><TranslatedText xml:lang="en">%</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.8" Name="mmHg"><Symbol><TranslatedText xml:lang="en">mmHg</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.9" Name="anastomoses"><Symbol><TranslatedText xml:lang="en">anastomoses</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.10" Name="min"><Symbol><TranslatedText xml:lang="en">min</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.11" Name="°C"><Symbol><TranslatedText xml:lang="en">°C</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.12" Name="units"><Symbol><TranslatedText xml:lang="en">units</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.13" Name="hours"><Symbol><TranslatedText xml:lang="en">hours</TranslatedText></Symbol></MeasurementUnit>
+<MeasurementUnit OID="MU.14" Name="days"><Symbol><TranslatedText xml:lang="en">days</TranslatedText></Symbol></MeasurementUnit>
+</BasicDefinitions>
+<MetaDataVersion OID="MDV.R01.1.1" Name="Design version 1.1" Description="Assembled from library version 1.0">
+<Protocol>
+<StudyEventRef StudyEventOID="SE.ADM" OrderNumber="1" Mandatory="Yes"/>
+</Protocol>
+<StudyEventDef OID="SE.ADM" Name="Index admission (chart review)" Repeating="No" Type="Scheduled">
+<FormRef FormOID="F.DM" OrderNumber="1" Mandatory="Yes"/>
+<FormRef FormOID="F.PREOP" OrderNumber="2" Mandatory="Yes"/>
+<FormRef FormOID="F.INTRAOP" OrderNumber="3" Mandatory="Yes"/>
+<FormRef FormOID="F.POSTOP" OrderNumber="4" Mandatory="Yes"/>
+<FormRef FormOID="F.FU30" OrderNumber="5" Mandatory="Yes"/>
+</StudyEventDef>
+<FormDef OID="F.DM" Name="Demographics" Repeating="No"><ItemGroupRef ItemGroupOID="IG.DM.DMG" Mandatory="Yes"/></FormDef>
+<FormDef OID="F.PREOP" Name="Pre-Op Risk Factors" Repeating="No"><ItemGroupRef ItemGroupOID="IG.PREOP.PREOPG" Mandatory="Yes"/></FormDef>
+<FormDef OID="F.INTRAOP" Name="Intra-Op Metrics" Repeating="No"><ItemGroupRef ItemGroupOID="IG.INTRAOP.INTRAOPG" Mandatory="Yes"/></FormDef>
+<FormDef OID="F.POSTOP" Name="Post-Op Outcomes" Repeating="No"><ItemGroupRef ItemGroupOID="IG.POSTOP.POSTOPG" Mandatory="Yes"/></FormDef>
+<FormDef OID="F.FU30" Name="30-Day Status" Repeating="No"><ItemGroupRef ItemGroupOID="IG.FU30.FU30G" Mandatory="Yes"/></FormDef>
+<ItemGroupDef OID="IG.DM.DMG" Name="DMG" Repeating="No" SASDatasetName="DM" Domain="DM">
+<ItemRef ItemOID="IT.DM.DMAGE" OrderNumber="1" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.DM.SEX" OrderNumber="2" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.DM.ETHNIC" OrderNumber="3" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.DM.RACE" OrderNumber="4" Mandatory="Yes"/>
+</ItemGroupDef>
+<ItemGroupDef OID="IG.PREOP.PREOPG" Name="PREOPG" Repeating="No" SASDatasetName="PREOP" Domain="MH">
+<ItemRef ItemOID="IT.PREOP.ADMDAT" OrderNumber="1" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.HEIGHT" OrderNumber="2" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.WEIGHT" OrderNumber="3" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.VSBMI" OrderNumber="4" Mandatory="No" MethodOID="MT.PREOP.VSBMI"/>
+<ItemRef ItemOID="IT.PREOP.CREAT" OrderNumber="5" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.CRCL" OrderNumber="6" Mandatory="No" MethodOID="MT.PREOP.CRCL"/>
+<ItemRef ItemOID="IT.PREOP.DIALYS" OrderNumber="7" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.DIABETES" OrderNumber="8" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.ECA" OrderNumber="9" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.POORMOB" OrderNumber="10" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.PRVCSURG" OrderNumber="11" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.CLD" OrderNumber="12" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.ACTENDO" OrderNumber="13" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.CRITPRE" OrderNumber="14" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.NYHA" OrderNumber="15" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.CCS4" OrderNumber="16" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.LVEF" OrderNumber="17" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.RECMI" OrderNumber="18" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.PASP" OrderNumber="19" Mandatory="No"/>
+<ItemRef ItemOID="IT.PREOP.PHTN" OrderNumber="20" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.URGENCY" OrderNumber="21" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.WEIGHTINT" OrderNumber="22" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.AORTA" OrderNumber="23" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.PREOP.ES2" OrderNumber="24" Mandatory="No" MethodOID="MT.PREOP.ES2"/>
+</ItemGroupDef>
+<ItemGroupDef OID="IG.INTRAOP.INTRAOPG" Name="INTRAOPG" Repeating="No" SASDatasetName="INTRAOP" Domain="PR">
+<ItemRef ItemOID="IT.INTRAOP.SURGDAT" OrderNumber="1" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.INTRAOP.PROC" OrderNumber="2" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.INTRAOP.NUMDIST" OrderNumber="3" Mandatory="No"/>
+<ItemRef ItemOID="IT.INTRAOP.CPB" OrderNumber="4" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.INTRAOP.CPBTIME" OrderNumber="5" Mandatory="Yes" CollectionExceptionConditionOID="CD.INTRAOP.CPBTIME"/>
+<ItemRef ItemOID="IT.INTRAOP.XCLAMP" OrderNumber="6" Mandatory="Yes" CollectionExceptionConditionOID="CD.INTRAOP.XCLAMP"/>
+<ItemRef ItemOID="IT.INTRAOP.CIRCARR" OrderNumber="7" Mandatory="Yes" CollectionExceptionConditionOID="CD.INTRAOP.CIRCARR"/>
+<ItemRef ItemOID="IT.INTRAOP.CIRCTIME" OrderNumber="8" Mandatory="Yes" CollectionExceptionConditionOID="CD.INTRAOP.CIRCTIME"/>
+<ItemRef ItemOID="IT.INTRAOP.LOWTEMP" OrderNumber="9" Mandatory="No"/>
+<ItemRef ItemOID="IT.INTRAOP.IABP" OrderNumber="10" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.INTRAOP.TXRBC" OrderNumber="11" Mandatory="No"/>
+<ItemRef ItemOID="IT.INTRAOP.TXPLT" OrderNumber="12" Mandatory="No"/>
+</ItemGroupDef>
+<ItemGroupDef OID="IG.POSTOP.POSTOPG" Name="POSTOPG" Repeating="No" SASDatasetName="POSTOP" Domain="CE">
+<ItemRef ItemOID="IT.POSTOP.DSCHDAT" OrderNumber="1" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.DSCHSTAT" OrderNumber="2" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.DTHDAT" OrderNumber="3" Mandatory="Yes" CollectionExceptionConditionOID="CD.POSTOP.DTHDAT"/>
+<ItemRef ItemOID="IT.POSTOP.AKISTG" OrderNumber="4" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.NEWRRT" OrderNumber="5" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.STROKE" OrderNumber="6" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.REOPBLD" OrderNumber="7" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.NEWAF" OrderNumber="8" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.DSWI" OrderNumber="9" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.VENTHRS" OrderNumber="10" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.POSTOP.ICUHRS" OrderNumber="11" Mandatory="No"/>
+<ItemRef ItemOID="IT.POSTOP.LOSPO" OrderNumber="12" Mandatory="No" MethodOID="MT.POSTOP.LOSPO"/>
+</ItemGroupDef>
+<ItemGroupDef OID="IG.FU30.FU30G" Name="FU30G" Repeating="No" SASDatasetName="FU30" Domain="DS">
+<ItemRef ItemOID="IT.FU30.MORT30" OrderNumber="1" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.FU30.READM30" OrderNumber="2" Mandatory="Yes"/>
+<ItemRef ItemOID="IT.FU30.FUDAT" OrderNumber="3" Mandatory="Yes"/>
+</ItemGroupDef>
+<ItemDef OID="IT.DM.DMAGE" Name="DMAGE" DataType="float" Length="8" SignificantDigits="0" SDSVarName="AGE">
+<Question><TranslatedText xml:lang="en">Age at surgery</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.1"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>18</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Age at surgery is below 18 years</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>110</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Age at surgery is above 110 years</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="Viedoc Output Field ID" Name="AGE"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="Age"/>
+</ItemDef>
+<ItemDef OID="IT.DM.SEX" Name="SEX" DataType="text" Length="8" SDSVarName="SEX">
+<Question><TranslatedText xml:lang="en">Sex</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.SEX"/>
+<Alias Context="STS ACSD v4.20.1 (related)" Name="Gender"/>
+</ItemDef>
+<ItemDef OID="IT.DM.ETHNIC" Name="ETHNIC" DataType="text" Length="8" SDSVarName="ETHNIC">
+<Question><TranslatedText xml:lang="en">Ethnicity</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.ETHNIC"/>
+</ItemDef>
+<ItemDef OID="IT.DM.RACE" Name="RACE" DataType="text" Length="8" SDSVarName="RACE">
+<Question><TranslatedText xml:lang="en">Race (tick all that apply)</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.RACE"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.ADMDAT" Name="ADMDAT" DataType="date">
+<Question><TranslatedText xml:lang="en">Date of index admission</TranslatedText></Question>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check ADM_LE_SURG)">ADMDAT == null || ADM.INTRAOP.SURGDAT == null || (+ADMDAT &lt;= +ADM.INTRAOP.SURGDAT)</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">Admission date is after the date of surgery.</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="AdmitDt"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.HEIGHT" Name="HEIGHT" DataType="float" Length="8" SignificantDigits="0" SDSVarName="VSORRES">
+<Question><TranslatedText xml:lang="en">Height</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.2"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>120</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Height is below 120 cm</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>220</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Height is above 220 cm</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="Viedoc Output Field ID" Name="HEIGHT_VSORRES"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="HeightCm"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.WEIGHT" Name="WEIGHT" DataType="float" Length="8" SignificantDigits="1" SDSVarName="VSORRES">
+<Question><TranslatedText xml:lang="en">Weight</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.3"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>30</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Weight is below 30 kg</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>250</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Weight is above 250 kg</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check BMI_PLAUS)">VSBMI == null || ((VSBMI &gt;= 13) &amp;&amp; (VSBMI &lt;= 70))</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="Viedoc Output Field ID" Name="WEIGHT_VSORRES"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="WeightKg"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.VSBMI" Name="VSBMI" DataType="float" Length="8" SignificantDigits="1" SDSVarName="VSORRES">
+<Question><TranslatedText xml:lang="en">Body mass index (calculated)</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.4"/>
+<Alias Context="Viedoc Output Field ID" Name="BMI_VSORRES"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.CREAT" Name="CREAT" DataType="float" Length="8" SignificantDigits="2" SDSVarName="LBORRES">
+<Question><TranslatedText xml:lang="en">Last serum creatinine before surgery</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.5"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0.2</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Last serum creatinine before surgery is below 0.2 mg/dL</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>15</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Last serum creatinine before surgery is above 15 mg/dL</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="Viedoc Output Field ID" Name="CREAT_LBORRES"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="CreatLst"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.CRCL" Name="CRCL" DataType="float" Length="8" SignificantDigits="1">
+<Question><TranslatedText xml:lang="en">Creatinine clearance, Cockcroft-Gault (calculated)</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.6"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.DIALYS" Name="DIALYS" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">On dialysis before surgery</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="Dialysis"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.DIABETES" Name="DIABETES" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Diabetes</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.DIAB"/>
+<Alias Context="STS ACSD v4.20.1 (related)" Name="Diabetes"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.ECA" Name="ECA" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Extracardiac arteriopathy</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.POORMOB" Name="POORMOB" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Poor mobility</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.PRVCSURG" Name="PRVCSURG" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Previous cardiac surgery</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+<Alias Context="STS ACSD v4.20.1 (related)" Name="PrCVInt"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.CLD" Name="CLD" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Chronic lung disease</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.ACTENDO" Name="ACTENDO" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Active endocarditis</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.CRITPRE" Name="CRITPRE" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Critical preoperative state</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.NYHA" Name="NYHA" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">NYHA class</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NYHA"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="ClassNYH"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.CCS4" Name="CCS4" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">CCS class 4 angina</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.LVEF" Name="LVEF" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">Left ventricular ejection fraction</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.7"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>5</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Left ventricular ejection fraction is below 5 %</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>80</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Left ventricular ejection fraction is above 80 %</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="HDEF"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.RECMI" Name="RECMI" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Myocardial infarction within 90 days</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+<Alias Context="STS ACSD v4.20.1 (related)" Name="MIWhen"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.PASP" Name="PASP" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">PA systolic pressure, if measured</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.8"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>10</CheckValue><ErrorMessage><TranslatedText xml:lang="en">PA systolic pressure, if measured is below 10 mmHg</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>120</CheckValue><ErrorMessage><TranslatedText xml:lang="en">PA systolic pressure, if measured is above 120 mmHg</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.PREOP.PHTN" Name="PHTN" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Pulmonary hypertension band</TranslatedText></Question>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check PHTN_PASP)">PASP == null || PHTN == null || (((PASP &lt; 31) &amp;&amp; (PHTN == 'NO')) || ((PASP &gt;= 31) &amp;&amp; (PASP &lt;= 55) &amp;&amp; (PHTN == 'MOD')) || ((PASP &gt; 55) &amp;&amp; (PHTN == 'SEV')))</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">Pulmonary hypertension band does not match the measured PA systolic pressure.</TranslatedText></ErrorMessage></RangeCheck>
+<CodeListRef CodeListOID="CL.PHT"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.URGENCY" Name="URGENCY" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Urgency</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.URG"/>
+<Alias Context="STS ACSD v4.20.1 (related)" Name="Status"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.WEIGHTINT" Name="WEIGHTINT" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Weight of intervention</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.WOI"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.AORTA" Name="AORTA" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Surgery on the thoracic aorta</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.PREOP.ES2" Name="ES2" DataType="float" Length="8" SignificantDigits="2">
+<Question><TranslatedText xml:lang="en">EuroSCORE II predicted mortality (calculated)</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.7"/>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.SURGDAT" Name="SURGDAT" DataType="date" SDSVarName="PRSTDAT">
+<Question><TranslatedText xml:lang="en">Date of surgery</TranslatedText></Question>
+<Alias Context="Viedoc Output Field ID" Name="PRSTDAT"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="SurgDt"/>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.PROC" Name="PROC" DataType="text" Length="8" SDSVarName="PRTRT">
+<Question><TranslatedText xml:lang="en">Procedures performed</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.PROC"/>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.NUMDIST" Name="NUMDIST" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">Distal anastomoses</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.9"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Distal anastomoses is below 0 anastomoses</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>8</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Distal anastomoses is above 8 anastomoses</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.CPB" Name="CPB" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Cardiopulmonary bypass used</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.CPBTIME" Name="CPBTIME" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">Bypass time</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.10"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Bypass time is below 0 min</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>900</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Bypass time is above 900 min</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="PerfusTm"/>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.XCLAMP" Name="XCLAMP" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">Aortic cross-clamp time</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.10"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Aortic cross-clamp time is below 0 min</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>600</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Aortic cross-clamp time is above 600 min</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check XCL_LE_CPB)">XCLAMP == null || CPBTIME == null || (XCLAMP &lt;= CPBTIME)</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">Cross-clamp time is longer than bypass time. Check both times.</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="XClampTm"/>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.CIRCARR" Name="CIRCARR" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Circulatory arrest</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.CIRCTIME" Name="CIRCTIME" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">Circulatory arrest time</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.10"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Circulatory arrest time is below 0 min</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>180</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Circulatory arrest time is above 180 min</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check CIRC_LE_CPB)">CIRCTIME == null || CPBTIME == null || (CIRCTIME &lt;= CPBTIME)</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">Circulatory arrest time is longer than bypass time.</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.LOWTEMP" Name="LOWTEMP" DataType="float" Length="8" SignificantDigits="1">
+<Question><TranslatedText xml:lang="en">Lowest core temperature</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.11"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>10</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Lowest core temperature is below 10 °C</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>37.5</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Lowest core temperature is above 37.5 °C</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.IABP" Name="IABP" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Balloon pump or other mechanical support started in theatre</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.TXRBC" Name="TXRBC" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">Red cell units transfused in theatre</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.12"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Red cell units transfused in theatre is below 0 units</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>60</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Red cell units transfused in theatre is above 60 units</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.INTRAOP.TXPLT" Name="TXPLT" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">Platelet units transfused in theatre</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.12"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Platelet units transfused in theatre is below 0 units</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>40</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Platelet units transfused in theatre is above 40 units</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.DSCHDAT" Name="DSCHDAT" DataType="date">
+<Question><TranslatedText xml:lang="en">Hospital discharge date</TranslatedText></Question>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check DSCH_GE_SURG)">DSCHDAT == null || ADM.INTRAOP.SURGDAT == null || (+DSCHDAT &gt;= +ADM.INTRAOP.SURGDAT)</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">Discharge date is before the date of surgery.</TranslatedText></ErrorMessage></RangeCheck>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="DischDt"/>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.DSCHSTAT" Name="DSCHSTAT" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Status at discharge</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.DSTAT"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="DischMortStat"/>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.DTHDAT" Name="DTHDAT" DataType="date" SDSVarName="DTHDAT">
+<Question><TranslatedText xml:lang="en">Date of death</TranslatedText></Question>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check DTH_EQ_DSCH)">DTHDAT == null || DSCHDAT == null || (+DTHDAT == +DSCHDAT)</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">Died in hospital: date of death should equal the discharge date.</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.AKISTG" Name="AKISTG" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Highest AKI stage within 7 days (KDIGO)</TranslatedText></Question>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check RRT_AKI3)">NEWRRT == null || AKISTG == null || (!((NEWRRT == 'Y')) || ((AKISTG == '3')))</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">New dialysis is Yes, so the KDIGO stage must be 3.</TranslatedText></ErrorMessage></RangeCheck>
+<CodeListRef CodeListOID="CL.AKI"/>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.NEWRRT" Name="NEWRRT" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">New dialysis after surgery</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+<Alias Context="STS ACSD v4.20.1 (related)" Name="CRenDial"/>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.STROKE" Name="STROKE" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Permanent stroke</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.REOPBLD" Name="REOPBLD" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Re-operation for bleeding</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.NEWAF" Name="NEWAF" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">New atrial fibrillation</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.DSWI" Name="DSWI" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Deep sternal wound infection</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.VENTHRS" Name="VENTHRS" DataType="float" Length="8" SignificantDigits="1">
+<Question><TranslatedText xml:lang="en">Total post-op ventilation</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.13"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Total post-op ventilation is below 0 hours</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>2000</CheckValue><ErrorMessage><TranslatedText xml:lang="en">Total post-op ventilation is above 2000 hours</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.ICUHRS" Name="ICUHRS" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">ICU stay</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.13"/>
+<RangeCheck Comparator="GE" SoftHard="Soft"><CheckValue>0</CheckValue><ErrorMessage><TranslatedText xml:lang="en">ICU stay is below 0 hours</TranslatedText></ErrorMessage></RangeCheck>
+<RangeCheck Comparator="LE" SoftHard="Soft"><CheckValue>5000</CheckValue><ErrorMessage><TranslatedText xml:lang="en">ICU stay is above 5000 hours</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<ItemDef OID="IT.POSTOP.LOSPO" Name="LOSPO" DataType="float" Length="8" SignificantDigits="0">
+<Question><TranslatedText xml:lang="en">Post-op length of stay (calculated)</TranslatedText></Question>
+<MeasurementUnitRef MeasurementUnitOID="MU.14"/>
+</ItemDef>
+<ItemDef OID="IT.FU30.MORT30" Name="MORT30" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Status at 30 days after surgery</TranslatedText></Question>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check M30_INHOSP)">ADM.POSTOP.DSCHSTAT == null || ADM.INTRAOP.SURGDAT == null || ADM.POSTOP.DTHDAT == null || MORT30 == null || (!(((ADM.POSTOP.DSCHSTAT == 'DEAD') &amp;&amp; (Math.round((+ADM.POSTOP.DTHDAT - +ADM.INTRAOP.SURGDAT) / 86400000) &lt;= 30))) || ((MORT30 == 'DEAD')))</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">Died in hospital within 30 days of surgery: 30-day status must be Dead.</TranslatedText></ErrorMessage></RangeCheck>
+<CodeListRef CodeListOID="CL.M30"/>
+<Alias Context="STS ACSD v4.20.1 (same)" Name="Mt30Stat"/>
+</ItemDef>
+<ItemDef OID="IT.FU30.READM30" Name="READM30" DataType="text" Length="8">
+<Question><TranslatedText xml:lang="en">Readmitted within 30 days</TranslatedText></Question>
+<CodeListRef CodeListOID="CL.NY"/>
+<Alias Context="STS ACSD v4.20.1 (related)" Name="Readmit"/>
+</ItemDef>
+<ItemDef OID="IT.FU30.FUDAT" Name="FUDAT" DataType="date">
+<Question><TranslatedText xml:lang="en">Date status confirmed</TranslatedText></Question>
+<RangeCheck Comparator="EQ" SoftHard="Soft"><FormalExpression Context="JavaScript (Viedoc-style data check FU_GE_SURG)">FUDAT == null || ADM.INTRAOP.SURGDAT == null || (+FUDAT &gt;= +ADM.INTRAOP.SURGDAT)</FormalExpression><ErrorMessage><TranslatedText xml:lang="en">Status date is before the date of surgery.</TranslatedText></ErrorMessage></RangeCheck>
+</ItemDef>
+<CodeList OID="CL.SEX" Name="Sex" DataType="text">
+<CodeListItem CodedValue="F"><Decode><TranslatedText xml:lang="en">Female</TranslatedText></Decode><Alias Context="CDISC submission value" Name="F"/></CodeListItem>
+<CodeListItem CodedValue="M"><Decode><TranslatedText xml:lang="en">Male</TranslatedText></Decode><Alias Context="CDISC submission value" Name="M"/></CodeListItem>
+<CodeListItem CodedValue="U"><Decode><TranslatedText xml:lang="en">Unknown</TranslatedText></Decode><Alias Context="CDISC submission value" Name="U"/></CodeListItem>
+<Alias Context="nci:ExtCodeID" Name="C66731"/>
+</CodeList>
+<CodeList OID="CL.ETHNIC" Name="Ethnicity" DataType="text">
+<CodeListItem CodedValue="HISP"><Decode><TranslatedText xml:lang="en">Hispanic or Latino</TranslatedText></Decode><Alias Context="CDISC submission value" Name="HISPANIC OR LATINO"/></CodeListItem>
+<CodeListItem CodedValue="NHISP"><Decode><TranslatedText xml:lang="en">Not Hispanic or Latino</TranslatedText></Decode><Alias Context="CDISC submission value" Name="NOT HISPANIC OR LATINO"/></CodeListItem>
+<CodeListItem CodedValue="NR"><Decode><TranslatedText xml:lang="en">Not reported</TranslatedText></Decode><Alias Context="CDISC submission value" Name="NOT REPORTED"/></CodeListItem>
+<CodeListItem CodedValue="UNK"><Decode><TranslatedText xml:lang="en">Unknown</TranslatedText></Decode><Alias Context="CDISC submission value" Name="UNKNOWN"/></CodeListItem>
+<Alias Context="nci:ExtCodeID" Name="C66790"/>
+</CodeList>
+<CodeList OID="CL.RACE" Name="Race" DataType="text">
+<CodeListItem CodedValue="AIAN"><Decode><TranslatedText xml:lang="en">American Indian or Alaska Native</TranslatedText></Decode><Alias Context="CDISC submission value" Name="AMERICAN INDIAN OR ALASKA NATIVE"/></CodeListItem>
+<CodeListItem CodedValue="ASIAN"><Decode><TranslatedText xml:lang="en">Asian</TranslatedText></Decode><Alias Context="CDISC submission value" Name="ASIAN"/></CodeListItem>
+<CodeListItem CodedValue="BLACK"><Decode><TranslatedText xml:lang="en">Black or African American</TranslatedText></Decode><Alias Context="CDISC submission value" Name="BLACK OR AFRICAN AMERICAN"/></CodeListItem>
+<CodeListItem CodedValue="NHPI"><Decode><TranslatedText xml:lang="en">Native Hawaiian or Other Pacific Islander</TranslatedText></Decode><Alias Context="CDISC submission value" Name="NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER"/></CodeListItem>
+<CodeListItem CodedValue="WHITE"><Decode><TranslatedText xml:lang="en">White</TranslatedText></Decode><Alias Context="CDISC submission value" Name="WHITE"/></CodeListItem>
+<CodeListItem CodedValue="NR"><Decode><TranslatedText xml:lang="en">Not reported</TranslatedText></Decode><Alias Context="CDISC submission value" Name="NOT REPORTED"/></CodeListItem>
+<CodeListItem CodedValue="UNK"><Decode><TranslatedText xml:lang="en">Unknown</TranslatedText></Decode><Alias Context="CDISC submission value" Name="UNKNOWN"/></CodeListItem>
+<Alias Context="nci:ExtCodeID" Name="C74457"/>
+</CodeList>
+<CodeList OID="CL.NY" Name="No / Yes" DataType="text">
+<CodeListItem CodedValue="N"><Decode><TranslatedText xml:lang="en">No</TranslatedText></Decode><Alias Context="CDISC submission value" Name="N"/></CodeListItem>
+<CodeListItem CodedValue="Y"><Decode><TranslatedText xml:lang="en">Yes</TranslatedText></Decode><Alias Context="CDISC submission value" Name="Y"/></CodeListItem>
+<Alias Context="nci:ExtCodeID" Name="C66742"/>
+</CodeList>
+<CodeList OID="CL.DIAB" Name="Diabetes treatment" DataType="text">
+<CodeListItem CodedValue="NONE"><Decode><TranslatedText xml:lang="en">No diabetes</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="DIET"><Decode><TranslatedText xml:lang="en">Diet only</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="ORAL"><Decode><TranslatedText xml:lang="en">Oral or non-insulin injectable</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="INSULIN"><Decode><TranslatedText xml:lang="en">Insulin</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<CodeList OID="CL.NYHA" Name="NYHA class" DataType="integer">
+<CodeListItem CodedValue="1"><Decode><TranslatedText xml:lang="en">I: no symptoms on moderate exertion</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="2"><Decode><TranslatedText xml:lang="en">II: symptoms on moderate exertion</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="3"><Decode><TranslatedText xml:lang="en">III: symptoms on light exertion</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="4"><Decode><TranslatedText xml:lang="en">IV: symptoms at rest</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<CodeList OID="CL.PHT" Name="PA systolic pressure band" DataType="text">
+<CodeListItem CodedValue="NO"><Decode><TranslatedText xml:lang="en">Below 31 mmHg or not elevated</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="MOD"><Decode><TranslatedText xml:lang="en">31 to 55 mmHg</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="SEV"><Decode><TranslatedText xml:lang="en">Above 55 mmHg</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<CodeList OID="CL.URG" Name="Urgency" DataType="text">
+<CodeListItem CodedValue="ELECT"><Decode><TranslatedText xml:lang="en">Elective</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="URGENT"><Decode><TranslatedText xml:lang="en">Urgent (same admission)</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="EMERG"><Decode><TranslatedText xml:lang="en">Emergency (before next working day)</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="SALV"><Decode><TranslatedText xml:lang="en">Salvage</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<CodeList OID="CL.WOI" Name="Weight of intervention" DataType="text">
+<CodeListItem CodedValue="CABG"><Decode><TranslatedText xml:lang="en">Isolated CABG</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="ONENON"><Decode><TranslatedText xml:lang="en">Single non-CABG major procedure</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="TWO"><Decode><TranslatedText xml:lang="en">Two major procedures</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="THREEPL"><Decode><TranslatedText xml:lang="en">Three or more major procedures</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<CodeList OID="CL.PROC" Name="Procedures performed" DataType="text">
+<CodeListItem CodedValue="CABG"><Decode><TranslatedText xml:lang="en">Coronary bypass</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="AVR"><Decode><TranslatedText xml:lang="en">Aortic valve replacement</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="AVREP"><Decode><TranslatedText xml:lang="en">Aortic valve repair</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="MVR"><Decode><TranslatedText xml:lang="en">Mitral valve replacement</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="MVREP"><Decode><TranslatedText xml:lang="en">Mitral valve repair</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="TVSURG"><Decode><TranslatedText xml:lang="en">Tricuspid valve surgery</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="ROOT"><Decode><TranslatedText xml:lang="en">Aortic root</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="ASCAO"><Decode><TranslatedText xml:lang="en">Ascending aorta</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="ARCH"><Decode><TranslatedText xml:lang="en">Aortic arch</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="OTHER"><Decode><TranslatedText xml:lang="en">Other cardiac procedure</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<CodeList OID="CL.DSTAT" Name="Status at discharge" DataType="text">
+<CodeListItem CodedValue="ALIVE"><Decode><TranslatedText xml:lang="en">Alive</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="DEAD"><Decode><TranslatedText xml:lang="en">Dead</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<CodeList OID="CL.AKI" Name="AKI stage (KDIGO)" DataType="integer">
+<CodeListItem CodedValue="0"><Decode><TranslatedText xml:lang="en">No AKI</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="1"><Decode><TranslatedText xml:lang="en">Stage 1</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="2"><Decode><TranslatedText xml:lang="en">Stage 2</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="3"><Decode><TranslatedText xml:lang="en">Stage 3 (includes new dialysis)</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<CodeList OID="CL.M30" Name="Status at 30 days" DataType="text">
+<CodeListItem CodedValue="ALIVE"><Decode><TranslatedText xml:lang="en">Alive</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="DEAD"><Decode><TranslatedText xml:lang="en">Dead</TranslatedText></Decode></CodeListItem>
+<CodeListItem CodedValue="UNK"><Decode><TranslatedText xml:lang="en">Unknown</TranslatedText></Decode></CodeListItem>
+</CodeList>
+<ConditionDef OID="CD.INTRAOP.CPBTIME" Name="Hide CPBTIME"><Description><TranslatedText xml:lang="en">Not collected unless CPB is Y</TranslatedText></Description><FormalExpression Context="JavaScript (true when the item is hidden)">!((CPB == 'Y'))</FormalExpression></ConditionDef>
+<ConditionDef OID="CD.INTRAOP.XCLAMP" Name="Hide XCLAMP"><Description><TranslatedText xml:lang="en">Not collected unless CPB is Y</TranslatedText></Description><FormalExpression Context="JavaScript (true when the item is hidden)">!((CPB == 'Y'))</FormalExpression></ConditionDef>
+<ConditionDef OID="CD.INTRAOP.CIRCARR" Name="Hide CIRCARR"><Description><TranslatedText xml:lang="en">Not collected unless CPB is Y</TranslatedText></Description><FormalExpression Context="JavaScript (true when the item is hidden)">!((CPB == 'Y'))</FormalExpression></ConditionDef>
+<ConditionDef OID="CD.INTRAOP.CIRCTIME" Name="Hide CIRCTIME"><Description><TranslatedText xml:lang="en">Not collected unless CIRCARR is Y</TranslatedText></Description><FormalExpression Context="JavaScript (true when the item is hidden)">!((CIRCARR == 'Y'))</FormalExpression></ConditionDef>
+<ConditionDef OID="CD.POSTOP.DTHDAT" Name="Hide DTHDAT"><Description><TranslatedText xml:lang="en">Not collected unless DSCHSTAT is DEAD</TranslatedText></Description><FormalExpression Context="JavaScript (true when the item is hidden)">!((DSCHSTAT == 'DEAD'))</FormalExpression></ConditionDef>
+<MethodDef OID="MT.PREOP.VSBMI" Name="Body mass index (calculated)" Type="Computation"><Description><TranslatedText xml:lang="en">Body mass index (calculated)</TranslatedText></Description><FormalExpression Context="JavaScript (Viedoc-style function logic)">if (WEIGHT == null || HEIGHT == null) return null;
+return Math.round((WEIGHT / ((HEIGHT / 100) * (HEIGHT / 100))) * 10) / 10;</FormalExpression></MethodDef>
+<MethodDef OID="MT.PREOP.CRCL" Name="Creatinine clearance, Cockcroft-Gault (calculated)" Type="Computation"><Description><TranslatedText xml:lang="en">Creatinine clearance, Cockcroft-Gault (calculated)</TranslatedText></Description><FormalExpression Context="JavaScript (Viedoc-style function logic)">if (ADM.DM.DMAGE == null || WEIGHT == null || CREAT == null || ADM.DM.SEX == null || CREAT &lt;= 0) return null;
+return Math.round((140 - ADM.DM.DMAGE) * WEIGHT * (ADM.DM.SEX == 'F' ? 0.85 : 1) / (72 * CREAT) * 10) / 10;</FormalExpression></MethodDef>
+<MethodDef OID="MT.PREOP.ES2" Name="EuroSCORE II predicted mortality (calculated)" Type="Computation"><Description><TranslatedText xml:lang="en">EuroSCORE II predicted mortality (calculated)</TranslatedText></Description><FormalExpression Context="JavaScript (Viedoc-style function logic)">if (ADM.DM.DMAGE == null || ADM.DM.SEX == null || DIALYS == null || CRCL == null || ECA == null || POORMOB == null || PRVCSURG == null || CLD == null || ACTENDO == null || CRITPRE == null || DIABETES == null || NYHA == null || CCS4 == null || LVEF == null || RECMI == null || PHTN == null || URGENCY == null || WEIGHTINT == null || AORTA == null) return null;
+var lp = -5.324537;
+lp += 0.0285181 * (ADM.DM.DMAGE &lt;= 60 ? 1 : ADM.DM.DMAGE - 59);
+if (ADM.DM.SEX == 'F') lp += 0.2196434;
+if (DIALYS == 'Y') lp += 0.6421508; else if (CRCL &lt;= 50) lp += 0.8592256; else if (CRCL &lt;= 85) lp += 0.303553;
+if (ECA == 'Y') lp += 0.5360268;
+if (POORMOB == 'Y') lp += 0.2407181;
+if (PRVCSURG == 'Y') lp += 1.118599;
+if (CLD == 'Y') lp += 0.1886564;
+if (ACTENDO == 'Y') lp += 0.6194522;
+if (CRITPRE == 'Y') lp += 1.086517;
+if (DIABETES == 'INSULIN') lp += 0.3542749;
+if (NYHA == '2') lp += 0.1070545; else if (NYHA == '3') lp += 0.2958358; else if (NYHA == '4') lp += 0.5597929;
+if (CCS4 == 'Y') lp += 0.2226147;
+if (LVEF &lt;= 20) lp += 0.9346919; else if (LVEF &lt;= 30) lp += 0.8084096; else if (LVEF &lt;= 50) lp += 0.3150652;
+if (RECMI == 'Y') lp += 0.1528943;
+if (PHTN == 'MOD') lp += 0.1788899; else if (PHTN == 'SEV') lp += 0.3491475;
+if (URGENCY == 'URGENT') lp += 0.3174673; else if (URGENCY == 'EMERG') lp += 0.7039121; else if (URGENCY == 'SALV') lp += 1.362947;
+if (WEIGHTINT == 'ONENON') lp += 0.0062118; else if (WEIGHTINT == 'TWO') lp += 0.5521478; else if (WEIGHTINT == 'THREEPL') lp += 0.9724533;
+if (AORTA == 'Y') lp += 0.6527205;
+return Math.round(10000 / (1 + Math.exp(-lp))) / 100;</FormalExpression></MethodDef>
+<MethodDef OID="MT.POSTOP.LOSPO" Name="Post-op length of stay (calculated)" Type="Computation"><Description><TranslatedText xml:lang="en">Post-op length of stay (calculated)</TranslatedText></Description><FormalExpression Context="JavaScript (Viedoc-style function logic)">if (ADM.INTRAOP.SURGDAT == null || DSCHDAT == null) return null;
+return Math.round((+DSCHDAT - +ADM.INTRAOP.SURGDAT) / 86400000);</FormalExpression></MethodDef>
+</MetaDataVersion></Study></ODM>

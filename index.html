@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cardiac surgery eCRF library for Viedoc study builds</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+    <p class="lab">Patapsco Cardiac Surgery Research Lab <span class="fict">(fictional lab, synthetic data, not connected to Viedoc)</span></p>
+    <h1>One cardiac surgery form library, three Viedoc study designs, and the checks that keep a new builder's study right</h1>
+    <p class="lede">Seven CDASH-aligned modules written once, assembled into two chart reviews and one prospective study, checked against Viedoc's own naming rules, tested with generated UAT rows, and used to move a legacy spreadsheet in without losing a value.</p>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap" role="tablist" aria-label="Sections of this page">
+    <button role="tab" id="tab-start" aria-controls="p-start" aria-selected="true">Start here</button>
+    <button role="tab" id="tab-library" aria-controls="p-library" aria-selected="false" tabindex="-1">Library</button>
+    <button role="tab" id="tab-studies" aria-controls="p-studies" aria-selected="false" tabindex="-1">Three studies</button>
+    <button role="tab" id="tab-check" aria-controls="p-check" aria-selected="false" tabindex="-1">Build check</button>
+    <button role="tab" id="tab-uat" aria-controls="p-uat" aria-selected="false" tabindex="-1">UAT rows</button>
+    <button role="tab" id="tab-sheet" aria-controls="p-sheet" aria-selected="false" tabindex="-1">Spreadsheet move</button>
+    <button role="tab" id="tab-training" aria-controls="p-training" aria-selected="false" tabindex="-1">Training</button>
+    <button role="tab" id="tab-files" aria-controls="p-files" aria-selected="false" tabindex="-1">Files and measured</button>
+  </div>
+</nav>
+
+<main id="main" class="wrap">
+
+<section role="tabpanel" id="p-start" aria-labelledby="tab-start" tabindex="0">
+  <div class="cols">
+    <div>
+      <h2>What is here</h2>
+      <p>The library has 7 modules: Demographics, Pre-Op Risk Factors, Intra-Op Metrics, Post-Op Outcomes, 30-Day Status, Adverse Events and Study Completion. Together they hold 72 items, 17 data checks and 4 calculated items. Every EuroSCORE II input sits on the pre-op form, so the score is computed rather than abstracted.</p>
+      <p>The same modules make three designs: <strong>R-01</strong>, a chart review of kidney injury after bypass surgery; <strong>R-02</strong>, a chart review of aortic surgery with one study-specific form; and <strong>P-01</strong>, a prospective study with six events, an adverse event log and investigator signature.</p>
+      <p>Around them sit four tools that a new builder can run on their own work:</p>
+      <ul class="plain">
+        <li><strong>Build check.</strong> 22 rules, most of them taken from the Viedoc Designer guide: reserved words, export collisions, ID lengths, code list format, cross-form references, version changes.</li>
+        <li><strong>UAT rows.</strong> For every data check, visibility condition and calculation, rows that make it fire and rows that do not, ready to run in a Viedoc test environment.</li>
+        <li><strong>Spreadsheet importer.</strong> Reads a legacy chart-review sheet through the library's code lists, units and checks.</li>
+        <li><strong>Exercises.</strong> Sixteen mistakes new builders make, each caught by its own rule, used in the office hours.</li>
+      </ul>
+    </div>
+    <aside class="note trap" aria-labelledby="trapH">
+      <h2 id="trapH">The trap this is built around</h2>
+      <p>Viedoc's Designer guide says an item ID should not change from one design version to the next in a production study: data checks, role visibility conditions and other features that find the item by its ID stop working.</p>
+      <p>In R-01, renaming the surgery date <code>SURGDAT</code> to its CDASH name <code>PRSTDAT</code> in version 1.1 would break <strong>5 references</strong> in three other forms, including the length-of-stay calculation.</p>
+      <p>So the library fixes its IDs before study one, and carries CDASH names in the <em>Output Field ID</em>, which changes the export name without touching the ID: <code>SURGDAT</code> exports as <code>PRSTDAT</code>, <code>DMAGE</code> as <code>AGE</code>.</p>
+    </aside>
+  </div>
+  <h2>Measured</h2>
+  <ul class="measured" id="startMeasured">
+    <li>The three clean designs: <strong>0 findings</strong> from the build check. A trainee build with 16 planted mistakes: <strong>16 of 16 caught</strong>, each by its own rule, alone and all together.</li>
+    <li><strong>210 of 210</strong> generated UAT rows: the generated Viedoc-style JavaScript does what the specification says. Another <strong>2,340</strong> random inputs agree too.</li>
+    <li>EuroSCORE II on the published worked example (age 65, male, NYHA II, elective isolated CABG): <strong>0.64%</strong>, as published. A separate Python implementation agrees on 500 patients.</li>
+    <li>Legacy sheet of 424 rows (412 operations, all synthetic): the importer lost <strong>0</strong> values and held 928 back as queries; 14 plausible typos got through, which only source verification finds. A first-draft script on the same sheet: 320 wrong values, 1,234 lost.</li>
+  </ul>
+  <p class="how"><strong>How this page works.</strong> The engine in <code>engine/</code> runs here, in your browser: the form preview, the build check, the exercises and the importer re-run. The UAT "actual" column comes from Node, because this page's security policy does not allow running text as code. Nothing here talks to Viedoc; the JavaScript is written in the shape Viedoc's guide documents and must be confirmed in a Viedoc test environment.</p>
+</section>
+
+<section role="tabpanel" id="p-library" aria-labelledby="tab-library" tabindex="0" hidden>
+  <div class="libtop">
+    <div>
+      <h2>The modules</h2>
+      <p class="small">Pick a module. Fill the form to see the checks raise queries and the calculations update. Boxes beside each field are the annotations a builder needs: the Viedoc item ID, the export name, the CDASH variable and the STS Adult Cardiac short name.</p>
+      <div class="modlist" id="modList" role="group" aria-label="Library modules"></div>
+      <div class="toggles">
+        <label><input type="checkbox" id="annOn" checked> Show annotations</label>
+        <label><input type="checkbox" id="stsOn" checked> Show STS short names</label>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn" id="loadExample">Load the published EuroSCORE II example</button>
+        <button type="button" class="btn quiet" id="loadPatient">Load a sample patient</button>
+        <button type="button" class="btn quiet" id="clearForm">Clear</button>
+      </div>
+      <p class="small" id="es2Note">EuroSCORE II coefficients are from the published model. Where the paper's text and table disagree (creatinine clearance 50 or 51; PA pressure 55 or 56), the library uses the table and says so in the spec.</p>
+    </div>
+    <div class="sheet" id="formSheet" aria-live="polite"></div>
+  </div>
+  <h3>Checks and functions on this form, as written for Viedoc</h3>
+  <p class="small">Written for R-01, where every form sits in the index admission event <code>ADM</code>. The Three studies tab shows how the same references read in P-01.</p>
+  <div id="formCode"></div>
+</section>
+
+<section role="tabpanel" id="p-studies" aria-labelledby="tab-studies" tabindex="0" hidden>
+  <h2>Where each form sits in each study</h2>
+  <p class="small">Cells show the event that holds the form. Library forms are reused unchanged; the chart reviews leave out date of birth and collect age instead.</p>
+  <div class="tablewrap" role="region" aria-label="Forms by study" tabindex="0"><table id="matrix"></table></div>
+  <div class="studycards" id="studyCards"></div>
+  <h2>One reference, written per design</h2>
+  <p class="small">The library stores references as form and item. Assembly writes each one with the event where that form lives, using Viedoc's cross-form pattern <code>EventID.FormID.ItemID</code>. Copying a check by hand from one study to another is how planted mistake P07 happens.</p>
+  <div class="tablewrap" role="region" aria-label="Cross-form references by study" tabindex="0"><table id="xrefTable"></table></div>
+</section>
+
+<section role="tabpanel" id="p-check" aria-labelledby="tab-check" tabindex="0" hidden>
+  <div class="cols wide-left">
+    <div>
+      <h2>Run the checker on a trainee build</h2>
+      <p class="small">Each box is one mistake a new builder makes. Tick any mix and run; the same checker runs in the tests and on the clean designs.</p>
+      <form id="plantForm">
+        <fieldset id="plantBoxes"><legend>Planted mistakes</legend></fieldset>
+        <div class="actions"><button type="submit" class="btn">Run the checker</button><button type="button" class="btn quiet" id="plantsNone">Clear all</button><button type="button" class="btn quiet" id="plantsAll">Tick all</button></div>
+      </form>
+    </div>
+    <div>
+      <h3>Findings</h3>
+      <p id="checkSummary" class="summary" aria-live="polite"></p>
+      <ol id="findings" class="findings"></ol>
+    </div>
+  </div>
+  <h2>The rename trap, in R-01</h2>
+  <div class="cols">
+    <div>
+      <p>Version 1.0 is in production. Version 1.1 adds platelet units (fine), and in planted mistake P11 also renames <code>SURGDAT</code> to <code>PRSTDAT</code>, with every reference updated inside the new version.</p>
+      <p>The checker compares the two versions and lists what found the old ID:</p>
+      <ul id="renameDeps" class="plain mono"></ul>
+    </div>
+    <div class="note">
+      <p><strong>Fix:</strong> leave the ID alone and set the Output Field ID. The library already exports <code>SURGDAT</code> as <code>PRSTDAT</code>; the guide recommends exactly this for IDs that must change after a study is set to production.</p>
+    </div>
+  </div>
+  <h2>All rules</h2>
+  <div class="tablewrap" role="region" aria-label="Build check rules" tabindex="0"><table id="rulesTable"></table></div>
+</section>
+
+<section role="tabpanel" id="p-uat" aria-labelledby="tab-uat" tabindex="0" hidden>
+  <div class="cols">
+    <div>
+      <h2>UAT rows for every check</h2>
+      <p>FDA's 2024 question-and-answer guidance on electronic systems in clinical investigations says validation should cover configuration specific to the trial protocol, and asks sponsors to document user acceptance testing. In Viedoc terms: each study build needs its own tests, on top of Viedoc's platform validation.</p>
+      <p>The generator writes rows from each check's specification. Here the generated JavaScript ran on every row in Node; in a Viedoc test environment, the same rows are the script a tester follows.</p>
+    </div>
+    <ul class="measured" id="uatSummary"></ul>
+  </div>
+  <div class="filters">
+    <label>Study <select id="uatStudy"></select></label>
+    <label>Form <select id="uatForm"></select></label>
+    <span id="uatCount" aria-live="polite"></span>
+  </div>
+  <div class="tablewrap" role="region" aria-label="UAT rows" tabindex="0"><table id="uatTable"></table></div>
+  <h3 id="uatCodeH">JavaScript for the selected row</h3>
+  <pre class="code" id="uatCode" tabindex="0" aria-labelledby="uatCodeH"></pre>
+</section>
+
+<section role="tabpanel" id="p-sheet" aria-labelledby="tab-sheet" tabindex="0" hidden>
+  <h2>Moving a legacy chart-review sheet into R-01</h2>
+  <p>A synthetic sheet of 424 rows, typed by abstractors with their own habits: pounds, umol/L, "50-54" for an ejection fraction, Excel serial dates, swapped clamp and bypass times, x for Yes, rows pasted twice, names and MRNs in a notes column. Every row has a hidden truth, and an independent audit scores each imported value against it.</p>
+  <div class="tablewrap" role="region" aria-label="Importer and first-draft script compared" tabindex="0"><table id="migTable"></table></div>
+  <div class="cols">
+    <div>
+      <h3>Why the importer raised the queries it did</h3>
+      <div class="tablewrap" role="region" aria-label="Queries by reason" tabindex="0"><table id="qTable"></table></div>
+      <p class="note small" id="xNote"></p>
+    </div>
+    <div>
+      <h3>What no check can catch</h3>
+      <p id="undetNote"></p>
+      <h3>Run the importer here</h3>
+      <p class="small">Rebuilds the sheet from its seed and imports it in your browser, with the same engine.</p>
+      <button type="button" class="btn" id="runImport">Run the importer</button>
+      <p id="importOut" class="summary" aria-live="polite"></p>
+    </div>
+  </div>
+  <h3>Rows from the sheet, one of each problem</h3>
+  <div id="sampleRows" class="samples"></div>
+  <p class="small">How rows reach Viedoc (its API or entry by the team) is a decision for the build: the importer's output is a CSV in the library's item IDs plus a query list, both in the files.</p>
+</section>
+
+<section role="tabpanel" id="p-training" aria-labelledby="tab-training" tabindex="0" hidden>
+  <div class="cols wide-left">
+    <div>
+      <h2>Office hours for the internal builders</h2>
+      <p>Seven sessions, mapped to the topics of Viedoc's self-paced Study Build Certification, which Viedoc lists at about 16 hours. The trainees take the certification on their own; the sessions build R-01 alongside it, and each exercise is a planted mistake to find and fix.</p>
+      <ol class="sessions" id="sessions"></ol>
+    </div>
+    <div class="exbox">
+      <h3>Exercise</h3>
+      <label for="exSel">Choose an exercise</label>
+      <select id="exSel"></select>
+      <div id="exBody" aria-live="polite"></div>
+      <div class="actions"><button type="button" class="btn" id="exBreak">Run the checker on the broken build</button><button type="button" class="btn quiet" id="exFix">Run it on the fixed build</button></div>
+      <p id="exOut" class="summary" aria-live="polite"></p>
+    </div>
+  </div>
+  <h2>Sign-off: building alone</h2>
+  <ul class="plain">
+    <li>Each trainee builds a new chart review (R-03) from the library, without help.</li>
+    <li>The build check reports nothing on R-03.</li>
+    <li>Every generated UAT row passes in the Viedoc test environment.</li>
+    <li>A reviewer walks through the design and the version comparison with the trainee.</li>
+  </ul>
+</section>
+
+<section role="tabpanel" id="p-files" aria-labelledby="tab-files" tabindex="0" hidden>
+  <div class="cols">
+    <div>
+      <h2>Files</h2>
+      <div id="fileList"></div>
+    </div>
+    <div>
+      <h2>Measured</h2>
+      <ul class="measured" id="measuredList">
+        <li>Library: 7 modules, 72 items, 17 data checks, 4 calculated items, 19 code lists; 22 items crosswalked to STS Adult Cardiac v4.20.1 short names (15 same, 7 related).</li>
+        <li>Library reuse: R-01 98.2%, R-02 94.7%, P-01 94.7% of items come unchanged from the library.</li>
+        <li>Build check: 0 findings on R-01, R-02 and P-01; 16 of 16 planted mistakes caught alone and together (19 findings from 16 rules); the 6 rules with no plant fire on minimal fixtures.</li>
+        <li>Rename trap: renaming SURGDAT in R-01 version 1.1 breaks 5 references in production version 1.0.</li>
+        <li>UAT: 210 of 210 generated rows agree (117 rows for data checks, 48 for visibility, 45 for calculations); every one of the 39 data checks has a firing and a passing row; 2,340 random inputs also agree; 332 range and required rows listed for testing in Viedoc.</li>
+        <li>EuroSCORE II: published worked example 0.64%; Python and JavaScript implementations agree on 500 patients (largest difference in the linear predictor 8.9e-16).</li>
+        <li>ODM 1.3.2 exports of all three designs validate against the official CDISC schema (3 of 3); an invalid copy fails it.</li>
+        <li>Spreadsheet move (424 rows): importer 12,654 correct, 928 held as queries, 14 wrong, 0 lost, 0 identifiers carried; first-draft script 320 wrong, 1,234 lost, 12 duplicate subjects, 863 identifier cells carried, EuroSCORE II off by more than 0.1 point in 282 records.</li>
+        <li>Tests: 3,775 of 3,775 checks in 11 suites. Browser QA: 42 of 42 checks, 0 axe violations in 32 views (8 tabs at 1360 and 390 px, light and dark).</li>
+      </ul>
+      <h2>Not measured</h2>
+      <ul class="plain" id="notMeasured">
+        <li>Nothing was built or run inside Viedoc. The JavaScript follows the shapes in Viedoc's Designer guide (items by ID, EventID.FormID.ItemID across forms, a true constraint expression per check, function logic with return) and must be confirmed in a Viedoc test environment, including how Viedoc hands dates and coded answers to scripts.</li>
+        <li>Viedoc's design import format is not ODM; the ODM files are for review and other tools. Builds are made in Viedoc Designer from the build spec.</li>
+        <li>CDISC Controlled Terminology values are a subset typed from the code lists named; check them against your CT release. STS short names are from the public v4.20.1 specifications; your registry version may differ.</li>
+        <li>The lab, studies, patients and spreadsheet are invented. Rates of each spreadsheet problem are assumptions, not measurements of a real sheet.</li>
+        <li>HIPAA and Part 11 points are engineering defaults to review with your privacy office, IRB and QA, not legal advice.</li>
+      </ul>
+      <h2>Rebuild it</h2>
+      <pre class="code" tabindex="0" aria-label="Commands">npm install
+python3 tools/get_odm_schema.py   # CDISC ODM 1.3.2 schema, for the tests
+node tools/run_all.mjs            # results/*.json and the files
+python3 tools/es2_independent.py  # second EuroSCORE II implementation
+npm test                          # 11 suites
+node tools/build_site.mjs         # site/</pre>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">Prepared by Santiago</footer>
+</body>
+</html>

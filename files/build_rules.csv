@@ -1,0 +1,23 @@
+Rule,What it catches,Source
+V-RESERVED-FN,"Item or form ID is a Viedoc function name (age, bmi, date, days, today...)",Viedoc Designer guide: reserved words; IDs that differ only in case count as the same ID
+V-RESERVED-ITEM,"Item ID or Output ID is reserved by Viedoc (SubjectId, EventDate, SiteCode...)",Viedoc Designer guide: reserved words
+V-RESERVED-FORM,"Form ID is reserved (Items, CodeLists, README, Queries, SDV, MedDRA...)",Viedoc Designer guide: reserved words
+V-CD-SUFFIX,Item ID ends in CD: the Excel/CSV export adds <ID>CD for every coded item,Viedoc Designer guide: reserved words
+V-CASE-DUP,Two IDs differ only by upper or lower case,Viedoc Designer guide: reserved words
+V-LENGTH,"Form ID over 33 characters, or event ID over 32","Viedoc Designer guide: reserved words, length limits"
+V-JS-KEYWORD,Item ID is a JavaScript reserved word,Viedoc Designer guide: reserved words
+V-CODE-LEADZERO,Code list value has a leading zero,Viedoc Designer guide: form item settings
+V-CODE-NEG,Code list value is negative (breaks checkbox export to SAS),Viedoc Designer guide: form item settings and reserved words
+V-CODE-ALPHA,"Text code has spaces, punctuation or lower case (codes should be capitals, under 8 characters)",Viedoc Designer guide: form item settings
+V-CODE-LABEL,Code list label is blank or repeated within one item,Viedoc Designer guide: form item settings
+V-GROUP-DUP,Item group ID used in two forms (the form will not save),Viedoc Designer guide: form item settings
+V-XREF,"A check, visibility condition or function points at an event, form or item that is not in this design",Viedoc Designer guide: cross-form references EventID.FormID.ItemID
+V-WATCH,"An ID or label that is just ""watch"" exports a blank CRF",Viedoc Designer guide: reserved words
+S-SASNAME,"Export name is not a valid SAS name (letter or underscore first, 32 characters at most)",SAS variable naming rules
+C-AE-SERIOUS,Serious adverse event without all six seriousness criteria and a check that one is ticked,"ICH E2A seriousness criteria, CDASH AE domain"
+C-UNITS,Numeric item without a unit,Library convention
+C-CT,Submission value not in the CDISC Controlled Terminology code list it claims,CDISC Controlled Terminology
+T-UAT,A check or function has no recorded test that makes it fire and pass,"FDA, Electronic Systems ... Q&A (2024), Q7 and Q8: validate protocol-specific configuration, document UAT"
+R-RENAME,An item ID in the production version is missing from the new version,Viedoc Designer guide: item IDs should not change between versions in a production study
+R-TYPE,An item changed data type between the production and new version,Library convention
+H-MINNEC,"Direct identifier (name, MRN, phone, address...) collected in a retrospective design","HIPAA minimum necessary, 45 CFR 164.502(b); limited data set, 164.514(e) (engineering default, not legal advice)"

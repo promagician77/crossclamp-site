@@ -1,0 +1,41 @@
+Build check on a trainee build of R-01, R-02 and P-01 with the 16 planted mistakes (fictional lab, synthetic data)
+19 findings from 16 rules.
+
+[ERROR] H-MINNEC  R01 PREOP.MRN
+    Medical record number: direct identifier in a retrospective design. Keep the link to the chart in a separate key file at the site.
+[ERROR] V-CASE-DUP  R01 INTRAOP.XClamp
+    Items "XCLAMP" and "XClamp" differ only by case.
+[ERROR] V-CODE-ALPHA  R01 codelist ETHNIC: Not reported
+    Code "Not reported" has spaces, punctuation or lower case.
+[ERROR] V-CODE-LEADZERO  R01 codelist AKI: 00
+    Code "00" has a leading zero.
+[ERROR] V-CODE-LEADZERO  R01 codelist AKI: 01
+    Code "01" has a leading zero.
+[ERROR] V-CODE-LEADZERO  R01 codelist AKI: 02
+    Code "02" has a leading zero.
+[ERROR] V-CODE-LEADZERO  R01 codelist AKI: 03
+    Code "03" has a leading zero.
+[ERROR] R-RENAME  R01 INTRAOP.SURGDAT
+    SURGDAT is in production version 1.0 but not in 1.1. 5 item references would stop working: PREOP.ADM_LE_SURG (data check), POSTOP.DSCH_GE_SURG (data check), POSTOP.LOSPO (function), FU30.FU_GE_SURG (data check), FU30.M30_INHOSP (data check). Change the Output Field ID instead.
+[ERROR] V-LENGTH  R02 AORTIC_DISSECTION_DETAILS_FORM_V02
+    Form ID has 34 characters; the limit is 33.
+[WARN] C-UNITS  R02 INTRAOP.CPBTIME
+    Bypass time has no unit.
+[ERROR] S-SASNAME  R02 FU30.MORT30
+    Export name "30DSTAT" is not a valid SAS name.
+[ERROR] V-CODE-NEG  R02 codelist PROC: -1
+    Code "-1" is negative.
+[ERROR] V-RESERVED-FORM  P01 README
+    "README" is a reserved form ID (it names a sheet in Viedoc's export).
+[ERROR] V-GROUP-DUP  P01 AE, DS
+    Item group ID "AEG" is used in AE and DS; Viedoc will not save the second form.
+[ERROR] V-RESERVED-FN  P01 ELIG.age
+    "age" is a Viedoc JavaScript function name; Viedoc treats IDs that differ only in case as the same ID.
+[ERROR] V-CD-SUFFIX  P01 PREOP.LBTESTCD
+    "LBTESTCD" collides with the code column Viedoc adds for coded item LBTEST in Excel/CSV exports.
+[ERROR] C-AE-SERIOUS  P01 AE
+    Missing seriousness criteria: AESMIE.
+[ERROR] V-XREF  P01 PREOP.CRCL
+    function refers to ADM.DM.SEX, but this design has no event ADM.
+[ERROR] T-UAT  P01 POSTOP.VENT_ICU
+    Hand-written JavaScript check with no recorded test case.

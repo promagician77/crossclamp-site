@@ -1,0 +1,944 @@
+Sheet line,Subject,Field,Value in sheet,Rule,Query
+3,R01-0002,PREOP.PHTN,,BLANK,Pulmonary hypertension band is blank in the sheet: confirm in the chart (blank is not read as No).
+3,R01-0002,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+5,R01-0004,INTRAOP.XCLAMP,149,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+5,R01-0004,INTRAOP.CPBTIME,98,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+10,R01-0009,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+10,R01-0009,POSTOP.DSCHDAT,2011-08-05,DSCH_GE_SURG,Discharge date is before the date of surgery.
+10,R01-0009,INTRAOP.SURGDAT,2020-07-27,DSCH_GE_SURG,Discharge date is before the date of surgery.
+12,R01-0010,all,,DUPLICATE,Same MRN and surgery date as sheet row 11; second copy not imported.
+13,R01-0011,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+13,R01-0011,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+19,R01-0017,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+22,R01-0020,POSTOP.NEWRRT,Y,RRT_AKI3,"New dialysis is Yes, so the KDIGO stage must be 3."
+22,R01-0020,POSTOP.AKISTG,2,RRT_AKI3,"New dialysis is Yes, so the KDIGO stage must be 3."
+26,R01-0024,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+26,R01-0024,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+29,R01-0027,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+31,R01-0029,PREOP.CREAT,81,RANGE,81 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+32,R01-0030,PREOP.CREAT,72,RANGE,72 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+35,R01-0033,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+35,R01-0033,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+37,R01-0035,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+39,R01-0037,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+40,R01-0038,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+48,R01-0046,PREOP.PHTN,,BLANK,Pulmonary hypertension band is blank in the sheet: confirm in the chart (blank is not read as No).
+50,R01-0048,PREOP.PHTN,,BLANK,Pulmonary hypertension band is blank in the sheet: confirm in the chart (blank is not read as No).
+52,R01-0049,all,,DUPLICATE,Same MRN and surgery date as sheet row 51; second copy not imported.
+53,R01-0050,POSTOP.DSCHSTAT,DEAD,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+53,R01-0050,INTRAOP.SURGDAT,2023-07-19,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+53,R01-0050,POSTOP.DTHDAT,2023-07-29,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+53,R01-0050,FU30.MORT30,ALIVE,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+55,R01-0052,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+55,R01-0052,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+58,R01-0055,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+58,R01-0055,INTRAOP.XCLAMP,78,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+58,R01-0055,INTRAOP.CPBTIME,44,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+60,R01-0057,PREOP.LVEF,,BLANK,Left ventricular ejection fraction is blank in the sheet: confirm in the chart (blank is not read as No).
+61,R01-0058,PREOP.CREAT,100,RANGE,100 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+66,R01-0063,POSTOP.NEWRRT,Y,RRT_AKI3,"New dialysis is Yes, so the KDIGO stage must be 3."
+66,R01-0063,POSTOP.AKISTG,2,RRT_AKI3,"New dialysis is Yes, so the KDIGO stage must be 3."
+68,R01-0065,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,INTRAOP.CPB,,BLANK,Cardiopulmonary bypass used is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+68,R01-0065,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+69,R01-0065,all,,DUPLICATE,Same MRN and surgery date as sheet row 68; second copy not imported.
+70,R01-0066,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+72,R01-0068,PREOP.CREAT,87,RANGE,87 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+73,R01-0069,PREOP.LVEF,,BLANK,Left ventricular ejection fraction is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+73,R01-0069,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+74,R01-0070,PREOP.WEIGHT,231,BMI_PLAUS,BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.
+74,R01-0070,PREOP.HEIGHT,181,BMI_PLAUS,BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.
+76,R01-0072,PREOP.CREAT,88,RANGE,88 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+78,R01-0074,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+78,R01-0074,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+78,R01-0074,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+78,R01-0074,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+78,R01-0074,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+78,R01-0074,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+78,R01-0074,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+78,R01-0074,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+78,R01-0074,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+83,R01-0079,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+85,R01-0081,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+86,R01-0082,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+89,R01-0085,PREOP.CREAT,64,RANGE,64 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+89,R01-0085,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+90,R01-0086,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+91,R01-0087,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+94,R01-0090,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+98,R01-0093,all,,DUPLICATE,Same MRN and surgery date as sheet row 97; second copy not imported.
+100,R01-0095,PREOP.CREAT,63,RANGE,63 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+103,R01-0098,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+103,R01-0098,INTRAOP.XCLAMP,106,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+103,R01-0098,INTRAOP.CPBTIME,83,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+104,R01-0099,PREOP.CREAT,80,RANGE,80 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+104,R01-0099,PREOP.PHTN,,BLANK,Pulmonary hypertension band is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+104,R01-0099,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+105,R01-0100,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+110,R01-0104,all,,DUPLICATE,Same MRN and surgery date as sheet row 109; second copy not imported.
+114,R01-0108,PREOP.CREAT,118,RANGE,118 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+114,R01-0108,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+117,R01-0111,PREOP.CREAT,133,RANGE,133 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+122,R01-0116,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+122,R01-0116,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+126,R01-0120,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+129,R01-0123,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+130,R01-0124,INTRAOP.XCLAMP,112,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+130,R01-0124,INTRAOP.CPBTIME,71,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+134,R01-0128,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+134,R01-0128,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+135,R01-0129,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+136,R01-0130,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.CREAT,84,RANGE,84 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+137,R01-0131,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+137,R01-0131,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+140,R01-0134,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+143,R01-0137,PREOP.CREAT,96,RANGE,96 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+145,R01-0139,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+146,R01-0140,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+149,R01-0143,PREOP.CREAT,107,RANGE,107 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+150,R01-0144,PREOP.LVEF,,BLANK,Left ventricular ejection fraction is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+152,R01-0146,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+154,R01-0147,all,,DUPLICATE,Same MRN and surgery date as sheet row 153; second copy not imported.
+157,R01-0150,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+157,R01-0150,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+157,R01-0150,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+157,R01-0150,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+157,R01-0150,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+157,R01-0150,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+157,R01-0150,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+157,R01-0150,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+158,R01-0151,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+161,R01-0154,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+161,R01-0154,POSTOP.DSCHSTAT,DEAD,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+161,R01-0154,INTRAOP.SURGDAT,2019-07-22,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+161,R01-0154,POSTOP.DTHDAT,2019-07-31,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+161,R01-0154,FU30.MORT30,ALIVE,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+162,R01-0154,all,,DUPLICATE,Same MRN and surgery date as sheet row 161; second copy not imported.
+165,R01-0157,INTRAOP.XCLAMP,181,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+165,R01-0157,INTRAOP.CPBTIME,143,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+166,R01-0158,PREOP.PHTN,,BLANK,Pulmonary hypertension band is blank in the sheet: confirm in the chart (blank is not read as No).
+167,R01-0159,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+172,R01-0164,PREOP.CREAT,61,RANGE,61 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+172,R01-0164,POSTOP.NEWRRT,Y,RRT_AKI3,"New dialysis is Yes, so the KDIGO stage must be 3."
+172,R01-0164,POSTOP.AKISTG,2,RRT_AKI3,"New dialysis is Yes, so the KDIGO stage must be 3."
+173,R01-0165,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+173,R01-0165,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+175,R01-0167,POSTOP.DSCHSTAT,DEAD,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+175,R01-0167,INTRAOP.SURGDAT,2023-05-21,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+175,R01-0167,POSTOP.DTHDAT,2023-06-03,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+175,R01-0167,FU30.MORT30,ALIVE,M30_INHOSP,Died in hospital within 30 days of surgery: 30-day status must be Dead.
+184,R01-0176,INTRAOP.XCLAMP,172,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+184,R01-0176,INTRAOP.CPBTIME,112,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+188,R01-0180,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+189,R01-0181,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+191,R01-0183,INTRAOP.XCLAMP,114,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+191,R01-0183,INTRAOP.CPBTIME,86,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+197,R01-0188,all,,DUPLICATE,Same MRN and surgery date as sheet row 196; second copy not imported.
+203,R01-0194,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+206,R01-0197,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+208,R01-0199,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.CREAT,71,RANGE,71 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+209,R01-0200,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+209,R01-0200,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+210,R01-0201,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+212,R01-0203,PREOP.PHTN,,BLANK,Pulmonary hypertension band is blank in the sheet: confirm in the chart (blank is not read as No).
+214,R01-0205,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+215,R01-0206,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+219,R01-0210,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+222,R01-0212,all,,DUPLICATE,Same MRN and surgery date as sheet row 221; second copy not imported.
+224,R01-0214,INTRAOP.XCLAMP,79,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+224,R01-0214,INTRAOP.CPBTIME,49,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+225,R01-0215,PREOP.PHTN,,BLANK,Pulmonary hypertension band is blank in the sheet: confirm in the chart (blank is not read as No).
+231,R01-0221,PREOP.CREAT,76,RANGE,76 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+231,R01-0221,PREOP.LVEF,,BLANK,Left ventricular ejection fraction is blank in the sheet: confirm in the chart (blank is not read as No).
+231,R01-0221,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+234,R01-0223,all,,DUPLICATE,Same MRN and surgery date as sheet row 233; second copy not imported.
+240,R01-0229,PREOP.CREAT,71,RANGE,71 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+240,R01-0229,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,INTRAOP.CPB,,BLANK,Cardiopulmonary bypass used is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+242,R01-0231,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+250,R01-0239,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+251,R01-0240,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+256,R01-0245,PREOP.CREAT,66,RANGE,66 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+259,R01-0248,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+260,R01-0249,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+264,R01-0253,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+265,R01-0254,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+266,R01-0255,INTRAOP.XCLAMP,89,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+266,R01-0255,INTRAOP.CPBTIME,57,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+269,R01-0258,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+269,R01-0258,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+270,R01-0259,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+271,R01-0260,PREOP.LVEF,,BLANK,Left ventricular ejection fraction is blank in the sheet: confirm in the chart (blank is not read as No).
+271,R01-0260,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+272,R01-0261,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+274,R01-0263,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+280,R01-0269,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+285,R01-0274,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+286,R01-0275,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+287,R01-0276,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+290,R01-0279,INTRAOP.XCLAMP,114,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+290,R01-0279,INTRAOP.CPBTIME,72,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+292,R01-0281,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+292,R01-0281,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+294,R01-0283,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+297,R01-0286,POSTOP.DSCHDAT,2011-04-30,DSCH_GE_SURG,Discharge date is before the date of surgery.
+297,R01-0286,INTRAOP.SURGDAT,2020-04-14,DSCH_GE_SURG,Discharge date is before the date of surgery.
+298,R01-0287,PREOP.CREAT,143,RANGE,143 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+299,R01-0288,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+299,R01-0288,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+301,R01-0290,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+302,R01-0290,all,,DUPLICATE,Same MRN and surgery date as sheet row 301; second copy not imported.
+303,R01-0291,PREOP.LVEF,,BLANK,Left ventricular ejection fraction is blank in the sheet: confirm in the chart (blank is not read as No).
+304,R01-0292,PREOP.CREAT,88,RANGE,88 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+310,R01-0298,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+311,R01-0299,INTRAOP.XCLAMP,78,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+311,R01-0299,INTRAOP.CPBTIME,47,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+312,R01-0300,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+312,R01-0300,INTRAOP.XCLAMP,108,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+312,R01-0300,INTRAOP.CPBTIME,79,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+317,R01-0305,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+317,R01-0305,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+319,R01-0307,INTRAOP.XCLAMP,157,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+319,R01-0307,INTRAOP.CPBTIME,96,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+320,R01-0308,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+320,R01-0308,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+323,R01-0311,INTRAOP.XCLAMP,160,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+323,R01-0311,INTRAOP.CPBTIME,113,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+325,R01-0313,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+328,R01-0316,PREOP.LVEF,,BLANK,Left ventricular ejection fraction is blank in the sheet: confirm in the chart (blank is not read as No).
+332,R01-0320,PREOP.CREAT,65,RANGE,65 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+333,R01-0321,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+336,R01-0324,PREOP.CREAT,46,RANGE,46 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+338,R01-0326,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+338,R01-0326,INTRAOP.XCLAMP,73,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+338,R01-0326,INTRAOP.CPBTIME,40,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+339,R01-0327,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+339,R01-0327,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+340,R01-0328,INTRAOP.XCLAMP,96,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+340,R01-0328,INTRAOP.CPBTIME,56,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+342,R01-0330,PREOP.CREAT,49,RANGE,49 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+343,R01-0331,PREOP.CREAT,88,RANGE,88 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+343,R01-0331,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+343,R01-0331,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+344,R01-0332,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+347,R01-0335,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+351,R01-0339,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+353,R01-0341,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+355,R01-0343,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+356,R01-0344,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+357,R01-0345,INTRAOP.XCLAMP,121,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+357,R01-0345,INTRAOP.CPBTIME,90,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+359,R01-0347,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+359,R01-0347,PREOP.WEIGHT,201,BMI_PLAUS,BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.
+359,R01-0347,PREOP.HEIGHT,162,BMI_PLAUS,BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.
+360,R01-0348,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+360,R01-0348,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+365,R01-0353,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+366,R01-0354,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+367,R01-0355,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+368,R01-0356,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+369,R01-0357,PREOP.CREAT,69,RANGE,69 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+370,R01-0358,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+370,R01-0358,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+372,R01-0360,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+375,R01-0363,PREOP.CREAT,93,RANGE,93 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+377,R01-0365,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+378,R01-0366,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+380,R01-0368,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+381,R01-0369,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+383,R01-0371,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+387,R01-0374,all,,DUPLICATE,Same MRN and surgery date as sheet row 386; second copy not imported.
+390,R01-0377,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+390,R01-0377,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+391,R01-0378,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+394,R01-0381,PREOP.CREAT,100,RANGE,100 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+394,R01-0381,INTRAOP.XCLAMP,166,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+394,R01-0381,INTRAOP.CPBTIME,126,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+399,R01-0386,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.ECA,,BLANK,Extracardiac arteriopathy is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.POORMOB,,BLANK,Poor mobility is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.PRVCSURG,,BLANK,Previous cardiac surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.CLD,,BLANK,Chronic lung disease is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.ACTENDO,,BLANK,Active endocarditis is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.CCS4,,BLANK,CCS class 4 angina is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,PREOP.AORTA,,BLANK,Surgery on the thoracic aorta is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,POSTOP.NEWRRT,,BLANK,New dialysis after surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+400,R01-0387,POSTOP.STROKE,,BLANK,Permanent stroke is blank in the sheet: confirm in the chart (blank is not read as No).
+405,R01-0392,PREOP.CRITPRE,,BLANK,Critical preoperative state is blank in the sheet: confirm in the chart (blank is not read as No).
+413,R01-0400,PREOP.NYHA,,BLANK,NYHA class is blank in the sheet: confirm in the chart (blank is not read as No).
+413,R01-0400,PREOP.DIALYS,,BLANK,On dialysis before surgery is blank in the sheet: confirm in the chart (blank is not read as No).
+414,R01-0401,PREOP.CREAT,57,RANGE,57 mg/dL is outside 0.2 to 15. Looks like umol/L: divide by 88.4.
+418,R01-0405,PREOP.RECMI,,BLANK,Myocardial infarction within 90 days is blank in the sheet: confirm in the chart (blank is not read as No).
+418,R01-0405,PREOP.WEIGHT,200,BMI_PLAUS,BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.
+418,R01-0405,PREOP.HEIGHT,159,BMI_PLAUS,BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.
+418,R01-0405,INTRAOP.XCLAMP,84,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+418,R01-0405,INTRAOP.CPBTIME,49,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+423,R01-0410,INTRAOP.XCLAMP,156,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.
+423,R01-0410,INTRAOP.CPBTIME,111,XCL_LE_CPB,Cross-clamp time is longer than bypass time. Check both times.

@@ -1,0 +1,106 @@
+Study,Form ID,Item ID,Enter,Expected in Viedoc
+R01,DM,DMAGE,18,accepted
+R01,DM,DMAGE,110,accepted
+R01,DM,DMAGE,17,range warning
+R01,DM,DMAGE,111,range warning
+R01,DM,DMAGE,(left empty),required warning
+R01,DM,SEX,(left empty),required warning
+R01,DM,ETHNIC,(left empty),required warning
+R01,DM,RACE,(left empty),required warning
+R01,PREOP,ADMDAT,(left empty),required warning
+R01,PREOP,HEIGHT,120,accepted
+R01,PREOP,HEIGHT,220,accepted
+R01,PREOP,HEIGHT,119,range warning
+R01,PREOP,HEIGHT,221,range warning
+R01,PREOP,HEIGHT,(left empty),required warning
+R01,PREOP,WEIGHT,30,accepted
+R01,PREOP,WEIGHT,250,accepted
+R01,PREOP,WEIGHT,29.900000000000002,range warning
+R01,PREOP,WEIGHT,250.10000000000002,range warning
+R01,PREOP,WEIGHT,(left empty),required warning
+R01,PREOP,CREAT,0.2,accepted
+R01,PREOP,CREAT,15,accepted
+R01,PREOP,CREAT,0.19,range warning
+R01,PREOP,CREAT,15.01,range warning
+R01,PREOP,CREAT,(left empty),required warning
+R01,PREOP,DIALYS,(left empty),required warning
+R01,PREOP,DIABETES,(left empty),required warning
+R01,PREOP,ECA,(left empty),required warning
+R01,PREOP,POORMOB,(left empty),required warning
+R01,PREOP,PRVCSURG,(left empty),required warning
+R01,PREOP,CLD,(left empty),required warning
+R01,PREOP,ACTENDO,(left empty),required warning
+R01,PREOP,CRITPRE,(left empty),required warning
+R01,PREOP,NYHA,(left empty),required warning
+R01,PREOP,CCS4,(left empty),required warning
+R01,PREOP,LVEF,5,accepted
+R01,PREOP,LVEF,80,accepted
+R01,PREOP,LVEF,4,range warning
+R01,PREOP,LVEF,81,range warning
+R01,PREOP,LVEF,(left empty),required warning
+R01,PREOP,RECMI,(left empty),required warning
+R01,PREOP,PASP,10,accepted
+R01,PREOP,PASP,120,accepted
+R01,PREOP,PASP,9,range warning
+R01,PREOP,PASP,121,range warning
+R01,PREOP,PHTN,(left empty),required warning
+R01,PREOP,URGENCY,(left empty),required warning
+R01,PREOP,WEIGHTINT,(left empty),required warning
+R01,PREOP,AORTA,(left empty),required warning
+R01,INTRAOP,SURGDAT,(left empty),required warning
+R01,INTRAOP,PROC,(left empty),required warning
+R01,INTRAOP,NUMDIST,0,accepted
+R01,INTRAOP,NUMDIST,8,accepted
+R01,INTRAOP,NUMDIST,-1,range warning
+R01,INTRAOP,NUMDIST,9,range warning
+R01,INTRAOP,CPB,(left empty),required warning
+R01,INTRAOP,CPBTIME,0,accepted
+R01,INTRAOP,CPBTIME,900,accepted
+R01,INTRAOP,CPBTIME,-1,range warning
+R01,INTRAOP,CPBTIME,901,range warning
+R01,INTRAOP,CPBTIME,(left empty),required warning
+R01,INTRAOP,XCLAMP,0,accepted
+R01,INTRAOP,XCLAMP,600,accepted
+R01,INTRAOP,XCLAMP,-1,range warning
+R01,INTRAOP,XCLAMP,601,range warning
+R01,INTRAOP,XCLAMP,(left empty),required warning
+R01,INTRAOP,CIRCARR,(left empty),required warning
+R01,INTRAOP,CIRCTIME,0,accepted
+R01,INTRAOP,CIRCTIME,180,accepted
+R01,INTRAOP,CIRCTIME,-1,range warning
+R01,INTRAOP,CIRCTIME,181,range warning
+R01,INTRAOP,CIRCTIME,(left empty),required warning
+R01,INTRAOP,LOWTEMP,10,accepted
+R01,INTRAOP,LOWTEMP,37.5,accepted
+R01,INTRAOP,LOWTEMP,9.9,range warning
+R01,INTRAOP,LOWTEMP,37.6,range warning
+R01,INTRAOP,IABP,(left empty),required warning
+R01,INTRAOP,TXRBC,0,accepted
+R01,INTRAOP,TXRBC,60,accepted
+R01,INTRAOP,TXRBC,-1,range warning
+R01,INTRAOP,TXRBC,61,range warning
+R01,INTRAOP,TXPLT,0,accepted
+R01,INTRAOP,TXPLT,40,accepted
+R01,INTRAOP,TXPLT,-1,range warning
+R01,INTRAOP,TXPLT,41,range warning
+R01,POSTOP,DSCHDAT,(left empty),required warning
+R01,POSTOP,DSCHSTAT,(left empty),required warning
+R01,POSTOP,DTHDAT,(left empty),required warning
+R01,POSTOP,AKISTG,(left empty),required warning
+R01,POSTOP,NEWRRT,(left empty),required warning
+R01,POSTOP,STROKE,(left empty),required warning
+R01,POSTOP,REOPBLD,(left empty),required warning
+R01,POSTOP,NEWAF,(left empty),required warning
+R01,POSTOP,DSWI,(left empty),required warning
+R01,POSTOP,VENTHRS,0,accepted
+R01,POSTOP,VENTHRS,2000,accepted
+R01,POSTOP,VENTHRS,-0.1,range warning
+R01,POSTOP,VENTHRS,2000.1000000000001,range warning
+R01,POSTOP,VENTHRS,(left empty),required warning
+R01,POSTOP,ICUHRS,0,accepted
+R01,POSTOP,ICUHRS,5000,accepted
+R01,POSTOP,ICUHRS,-1,range warning
+R01,POSTOP,ICUHRS,5001,range warning
+R01,FU30,MORT30,(left empty),required warning
+R01,FU30,READM30,(left empty),required warning
+R01,FU30,FUDAT,(left empty),required warning

@@ -1,0 +1,425 @@
+MRN,Patient,Surg Date,Adm Date,D/C Date,Age,Sex,Wt,Ht (cm),Creat,HD pre-op,Diabetes,ECA,Poor mobility,Prior cardiac surg,CLD,Endocarditis,Critical,NYHA,CCS4,EF,MI <90d,PH,Urgency,Procedure weight,Thoracic aorta,On pump,CPB min,XC min,AKI stage,New HD,Stroke,Vent hrs,D/C status,30d status,Notes
+8289107,"Brennan, Bernard",11-Dec-24,11-Dec-24,14-Dec-24,75,male,84.9,158,1.05,0,no,0,0,0,1,0,0,NYHA III,0,45,0,no,elective,single non-CABG,0,1,128,101,1,0,0,4.7,alive,alive,ECMO not used
+7843844,"Kowalczyk, Calvin",1/19/24,1/19/24,45313,65,male,85.1,187,1.02,N,None,Y,N,N,N,N,,2,N,36,N,,Emergent,CABG only,N,Y,92,63,0,N,N,6.3,Home,Alive,"AF post-op, amio"
+5550952,"Thibodeaux, Priya",2021-01-02,2021-01-02,2021-01-05,73,M,116.3,173,1.19,no,diet,no,no,no,no,no,no,III,no,52,yes,none,Salvage,Isolated CABG,no,yes,91,52,none,no,no,64.6,Home,alive,transferred from OSH
+6034563,"Achebe, Rudy",1/11/23,1/11/23,1/17/23,66,male,105,177,1.01,no,none,no,no,no,no,yes,no,II,yes,51,no,moderate,Elective,single non-CABG,yes,yes,98,149,0,no,no,20.5,alive,Alive,
+9881672,"Quintero, Tomas",12/11/2019,43808,12/19/2019,64,male,63.7,166,1.63,no,oral,no,no,no,no,no,no,3,no,73,no,no,urgent,CABG only,no,yes,86,53,0,no,no,4,alive,Alive,transferred from OSH
+8724621,"Thibodeaux, Bernard",27-Mar-24,45377,12-Apr-24,53,Male,111.9,174,1.77,N,diet,Y,N,N,N,N,N,class 3,N,64,N,no,elective,Isolated CABG,N,Y,110,76,stage 3,N,N,2,Home,alive,
+6901983,"Achebe, Rudy",8/17/2023,8/17/2023,8/27/2023,67,Male,68,168,0.92,N,no,N,N,N,N,N,N,3,N,52,N,none,Elective,Isolated CABG,N,Y,82,56,0,N,N,4,alive,Dead,daughter (Grace Achebe) is HCP
+7040114,"Brennan, Calvin",1/22/2024,1/21/2024,1/28/2024,72,M,93.9,182,1.54,N,no,N,N,N,N,N,N,3,N,51,N,no,urgent,CABG only,N,Y,128,73,1,N,N,29.4,alive,alive,
+7570377,"Yilmaz, Yvonne",2020-07-27,2020-07-25,2011-08-05,68,M,103.7,191,0.91,,no,,,,,,,NYHA III,,47,,none,Urgent,single non-CABG,,x,75,56,none,,,1.4,Alive,Alive,
+8742268,"Halvorsen, Mae",10/26/2019,10/23/2019,11/8/2019,69,M,87.1,169,1.62,no,none,no,no,no,no,no,no,1,no,73,yes,no,Urgent,2 procedures,no,yes,171,110,none,no,no,7.3,Home,Alive,
+8742268,"Halvorsen, Mae",10/26/2019,10/23/2019,11/8/2019,69,M,87.1,169,1.62,no,none,no,no,no,no,no,no,1,no,73,yes,no,Urgent,2 procedures,no,yes,171,110,none,no,no,7.3,Home,Alive,see above
+7573531,"Lindqvist, Rosa",2021-06-24,2021-06-22,2021-06-30,54,female,74.1,161,0.52,,Oral,,,,,,,IV,,60,,none,urgent,Isolated CABG,,x,135,78,stage 1,,,5.9,Home,alive,
+7812583,"Nakamura, Desmond",2022-08-25,2022-08-24,2022-08-31,63,male,81.1,178,0.74,0,oral,0,0,0,0,0,0,2,0,64,0,no,Urgent,single non-CABG,0,1,84,57,none,0,0,14.7,Home,alive,
+9124239,"Nakamura, Lena",2/16/2021,2/15/2021,2/20/2021,61,Male,79.6,178,0.76,N,IDDM,N,N,N,N,N,N,3,N,59,N,no,Elective,single non-CABG,N,Y,128,101,none,N,N,16,Home,alive,
+6004659,"Halvorsen, Imani",4/6/21,4/5/21,4/11/21,76,M,74.1,181,0.7,no,metformin,no,no,no,no,no,no,3,no,53,yes,mod,Urgent,Isolated CABG,no,yes,118,87,none,no,no,26.1,Home,alive,
+6093031,"Whitlock, Yvonne",2/21/2021,2/21/2021,3/6/2021,66,male,97.9,162,0.81,no,None,no,no,no,no,no,no,1,no,67,no,no,Elective,CABG only,no,yes,60,40,none,no,no,12.6,Alive,Alive,
+9479562,"Quintero, Calvin",7/3/2024,7/2/2024,7/13/2024,53,Male,112.8,186,0.71,N,none,N,N,N,N,N,N,II,N,74%,N,sev,Elective,2 procedures,Y,Y,142,102,none,N,N,12.8,alive,Alive,
+6605457,"Delgado, Mae",3/31/2023,3/31/2023,4/4/2023,77,male,102,192,4.71,Y,none,N,N,N,Y,N,N,2,N,58,,mod,Emergency,CABG only,N,N,,,0,N,N,19,Alive,Alive,"AF post-op, amio"
+9792604,"Castellanos, Ingrid",8/24/2019,8/23/2019,9/2/2019,69,male,94.4,178,0.94,N,no,N,Y,N,N,N,N,class 2,N,56,N,none,elective,Isolated CABG,N,Y,126,88,stage 1,N,N,11.2,alive,Alive,MRN 9792604 dup chart?
+8805009,"Delgado, Grace",7/24/2022,7/24/2022,44775,63,male,109.6,171,0.56,0,no,0,0,0,0,0,0,II,0,65,0,mod,elective,CABG only,0,1,82,61,0,0,0,1.1,Alive,alive,
+7512922,"Pemberton, Dorothy",7/10/2024,7/10/2024,7/25/2024,62,Male,74.3,173,0.88,no,no,no,no,no,no,no,yes,NYHA II,no,48,no,no,Emergency,CABG only,no,yes,153,90,2,yes,no,10.4,Home,Alive,
+4261620,"Thibodeaux, Harold",7/30/2021,7/25/2021,8/6/2021,70,male,89.1,174,1.21,no,metformin,no,no,no,no,no,no,1,no,65,no,no,Urgent,single non-CABG,no,yes,212,127,none,no,no,3.5,Alive,alive,
+5032436,"Whitlock, Imani",01-Oct-23,29-Sep-23,08-Oct-23,61,M,243 lbs,179,1.46,N,metformin,N,N,N,Y,N,N,2,N,42,N,no,elective,2 procedures,N,Y,191,145,0,N,N,11.6,Alive,Alive,
+8374472,"Whitlock, Mae",7/23/2021,7/23/2021,8/1/2021,59,male,67.6,170,1.08,0,no,0,0,0,0,0,0,3,0,50,0,no,Emergent,2 procedures,0,1,126,97,none,0,0,12.7,Alive,alive,
+9244661,"Delgado, Grace",8/3/21,8/2/21,8/10/21,70,Female,67.6,155,0.75,,oral,,,,x,,,2,,40,,none,elective,CABG only,,x,189,143,none,,,8.6,Alive,Alive,IABP pre-op
+4308730,"Nakamura, Walter",19-Sep-19,16-Sep-19,22-Sep-19,54,M,76.2,182,0.89,N,diet,N,N,N,Y,N,N,NYHA III,N,51,N,none,urgent,single non-CABG,N,Y,119,89,none,N,N,3,Home,Alive,
+4393645,"Thibodeaux, Grace",5/18/2023,5/17/2023,5/28/2023,57,Male,104,188,1.07,no,Insulin,no,no,no,no,no,no,2,no,55%,yes,no,elective,single non-CABG,no,yes,73,53,0,no,no,36.3,alive,Alive,
+7350112,"Quintero, Otis",2023-10-27,2023-10-26,2023-10-30,66,Male,157 lbs,168,0.91,,diet,,,,,,,NYHA III,,50,,none,elective,Isolated CABG,,x,143,100,none,,,6.4,Home,alive,
+5283729,"Whitlock, Priya",2/21/2024,2/19/2024,2/29/2024,70,male,104,180,1.28,no,Insulin,no,no,no,no,no,no,I,no,43,no,no,elective,CABG only,no,no,,,2,no,no,6.8,Alive,Alive,ECMO not used
+7660221,"Osei, Otis",11/30/2019,11/29/2019,12/10/2019,59,M,83.2,173,81,N,None,N,Y,N,N,N,N,2,N,59,N,moderate,Elective,single non-CABG,N,Y,241,161,none,N,N,9.8,alive,alive,
+5126600,"Delgado, Otis",8/8/2019,8/6/2019,8/16/2019,67,male,108.8,185,72,N,oral,N,N,N,Y,N,N,3,N,59,N,moderate,elective,Isolated CABG,N,Y,77,51,none,N,N,11.7,Home,alive,
+4128578,"Osei, Lena",10/9/2020,10/7/2020,10/19/2020,50,M,52.1,175,0.64,no,Oral,no,no,no,no,no,no,NYHA II,no,54,no,sev,Urgent,Isolated CABG,no,yes,159,119,none,no,no,6.4,alive,Alive,
+6039575,"Yilmaz, Elias",5/1/2023,4/30/2023,5/13/2023,57,F,231 lbs,177,0.75,N,Oral,Y,N,N,N,N,N,2,Y,46,N,moderate,elective,CABG only,N,Y,140,101,none,N,N,15.7,Home,Alive,
+7302228,"Okafor, Rudy",2022-06-10,2022-06-07,2022-06-13,55,M,120.3,177,0.7,,none,,,,,,,NYHA IV,,44,,none,urgent,CABG only,,x,96,58,1,,,15.5,alive,Alive,
+6803644,"Marchetti, Dorothy",4/30/2024,4/29/2024,5/3/2024,77,male,169 lbs,180,1.46,N,no,N,N,N,Y,N,N,1,N,63,N,severe,elective,Isolated CABG,N,Y,53,39,0,N,N,25.1,alive,alive,MRN 6803644 dup chart?
+6715506,"Marchetti, Dorothy",7/29/2022,7/28/2022,8/7/2022,57,Male,86.8,179,0.51,,no,,,,,,,IV,,59,,no,Elective,single non-CABG,,x,140,103,0,,,3.6,Home,Alive,"chart incomplete, see op note"
+8746094,"Ellery, Grace",2022-11-07,2022-11-07,2022-11-12,59,Male,49.7,171,1.26,no,insulin,no,no,no,no,no,no,II,no,75,no,none,Elective,2 procedures,no,yes,146,115,stage 1,no,no,1.9,Home,Alive,
+5937232,"Ramaswamy, Lena",16-Nov-19,15-Nov-19,22-Nov-19,63,male,89,184,1.43,,None,,,x,,,,I,,55,,no,elective,CABG only,,x,48,38,0,,,4.2,Alive,Alive,
+8210275,"Delgado, Nadia",7/4/2020,7/3/2020,7/14/2020,63,M,125 lb,174,1.22,N,no,N,N,N,N,N,N,3,,56,Y,no,urgent,2 procedures,N,Y,136,99,0,N,N,37.6,Alive,alive,
+5155705,"Quintero, Marcus",11/16/2019,11/15/2019,11/19/2019,73,Male,73.5,171,0.78,N,Oral,N,N,N,N,N,N,3,N,71,Y,none,urgent,CABG only,N,Y,120,81,0,N,N,19.1,alive,Alive,
+8804895,"Fairbanks, Harold",1/2/2021,1/2/2021,1/12/2021,66,Male,100.9,185,1.2,N,IDDM,N,N,N,N,N,N,II,Y,54,N,no,Elective,Isolated CABG,N,Y,123,68,0,N,N,11.2,Home,Alive,
+5544349,"Ramaswamy, Calvin",45274,12/11/2023,12/22/2023,63,female,61.5,148,0.52,0,Diet only,0,0,0,0,0,0,class 2,0,64,0,severe,Urgent,3+,0,1,151,88,2,0,0,11,Home,Alive,
+7907695,"Yilmaz, Priya",5/2/2024,5/2/2024,45420,60,Male,73.9,164,1.07,0,no,0,0,0,0,0,0,III,0,35,0,none,elective,single non-CABG,0,1,132,95,0,0,0,15.6,Alive,Alive,
+4990804,"Thibodeaux, Priya",9/18/20,9/17/20,9/21/20,67,Male,83.7,160,0.86,N,metformin,N,N,N,N,N,N,I,N,52,N,mod,elective,Isolated CABG,N,Y,71,41,0,N,N,4.5,Alive,alive,
+8633287,"Thibodeaux, Imani",28-Nov-24,28-Nov-24,10-Dec-24,62,male,85.6,170,0.86,no,None,no,no,no,yes,no,no,4,no,41-45,no,none,Elective,Isolated CABG,no,yes,68,42,0,no,no,5.4,Alive,Alive,returned to OR? see note
+7684936,"Nakamura, Ingrid",14-Mar-22,13-Mar-22,22-Mar-22,69,Male,112.7,180,0.91,N,oral,N,N,N,Y,N,N,1,N,68,N,none,Elective,CABG only,N,Y,115,66,0,N,N,13.7,Alive,Alive,
+6139263,"Ellery, Ingrid",10/6/2019,10/3/2019,10/15/2019,63,male,115.1,186,0.93,no,Insulin,no,no,no,no,no,no,1,no,67,no,,Urgent,single non-CABG,no,yes,183,120,1,no,no,2.6,Alive,alive,
+5999366,"Halvorsen, Calvin",1/13/20,1/13/20,1/22/20,55,M,243 lb,182,0.87,no,None,no,no,no,no,no,no,class 2,no,58,no,no,Elective,single non-CABG,no,yes,183,103,none,no,no,3,Alive,alive,
+8435314,"Marchetti, Mae",2/19/2019,2/18/2019,2/23/2019,64,Male,110.6,171,0.92,N,insulin,N,N,N,Y,N,N,3,N,66,N,,Elective,Isolated CABG,N,Y,67,45,0,N,N,11.5,Alive,Alive,
+8154799,"Osei, Grace",2023-09-25,2023-09-22,2023-09-28,64,M,103.3,184,0.71,N,oral,N,N,N,N,N,N,NYHA II,N,54,N,no,urgent,2 procedures,N,Y,175,116,0,N,N,8.8,alive,alive,"chart incomplete, see op note"
+8154799,"Osei, Grace",2023-09-25,2023-09-22,2023-09-28,64,M,103.3,184,0.71,N,oral,N,N,N,N,N,N,NYHA II,N,54,N,no,urgent,2 procedures,N,Y,175,116,0,N,N,8.8,alive,alive,"chart incomplete, see op note"
+7847638,"Achebe, Rosa",7/19/23,7/19/23,7/29/23,57,male,127.2,179,6.45,Y,none,N,N,Y,N,N,N,III,N,56,Y,no,Elective,2 procedures,N,Y,131,90,none,N,N,4.8,Expired,alive,
+9821492,"Quintero, Harold",11/11/2020,11/10/2020,11/18/2020,77,Male,94.3,171,1.11,N,None,N,N,N,N,N,N,2,N,52,N,none,urgent,Isolated CABG,N,Y,90,59,0,N,N,1.4,Home,Alive,"AF post-op, amio"
+6134194,"Yilmaz, Marcus",3/9/2021,3/8/2021,3/16/2021,75,male,92.1,175,0.97,,none,,,,,,,3,,51,,no,Elective,Isolated CABG,,x,125,82,0,,,7.8,Home,Alive,
+4943052,"Fairbanks, Grace",12/3/19,11/28/19,12/17/19,83,male,271 lb,170,1.34,N,insulin,N,N,N,N,N,N,4,N,53,N,moderate,urgent,2 procedures,N,Y,207,139,stage 1,N,N,2.1,alive,Alive,
+8567326,"Thibodeaux, Ingrid",21-Aug-20,21-Aug-20,25-Aug-20,65,M,73.7,179,1.11,N,oral,N,N,N,N,N,N,class 2,N,60,N,sev,elective,Isolated CABG,N,Y,111,65,0,N,N,14.4,Home,alive,
+6417234,"Whitlock, Otis",18-Jul-24,45490,28-Jul-24,49,M,68.7,170,1.21,N,Oral,N,N,N,N,N,N,,N,37%,N,no,urgent,single non-CABG,N,Y,44,78,0,N,N,3.3,Home,Alive,
+9339812,"Castellanos, Dorothy",44176,12/11/2020,12/18/2020,65,M,130.1,184,2.46,N,insulin,N,N,N,Y,N,N,1,N,53,N,no,elective,single non-CABG,N,Y,182,113,none,N,N,7.2,Home,alive,
+9710686,"Marchetti, Marcus",6/21/2020,6/21/2020,44010,64,male,66.4,179,0.95,no,oral,no,no,no,no,no,no,II,no,,no,none,elective,CABG only,no,yes,123,97,none,no,no,11.5,alive,alive,IABP pre-op
+4087748,"Abernathy, Grace",8/10/22,8/10/22,8/13/22,49,Male,79.7,174,100,no,none,no,no,no,no,no,no,1,no,62,no,no,Elective,Isolated CABG,no,no,,,0,no,no,12,Home,Alive,
+6387244,"Lindqvist, Desmond",15-Sep-20,15-Sep-20,24-Sep-20,61,male,133.5,174,1.32,no,no,no,no,no,no,no,no,2,no,49,no,moderate,Elective,CABG only,no,yes,90,65,stage 1,no,no,6.2,alive,Alive,
+7021045,"Marchetti, Otis",1/2/2019,12/30/2018,1/15/2019,57,M,60.9,164,1.04,N,oral,N,N,N,N,N,N,2,N,44%,N,none,urgent,single non-CABG,N,Y,74,48,0,N,N,2.3,Alive,Alive,
+7031638,"Marchetti, Walter",12/14/21,12/14/21,12/21/21,84,M,109.3,180,1.09,N,no,N,N,N,N,N,N,1,N,46,N,severe,elective,Isolated CABG,N,N,,,none,N,N,8.2,Alive,Alive,
+4632411,"Marchetti, Yvonne",4/26/2021,4/26/2021,5/7/2021,77,male,105.1,189,0.86,N,Insulin,Y,N,N,N,N,N,II,N,53,N,no,elective,CABG only,N,Y,150,104,0,N,N,13.5,alive,alive,
+5953952,"Fairbanks, Otis",9/13/24,9/12/24,9/22/24,74,female,101,168,0.72,0,no,0,0,0,0,0,0,III,0,48,0,mod,elective,single non-CABG,0,1,177,133,2,1,0,6.7,Home,Alive,returned to OR? see note
+5694756,"Kowalczyk, Mae",2/25/2024,2/17/2024,3/1/2024,69,female,53.2,157,1.2,N,metformin,N,Y,N,N,N,N,II,N,55,N,none,Urgent,single non-CABG,N,Y,225,142,stage 1,N,N,9,alive,unknown,
+4064559,"Whitlock, Rudy",3/5/2019,2/28/2019,3/21/2019,64,male,94.7,182,0.93,,None,,,,,,,4,,57,,none,urgent,Isolated CABG,,,,,2,,,14.6,Alive,alive,
+4064559,"Whitlock, Rudy",3/5/2019,2/28/2019,3/21/2019,64,male,94.7,182,0.93,,None,,,,,,,4,,57,,none,urgent,Isolated CABG,,,,,2,,,14.6,Alive,alive,see above
+9386911,"Thibodeaux, Desmond",4/21/2023,4/20/2023,4/24/2023,53,M,89.7,188,1.31,N,none,,N,N,N,N,N,1,N,56,N,moderate,elective,single non-CABG,Y,Y,58,36,0,N,N,4.2,Home,alive,
+5127901,"Okafor, Elias",3/22/2023,3/22/2023,4/3/2023,47,M,65.4,167,1.53,N,none,N,N,Y,Y,N,N,2,N,43,N,none,Elective,Isolated CABG,N,Y,89,57,none,N,N,3.8,Home,Alive,
+6715296,"Quintero, Rosa",1/1/2024,12/31/2023,1/9/2024,49,Male,82.2,177,87,N,None,N,N,N,N,N,N,3,N,52,N,mod,Elective,Isolated CABG,N,N,,,0,N,N,7.3,Alive,alive,
+9749409,"Ellery, Rosa",1/19/2024,1/17/2024,1/27/2024,73,Male,80.4,180,1.24,,None,,,,,,,III,,,,none,Urgent,CABG only,,x,113,79,stage 1,,,4.7,Home,Alive,
+9782962,"Pemberton, Rosa",45594,10/27/2024,11/3/2024,63,male,231,181,0.79,no,oral,yes,no,no,no,no,no,2,no,35,no,none,urgent,single non-CABG,no,yes,108,72,none,no,no,16.1,alive,Alive,
+4026770,"Yilmaz, Otis",2/22/2022,2/22/2022,2/28/2022,72,M,196 lb,169,1.4,N,none,N,N,N,N,N,N,II,N,66,N,mod,Elective,single non-CABG,N,Y,161,104,stage 1,N,N,5.4,Home,alive,
+7999463,"Quintero, Marcus",12/4/2023,12/3/2023,12/8/2023,67,M,129.6,178,88,N,no,N,N,Y,N,N,N,NYHA II,N,36,N,none,Elective,CABG only,N,Y,104,70,none,N,N,5.8,Home,Alive,
+9413363,"Ellery, Elias",2/25/2020,2/25/2020,3/11/2020,68,M,86,188,0.86,N,no,N,N,N,Y,N,N,2,N,41,N,none,Elective,single non-CABG,N,Y,135,103,none,N,N,15.5,alive,alive,
+5261046,"Ellery, Ingrid",4/8/2024,4/7/2024,4/13/2024,48,female,97.6,160,1.02,,none,,,,,x,,3,x,56,x,none,elective,Isolated CABG,,x,114,67,1,,,12.4,Home,alive,
+4916021,"Nakamura, Bernard",11/17/21,11/17/21,11/20/21,53,Male,115.8,177,0.89,no,None,no,no,no,yes,no,no,3,no,55,yes,no,Salvage,Isolated CABG,no,yes,99,67,stage 1,no,no,10.1,Home,Alive,
+9662706,"Whitlock, Priya",01-Apr-19,27-Mar-19,10-Apr-19,57,male,86.6,176,0.91,0,none,0,0,0,0,1,0,4,0,47,0,mod,Urgent,CABG only,0,1,102,62,none,0,0,5.7,alive,alive,
+9979901,"Osei, Harold",11/18/2021,11/17/2021,11/29/2021,60,male,61.1,174,0.97,no,Diet only,no,no,no,no,no,no,I,no,58,no,none,elective,CABG only,no,yes,152,118,none,no,no,4.1,Home,alive,
+8796639,"Fairbanks, Otis",44233,05-Feb-21,09-Feb-21,70,Male,83,165,1.21,N,no,N,N,N,N,N,N,II,Y,39,N,no,Elective,2 procedures,N,Y,96,75,0,N,N,9.3,alive,alive,
+8758484,"Quintero, Yvonne",09-Jan-23,07-Jan-23,19-Jan-23,64,Male,225 lbs,170,1.26,no,oral,yes,no,no,no,no,no,,no,63,no,none,Elective,CABG only,no,no,,,0,no,no,4.5,Home,alive,IABP pre-op
+6787945,"Lindqvist, Imani",12/30/2020,12/29/2020,1/9/2021,66,male,50.6,161,0.93,N,None,N,N,N,Y,N,N,III,N,51,N,no,urgent,Isolated CABG,N,Y,79,54,stage 1,N,N,2.3,alive,Alive,
+4329828,"Halvorsen, Marcus",2/12/21,2/11/21,2/18/21,69,female,191 lb,154,1.27,,metformin,,,,,,,3,,59,,no,urgent,2 procedures,,x,211,156,stage 1,,,2.5,Alive,Alive,
+9691898,"Quintero, Otis",4/28/2024,4/20/2024,5/12/2024,71,male,108.5,176,1.09,,no,x,,,,,,1,x,55,,mod,urgent,CABG only,,x,151,112,0,,,14.2,Alive,alive,
+6713178,"Fairbanks, Grace",7/6/2019,7/6/2019,7/14/2019,86,M,91.2,163,1.6,N,no,N,N,N,N,N,N,3,N,59,N,none,Emergency,CABG only,N,Y,113,88,0,N,N,2.9,Alive,Alive,
+8468944,"Ellery, Marcus",45596,10/30/2024,11/10/2024,67,M,99.4,186,0.98,no,no,no,no,no,no,no,no,class 3,no,35,no,no,Elective,CABG only,no,no,,,none,no,no,9.1,Alive,alive,
+8946026,"Achebe, Grace",9/11/21,44447,9/14/21,54,Female,77,159,64,N,none,N,N,N,N,N,,2,N,40,Y,no,urgent,2 procedures,N,Y,129,84,none,N,N,10.8,alive,Alive,
+8397742,"Castellanos, Desmond",10/16/2019,10/15/2019,10/24/2019,60,Male,77.8,165,4.99,x,no,,,,,,,II,,69,,none,urgent,single non-CABG,,x,106,70,0,,,15.9,alive,Alive,
+5374505,"Ramaswamy, Rudy",02-Jan-22,01-Jan-22,09-Jan-22,65,M,95.9,187,1.47,0,oral,0,0,0,0,0,0,,0,56-60,0,none,Elective,CABG only,0,1,105,67,none,0,0,21.7,alive,alive,
+8634466,"Lindqvist, Tomas",10/20/2019,10/20/2019,10/23/2019,71,M,77.8,184,0.91,0,no,0,0,0,0,0,0,IV,0,46,0,mod,elective,Isolated CABG,0,1,96,54,none,0,0,10.2,Alive,Alive,
+9598629,"Halvorsen, Marcus",4/28/2021,4/28/2021,5/2/2021,64,F,62.1,152,0.57,N,oral,N,N,N,N,N,N,2,N,48,N,none,Elective,CABG only,N,Y,111,84,none,N,N,14.5,Home,Alive,
+4710383,"Nakamura, Rosa",1/12/2021,1/11/2021,1/17/2021,54,male,105.5,184,1.13,N,None,N,N,N,N,N,N,2,N,58,,moderate,elective,Isolated CABG,N,N,,,0,N,N,4.8,Home,alive,
+7394476,"Ramaswamy, Rudy",10/3/2022,10/2/2022,10/11/2022,72,M,80.4,172,0.91,N,Oral,N,N,N,N,N,N,2,Y,60,N,no,elective,CABG only,N,Y,102,78,0,N,N,6.8,alive,Alive,
+5939825,"Osei, Otis",3/24/2022,3/22/2022,3/29/2022,51,Male,130.4,178,0.85,no,none,yes,no,no,no,no,no,NYHA III,no,58-62,no,none,Urgent,CABG only,no,yes,52,29,0,no,no,15,Home,alive,
+4534120,"Pemberton, Calvin",6/29/2024,45470,7/5/2024,58,M,108.6,181,1.1,no,no,no,no,no,yes,no,no,3,no,27,no,severe,urgent,CABG only,no,yes,121,76,0,no,no,6.7,Home,alive,returned to OR? see note
+4534120,"Pemberton, Calvin",6/29/2024,45470,7/5/2024,58,M,108.6,181,1.1,no,no,no,no,no,yes,no,no,3,no,27,no,severe,urgent,CABG only,no,yes,121,76,0,no,no,6.7,Home,alive,returned to OR? see note
+7449372,"Thibodeaux, Rudy",10/10/2021,10/10/2021,10/16/2021,63,female,77,157,1.26,no,none,no,no,no,no,no,no,1,no,50,no,severe,elective,single non-CABG,no,yes,181,120,0,no,no,8.9,Home,Alive,
+8467585,"Fairbanks, Walter",24-Aug-22,24-Aug-22,03-Sep-22,68,male,112.1,174,63,N,None,N,Y,N,N,N,N,I,N,55,N,no,Emergent,CABG only,N,Y,187,149,stage 2,N,N,10.7,alive,Alive,
+5486995,"Thibodeaux, Walter",7/9/2020,7/9/2020,7/12/2020,69,M,100.7,184,0.93,N,None,N,N,N,N,N,N,class 4,N,41,N,no,elective,single non-CABG,N,Y,204,159,none,N,N,5.7,Home,alive,
+5706286,"Osei, Harold",7/2/23,7/2/23,7/14/23,63,male,53,174,1.19,0,None,0,0,0,0,0,0,IV,0,57,0,moderate,Elective,2 procedures,0,1,132,78,0,0,0,1,Home,alive,
+5933791,"Brennan, Marcus",7/20/2020,7/18/2020,7/26/2020,59,Male,98.2,181,0.56,,Oral,,,,x,,,II,,46,,none,elective,single non-CABG,x,x,83,106,0,,,8.8,alive,alive,
+7553107,"Pemberton, Marcus",4/2/2020,4/1/2020,4/14/2020,71,Male,203 lb,169,80,,Diet only,x,,,,,,NYHA II,,66,,,elective,CABG only,,x,181,137,none,,,5.2,alive,Alive,
+9564880,"Fairbanks, Nadia",1/19/2023,1/16/2023,44948,83,M,87.8,187,1.27,N,oral,N,N,N,N,N,,II,N,43,N,none,urgent,single non-CABG,Y,Y,173,114,0,N,N,2.8,Home,Alive,
+9814702,"Pemberton, Mae",2/25/2022,2/24/2022,2/28/2022,58,Female,83.8,165,1,N,no,Y,N,Y,N,N,Y,2,N,40,N,none,Urgent,single non-CABG,N,Y,122,89,0,N,N,3.2,Alive,alive,
+9307404,"Lindqvist, Dorothy",9/3/2024,9/2/2024,9/7/2024,50,Female,93.1,160,0.83,N,no,Y,N,N,N,N,N,II,N,52,N,moderate,Urgent,Isolated CABG,N,N,,,0,N,N,5,Alive,Alive,
+9819768,"Ellery, Bernard",11/16/2022,11/15/2022,11/21/2022,74,male,95.4,177,1.46,N,metformin,N,N,N,N,N,N,NYHA III,N,50,N,none,Urgent,2 procedures,N,Y,124,69,none,N,N,12.1,alive,Alive,
+6256743,"Fairbanks, Calvin",4/9/2023,4/8/2023,4/16/2023,49,Male,114.3,180,7.38,Y,None,N,N,N,N,N,N,II,N,75,N,none,elective,single non-CABG,Y,Y,147,108,0,N,N,5.8,Alive,alive,
+6256743,"Fairbanks, Calvin",4/9/2023,4/8/2023,4/16/2023,49,Male,114.3,180,7.38,Y,None,N,N,N,N,N,N,II,N,75,N,none,elective,single non-CABG,Y,Y,147,108,0,N,N,5.8,Alive,alive,see above
+7751168,"Achebe, Dorothy",3/24/2022,3/24/2022,3/29/2022,54,M,256 lbs,181,1.04,N,none,N,N,N,N,N,N,III,N,48%,Y,moderate,Elective,Isolated CABG,N,Y,115,66,none,N,N,6.1,Home,Alive,
+7898595,"Castellanos, Otis",2024-03-08,2024-03-07,2024-03-14,62,male,93.2,165,0.75,no,oral,no,no,no,no,no,no,1,no,57-61,no,no,Elective,CABG only,no,no,,,0,no,no,27.4,Home,alive,
+8292328,"Marchetti, Tomas",8/8/2019,8/8/2019,8/17/2019,67,M,87.4,177,1.15,0,diet,0,0,0,0,0,0,I,0,65,0,no,Elective,Isolated CABG,0,1,118,67,none,0,0,4,Home,alive,
+6179375,"Thibodeaux, Elias",7/9/2024,45482,7/19/2024,66,Male,90.6,174,118,,none,0,0,0,0,0,0,class 2,0,43,0,none,Elective,single non-CABG,1,1,151,84,0,0,0,2,alive,Alive,returned to OR? see note
+6880213,"Marchetti, Priya",8/5/2023,8/3/2023,8/20/2023,72,M,95.8,187,0.82,N,none,N,N,N,N,N,N,III,N,43,N,none,elective,single non-CABG,N,Y,145,82,3,N,N,11.6,Home,Alive,
+5777603,"Achebe, Yvonne",10/2/2021,10/2/2021,10/7/2021,72,Male,79.9,186,0.86,no,no,no,no,no,no,no,no,I,no,47,yes,moderate,Elective,single non-CABG,no,yes,170,118,none,no,no,14,alive,alive,IABP pre-op
+8899004,"Fairbanks, Yvonne",9/7/23,9/6/23,9/21/23,67,M,109.1,170,133,N,oral,Y,N,N,Y,N,N,2,N,57,N,severe,urgent,2 procedures,N,Y,159,124,0,N,N,42.8,Home,alive,
+5512762,"Yilmaz, Imani",12/10/2024,12/9/2024,12/18/2024,80,male,85,164,1.1,N,None,Y,N,N,N,N,N,3,N,42,N,no,Urgent,2 procedures,N,Y,270,192,none,N,N,6.5,Dead,Dead,
+9250041,"Castellanos, Desmond",9/1/2022,8/31/2022,9/10/2022,75,M,103.2,172,1.79,N,Diet only,N,N,N,Y,N,N,1,N,48,N,none,elective,2 procedures,Y,Y,126,97,none,N,N,19.1,Dead,dead,
+9022502,"Ellery, Walter",45444,01-Jun-24,45451,69,male,116.1,185,1.14,0,insulin,0,0,0,0,0,0,I,0,50,0,none,Elective,Isolated CABG,0,1,171,111,none,0,0,3,alive,alive,redo sternotomy
+4264294,"Abernathy, Bernard",02-Mar-24,02-Mar-24,07-Mar-24,65,female,69.8,161,8.11,1,Oral,0,0,0,0,0,0,III,0,60,0,no,Elective,single non-CABG,0,1,133,90,none,0,0,5.1,alive,alive,"AF post-op, amio"
+5408327,"Castellanos, Harold",14-Mar-22,13-Mar-22,20-Mar-22,70,male,64.4,180,1.26,,none,,,,,,,2,,65,,mod,elective,CABG only,,x,72,56,0,,,6.4,alive,alive,
+6552279,"Nakamura, Imani",10/5/2021,10/3/2021,10/15/2021,67,male,89,176,1.06,N,none,N,Y,Y,Y,N,N,3,N,62,N,no,Urgent,CABG only,N,Y,150,117,stage 1,N,N,8.7,Alive,Alive,
+6288205,"Okafor, Nadia",02-Oct-19,29-Sep-19,12-Oct-19,52,male,75.3,177,0.59,N,no,N,N,N,N,N,N,I,N,52,Y,moderate,urgent,single non-CABG,N,Y,191,120,none,N,N,5.2,alive,Alive,
+4029715,"Marchetti, Ingrid",6/17/2022,6/17/2022,6/25/2022,75,female,136 lb,162,0.7,N,none,N,N,N,N,N,N,3,N,47,N,no,Emergent,2 procedures,Y,Y,180,99,0,N,N,3.5,Alive,Alive,
+9764118,"Marchetti, Tomas",7/17/2024,7/15/2024,7/23/2024,67,M,86.7,170,0.96,N,IDDM,Y,N,N,N,N,N,,N,58,Y,moderate,urgent,single non-CABG,N,Y,193,128,2,N,N,7.8,Home,Alive,
+6330714,"Pemberton, Walter",3/4/2023,3/2/2023,3/12/2023,53,M,72.9,179,1.24,no,None,no,no,no,no,no,no,4,no,45,yes,mod,urgent,Isolated CABG,no,yes,116,82,none,no,no,6,Home,lost,IABP pre-op
+7217055,"Nakamura, Imani",2022-05-09,2022-05-07,2022-05-16,74,M,71.7,188,0.68,N,Diet only,N,N,N,N,N,N,2,N,58,Y,mod,urgent,single non-CABG,Y,Y,147,90,none,N,N,6.3,Alive,Alive,
+8644965,"Fairbanks, Imani",12/10/2019,12/10/2019,12/16/2019,78,Male,121.9,188,0.78,N,oral,,N,N,N,N,N,I,N,49,N,no,Elective,CABG only,N,Y,42,29,0,N,N,22.7,Home,Alive,
+7734900,"Kowalczyk, Elias",12/21/2020,12/20/2020,12/28/2020,78,female,52.9,149,0.86,N,None,Y,N,N,N,N,N,I,N,67,N,none,Elective,Isolated CABG,N,Y,71,112,none,N,N,7.6,Alive,alive,
+4631986,"Thibodeaux, Imani",2022-05-25,2022-05-24,2022-06-03,70,M,93.4,175,1.24,no,None,no,no,no,no,no,no,NYHA III,no,57,no,none,elective,CABG only,no,no,,,none,no,no,14.4,Alive,Alive,
+8273331,"Thibodeaux, Rudy",9/19/2020,9/18/2020,9/30/2020,65,M,97.6,170,1.25,no,no,no,no,no,no,no,no,NYHA II,no,57,no,no,urgent,2 procedures,yes,yes,148,103,none,no,yes,31.3,Alive,alive,
+5656714,"Fairbanks, Elias",2/9/2023,2/1/2023,44969,71,M,92.4,191,1.4,no,Oral,no,no,no,no,no,no,II,no,45,no,none,Urgent,Isolated CABG,no,yes,65,50,1,no,no,2.3,alive,Alive,
+4478808,"Quintero, Rosa",44400,7/22/2021,8/1/2021,53,M,66.6,173,1.05,,Insulin,,,,x,,,3,,56,,severe,urgent,Isolated CABG,,x,135,108,none,,,7.3,Home,alive,redo sternotomy
+7237556,"Pemberton, Grace",1/19/2019,1/18/2019,1/29/2019,52,male,58,159,0.94,,no,yes,no,no,no,no,no,class 2,no,38,no,no,Elective,CABG only,no,no,,,none,no,no,2.4,Alive,Alive,
+7742125,"Ellery, Bernard",16-Aug-21,15-Aug-21,22-Aug-21,72,female,67.8,150,0.57,,None,,,,,,,1,,49-53,,no,elective,CABG only,,x,55,34,stage 2,,,4.6,Alive,alive,
+9715125,"Osei, Ingrid",09-Jan-24,08-Jan-24,15-Jan-24,76,M,120.2,172,84,,no,,,,,,,3,,43,,no,Urgent,single non-CABG,,x,112,71,none,,,4.4,alive,Alive,
+5671760,"Abernathy, Bernard",8/4/2019,8/3/2019,8/12/2019,70,male,111.3,184,8.84,Y,no,Y,N,N,N,N,N,1,N,65,N,none,Elective,CABG only,N,Y,87,68,0,N,N,24.7,Alive,alive,
+9698901,"Quintero, Elias",2024-06-15,2024-06-13,2024-06-18,66,Female,58.8,151,1.09,N,none,N,N,N,N,N,N,2,N,48,N,mod,Urgent,CABG only,N,N,,,0,N,N,8.6,alive,alive,
+5642874,"Kowalczyk, Bernard",11-Feb-19,10-Feb-19,43513,68,Male,84.1,166,0.81,,none,,,,,,,class 2,,43,,moderate,Elective,2 procedures,,x,211,139,0,,,11.2,Home,alive,
+5069262,"Yilmaz, Desmond",15-Jan-19,13-Jan-19,18-Jan-19,61,M,93.3,183,1.19,N,oral,N,N,N,N,N,N,3,N,51,N,mod,Elective,CABG only,N,Y,135,77,none,N,N,16.4,Home,alive,redo sternotomy
+7950036,"Okafor, Mae",12/30/2020,44194,1/9/2021,69,M,125.7,182,1.38,N,Oral,N,N,N,N,N,N,3,N,66,N,moderate,Elective,2 procedures,N,Y,155,96,stage 1,N,N,5.7,Alive,alive,
+7576203,"Whitlock, Harold",8/5/2023,8/2/2023,8/19/2023,73,Male,184 lbs,174,96,N,none,N,N,Y,N,N,N,1,N,65,Y,moderate,urgent,CABG only,N,Y,109,77,stage 3,Y,N,3,alive,alive,
+5643865,"Lindqvist, Priya",2/7/2020,2/6/2020,2/15/2020,60,M,73.6,184,1,N,metformin,N,N,N,N,N,N,II,N,54-58,N,no,elective,Isolated CABG,N,Y,128,92,1,N,N,7,alive,lost,"chart incomplete, see op note"
+6473601,"Fairbanks, Otis",2024-02-21,2024-02-21,2024-03-07,65,male,70.8,172,1.21,N,oral,N,N,N,N,N,Y,3,N,59,,no,Emergency,2 procedures,N,Y,104,76,none,N,Y,6.3,Alive,alive,
+9878225,"Marchetti, Rudy",3/23/2022,3/21/2022,4/1/2022,58,M,134.6,182,0.94,N,Insulin,N,N,N,Y,N,N,,N,52,N,none,urgent,single non-CABG,N,Y,116,80,none,N,N,8.8,Home,unknown,
+5430688,"Kowalczyk, Walter",12/1/2024,11/30/2024,12/4/2024,52,M,84.4,183,1.24,no,None,no,no,no,no,no,no,2,no,55,no,none,elective,CABG only,no,yes,71,52,none,no,no,6.2,Home,alive,Pt Kowalczyk called re: meds
+7333159,"Ramaswamy, Desmond",12/11/19,12/11/19,12/16/19,61,Male,90.6,174,1.58,0,no,0,0,0,0,0,0,4,0,37,0,sev,Elective,CABG only,0,1,77,55,0,0,0,2.8,Alive,alive,"chart incomplete, see op note"
+4380576,"Kowalczyk, Rudy",10/22/2021,10/21/2021,10/25/2021,55,male,114.4,171,107,N,none,N,N,N,Y,N,N,IV,N,67,N,none,Elective,2 procedures,Y,Y,214,136,none,N,N,2.1,Home,lost,"Kowalczyk, Rudy - redo sternotomy"
+6363771,"Pemberton, Dorothy",5/6/2019,5/5/2019,5/13/2019,86,F,80.1,164,1.03,N,none,N,N,Y,N,N,N,1,N,,Y,no,Urgent,Isolated CABG,N,Y,144,107,1,N,N,3.1,Alive,Alive,
+4251574,"Okafor, Marcus",3/19/2023,3/19/2023,3/22/2023,60,male,59.8,174,0.85,N,None,N,N,N,N,N,N,1,N,34,N,no,Elective,Isolated CABG,N,Y,139,109,0,N,N,16,Alive,Alive,"chart incomplete, see op note"
+9234826,"Okafor, Otis",2/28/2024,2/20/2024,3/6/2024,68,M,78.1,167,0.72,,insulin,,,x,,,,2,,53,,no,Urgent,single non-CABG,,x,135,95,none,,,6.1,Alive,alive,
+9632445,"Fairbanks, Dorothy",2022-02-17,2022-02-15,2022-02-26,64,male,67.8,163,0.97,N,Diet only,N,N,N,N,N,N,class 1,N,52,Y,no,Urgent,Isolated CABG,N,N,,,0,N,N,6.4,Alive,Alive,
+9632445,"Fairbanks, Dorothy",2022-02-17,2022-02-15,2022-02-26,64,male,67.8,163,0.97,N,Diet only,N,N,N,N,N,N,class 1,N,52,Y,no,Urgent,Isolated CABG,N,N,,,0,N,N,6.4,Alive,Alive,see above
+6853590,"Delgado, Otis",6/14/2019,6/13/2019,6/27/2019,64,male,84.7,163,1.35,N,none,N,N,Y,N,N,N,I,N,45,N,moderate,Elective,2 procedures,N,Y,135,101,none,N,Y,11.8,Alive,lost,
+7375563,"Delgado, Walter",2019-11-27,2019-11-25,2019-12-06,61,Male,75,184,1.1,0,insulin,0,0,0,0,0,0,1,0,56,0,none,urgent,2 procedures,1,1,114,71,0,0,0,4.2,Home,Alive,ECMO not used
+7994927,"Halvorsen, Mae",7/14/2024,7/12/2024,7/17/2024,67,F,76.1,164,0.4,,no,x,,x,,,,3,,48,x,no,Urgent,single non-CABG,x,x,87,59,none,,,18.2,Home,alive,transferred from OSH
+5647619,"Halvorsen, Imani",45152,14-Aug-23,20-Aug-23,61,male,76,177,1.53,N,IDDM,N,N,N,N,N,N,IV,,44,N,moderate,elective,Isolated CABG,N,Y,85,54,none,N,N,8.7,Home,Alive,
+8399335,"Okafor, Bernard",2022-08-03,2022-08-02,2022-08-09,60,Female,79.3,162,0.97,N,no,N,N,N,N,N,N,3,N,59,N,no,Urgent,single non-CABG,N,Y,197,154,0,N,N,2.6,Alive,Alive,
+4279846,"Pemberton, Priya",1/13/21,1/13/21,1/23/21,77,female,80.8,158,7.4,Y,none,N,N,N,N,N,N,3,Y,37,N,no,Emergent,Isolated CABG,N,Y,114,90,0,N,N,4.4,alive,Alive,
+4543646,"Halvorsen, Walter",22-Jul-19,21-Jul-19,31-Jul-19,77,Female,76.5,162,0.8,0,insulin,0,1,1,0,0,,3,0,59%,0,no,elective,2 procedures,0,1,133,101,none,0,0,8.6,Dead,alive,
+4543646,"Halvorsen, Walter",22-Jul-19,21-Jul-19,31-Jul-19,77,Female,76.5,162,0.8,0,insulin,0,1,1,0,0,,3,0,59%,0,no,elective,2 procedures,0,1,133,101,none,0,0,8.6,Dead,alive,see above
+7660218,"Abernathy, Walter",06-Nov-23,01-Nov-23,13-Nov-23,56,Male,98,171,0.72,no,no,no,no,no,no,no,no,class 1,no,48,no,none,Urgent,2 procedures,yes,yes,120,81,0,no,no,13.1,alive,alive,
+8082604,"Lindqvist, Dorothy",8/13/2019,8/12/2019,8/19/2019,51,Female,58.7,155,0.84,N,none,N,N,N,N,N,N,NYHA III,Y,53,N,none,elective,single non-CABG,N,Y,157,95,none,N,N,19.4,Home,alive,
+5449868,"Thibodeaux, Marcus",2024-05-19,2024-05-11,2024-05-26,88,female,67.2,160,1.87,N,IDDM,N,N,N,N,N,N,3,N,75,N,none,urgent,single non-CABG,N,Y,143,181,none,N,N,18.4,alive,alive,
+9334390,"Pemberton, Grace",5/31/2021,5/31/2021,44352,53,Female,61.2,156,1.09,no,none,no,no,no,no,no,no,III,yes,28,no,,Emergent,Isolated CABG,no,yes,140,95,0,no,no,22.9,Home,Alive,
+7840850,"Ellery, Imani",28-Jan-20,27-Jan-20,08-Feb-20,73,Male,96,172,1.36,,None,no,no,no,no,no,no,2,no,49,no,no,elective,CABG only,no,yes,140,91,0,no,no,6.2,alive,alive,
+4946842,"Osei, Priya",12-Sep-23,12-Sep-23,19-Sep-23,64,male,103,180,1.61,N,none,N,N,N,N,N,N,4,N,65,N,mod,Emergent,2 procedures,N,Y,210,116,none,N,N,22.2,alive,Alive,
+5327696,"Ramaswamy, Yvonne",7/5/2019,7/3/2019,7/8/2019,48,M,127.4,183,1.24,N,oral,Y,N,Y,N,N,N,2,N,64,N,moderate,Urgent,Isolated CABG,N,Y,86,64,none,N,N,6.5,alive,Alive,
+4535607,"Brennan, Rosa",8/4/24,8/2/24,8/9/24,64,Male,103.3,170,0.83,N,insulin,N,N,N,N,N,N,IV,N,44,Y,none,Urgent,CABG only,N,Y,84,49,0,N,N,10,Alive,Alive,
+8697708,"Castellanos, Harold",5/21/2024,5/21/2024,6/1/2024,58,M,123.8,180,8.86,yes,metformin,no,yes,no,no,no,no,II,no,47,no,no,Emergent,Isolated CABG,no,yes,174,137,0,no,no,16.7,Alive,Alive,
+8077744,"Halvorsen, Otis",2019-08-27,2019-08-27,2019-09-10,66,Female,82.5,168,61,N,none,N,N,N,N,N,N,II,N,35,N,none,Elective,single non-CABG,N,Y,116,78,2,Y,N,8.8,Alive,Alive,
+5837832,"Okafor, Grace",10/30/2021,10/27/2021,11/6/2021,65,male,85.8,171,1.2,,none,,,,,,,I,,54%,,moderate,Urgent,single non-CABG,,x,193,142,0,,,2.8,Home,alive,transferred from OSH
+9165960,"Abernathy, Harold",8/30/2022,8/25/2022,9/12/2022,76,female,77.3,177,1.13,no,diet,no,no,no,no,no,no,1,no,39,no,sev,Urgent,Isolated CABG,no,yes,40,28,stage 3,no,no,7.9,Alive,alive,
+6257163,"Ramaswamy, Elias",2023-05-21,2023-05-20,2023-06-03,78,M,102.6,182,1.03,no,none,yes,no,no,no,no,no,2,no,49,no,mod,urgent,3+,no,yes,123,80,none,no,no,6.9,Expired,alive,
+7313783,"Brennan, Ingrid",2021-02-25,2021-02-20,2021-02-28,51,M,99.4,179,1.06,N,none,N,N,N,N,N,N,II,N,46,N,none,urgent,2 procedures,Y,Y,179,119,0,N,N,17.2,alive,alive,
+5934966,"Osei, Harold",2020-05-24,2020-05-19,2020-06-06,78,M,159,173,0.98,no,insulin,no,no,no,no,no,no,1,yes,70,no,no,Urgent,single non-CABG,no,yes,128,94,none,no,no,18.1,alive,Alive,
+6957674,"Delgado, Otis",5/16/2024,5/15/2024,5/20/2024,68,Female,127.2,173,0.77,N,no,N,N,N,Y,N,N,1,N,55,N,severe,Urgent,single non-CABG,N,Y,169,118,0,N,N,37,Alive,Alive,
+6578952,"Ellery, Elias",3/30/2021,3/30/2021,4/6/2021,43,F,80,166,0.64,N,oral,N,N,N,N,N,N,class 2,N,53-57,Y,mod,Emergent,Isolated CABG,N,Y,45,33,0,N,N,16.3,Alive,alive,
+6011859,"Fairbanks, Calvin",3/24/2023,3/23/2023,3/29/2023,61,Male,112,183,5.83,Y,oral,N,N,N,N,N,N,3,Y,34,N,no,elective,2 procedures,N,Y,142,111,none,N,N,7.6,alive,alive,redo sternotomy
+9303326,"Quintero, Dorothy",45514,8/9/2024,8/14/2024,75,Female,73.7,161,0.5,N,oral,Y,N,N,N,N,N,III,N,47,N,none,Urgent,single non-CABG,N,Y,139,102,0,N,N,28.9,Home,Alive,
+7553133,"Ramaswamy, Desmond",10/3/2022,10/3/2022,10/11/2022,67,Male,67.4,179,1.2,N,None,N,N,N,N,N,N,III,N,58-62,N,mod,elective,CABG only,N,Y,100,56,none,N,N,16.9,alive,alive,daughter (Tomas Ramaswamy) is HCP
+4001625,"Castellanos, Nadia",07-Mar-24,07-Mar-24,13-Mar-24,58,M,82.9,182,0.9,N,no,N,Y,N,N,N,N,2,N,65,N,none,elective,2 procedures,N,Y,91,52,0,N,N,6.5,Alive,alive,ECMO not used
+9544976,"Brennan, Calvin",17-Jun-19,17-Jun-19,24-Jun-19,52,Male,81.9,171,0.91,N,insulin,N,N,N,N,N,N,3,N,65,Y,severe,elective,2 procedures,N,Y,112,172,none,N,N,15.9,Alive,Alive,
+4009145,"Ramaswamy, Bernard",8/1/2022,7/27/2022,8/9/2022,62,F,66,156,0.94,N,oral,N,N,N,N,N,N,class 2,N,41%,N,none,Urgent,CABG only,N,Y,117,69,0,N,N,30.3,alive,Alive,
+5534651,"Yilmaz, Otis",25-Dec-24,17-Dec-24,04-Jan-25,79,male,77.4,184,0.6,N,no,N,N,N,N,N,N,2,N,60,N,no,Urgent,single non-CABG,N,Y,163,105,none,N,N,2.4,alive,alive,transferred from OSH
+6653649,"Lindqvist, Priya",4/14/23,4/14/23,4/22/23,84,Male,65,176,1.16,N,Insulin,N,N,N,N,N,N,III,N,60-64,N,none,elective,single non-CABG,Y,Y,133,90,none,N,N,3.9,alive,alive,
+6800304,"Pemberton, Mae",9/3/2021,9/1/2021,9/10/2021,76,male,91.8,165,0.74,N,no,N,N,N,N,N,N,I,,74,N,none,Urgent,CABG only,N,Y,113,85,0,N,N,57.5,Alive,alive,
+4572051,"Fairbanks, Yvonne",22-Jun-22,22-Jun-22,26-Jun-22,47,Male,98.4,175,0.83,,no,,,x,,,,NYHA II,,56,,severe,Elective,Isolated CABG,,x,97,70,0,,,9.2,Home,alive,
+4451556,"Quintero, Priya",05-Apr-19,31-Mar-19,09-Apr-19,75,F,78.1,163,0.83,N,no,N,N,N,N,N,N,3,N,54,Y,none,Urgent,Isolated CABG,N,Y,77,42,0,N,N,5.4,Alive,alive,
+4412247,"Ramaswamy, Rudy",22-Dec-21,21-Dec-21,27-Dec-21,53,M,103.2,178,1.19,,None,,,,,,,II,,50,,severe,Elective,2 procedures,,x,86,114,none,,,3.4,alive,Alive,
+5950610,"Brennan, Harold",43949,4/28/2020,43956,67,male,63.2,178,1.14,N,none,N,N,N,Y,N,N,2,N,53,N,moderate,elective,Isolated CABG,N,Y,66,44,none,N,N,7.6,Home,Alive,
+5031758,"Achebe, Ingrid",2024-02-07,2024-02-07,2024-02-10,67,Male,54.5,163,0.98,no,none,no,no,no,no,no,no,III,no,56,no,no,Elective,CABG only,no,yes,78,59,0,no,no,1,alive,alive,
+7370873,"Lindqvist, Tomas",11/4/22,10/30/22,44879,50,male,101.4,180,1.5,no,Insulin,no,yes,no,no,no,no,3,no,58,no,no,Urgent,single non-CABG,yes,yes,112,83,none,no,no,2.6,alive,alive,
+5571740,"Kowalczyk, Bernard",1/12/2022,1/12/2022,1/16/2022,68,M,73.4,177,0.88,no,no,no,no,no,no,no,no,class 4,no,48-52,no,mod,elective,2 procedures,no,yes,123,81,0,no,no,10.3,alive,alive,
+9829725,"Pemberton, Rosa",18-Mar-22,17-Mar-22,29-Mar-22,72,Male,79.3,160,1.75,N,Oral,N,N,N,N,N,N,NYHA I,N,43,N,none,Elective,CABG only,N,Y,100,66,none,N,N,3.4,alive,alive,"chart incomplete, see op note"
+9829725,"Pemberton, Rosa",18-Mar-22,17-Mar-22,29-Mar-22,72,Male,79.3,160,1.75,N,Oral,N,N,N,N,N,N,NYHA I,N,43,N,none,Elective,CABG only,N,Y,100,66,none,N,N,3.4,alive,alive,"chart incomplete, see op note"
+4257999,"Yilmaz, Otis",3/9/2024,3/9/2024,3/15/2024,75,Female,98.2,170,0.71,N,IDDM,N,N,N,N,N,N,3,N,59,N,moderate,Elective,Isolated CABG,N,Y,112,67,none,N,N,6.3,alive,alive,
+4167681,"Pemberton, Bernard",4/18/2019,4/18/2019,4/29/2019,55,Female,78.1,165,0.68,0,none,0,0,0,0,0,0,1,0,49%,0,no,Emergent,Isolated CABG,0,1,141,102,1,0,0,34.8,Home,alive,
+8776946,"Quintero, Dorothy",10/13/2022,10/12/2022,10/21/2022,52,female,58,161,0.89,N,None,N,N,N,N,N,N,2,N,62,Y,none,Urgent,CABG only,N,Y,66,46,0,N,N,6,Home,alive,
+4150367,"Whitlock, Mae",24-Aug-21,24-Aug-21,27-Aug-21,69,male,92,165,0.87,no,none,no,no,no,no,no,no,II,no,36,no,none,Elective,CABG only,no,yes,97,72,1,no,no,2.1,Home,Alive,
+8648547,"Castellanos, Marcus",2024-09-27,2024-09-22,2024-09-30,70,Male,90.8,179,0.8,0,none,0,0,0,0,0,0,3,0,49,0,no,urgent,Isolated CABG,0,1,83,48,0,0,0,14.4,Home,Alive,
+8457596,"Halvorsen, Yvonne",2020-04-19,2020-04-18,2020-04-28,51,M,79.4,174,1.08,,None,N,N,N,N,N,N,1,N,41,Y,no,Elective,single non-CABG,N,Y,182,121,none,N,N,22.9,alive,alive,
+4763757,"Brennan, Marcus",8/6/24,8/5/24,8/19/24,89,female,67.2,161,1.19,N,none,N,N,N,N,N,N,3,N,69,N,none,urgent,single non-CABG,N,Y,159,119,0,N,N,5.1,Alive,Alive,
+5373663,"Lindqvist, Marcus",2/6/2021,2/4/2021,44241,66,Female,120,162,1.17,N,diet,N,N,N,N,N,N,I,N,68,Y,no,urgent,single non-CABG,N,Y,126,76,none,N,N,1,alive,alive,
+4778682,"Brennan, Dorothy",09-May-19,08-May-19,43602,73,Male,115.1,161,1.31,,metformin,,,,,,,II,,67,x,mod,Urgent,2 procedures,,x,164,126,stage 1,,,4.5,Home,Alive,
+6732500,"Achebe, Grace",7/17/2020,7/17/2020,7/24/2020,79,F,82.2,167,1.01,N,IDDM,N,Y,N,N,N,Y,II,N,48,N,no,Emergency,Isolated CABG,N,N,,,stage 1,N,N,9.5,alive,Alive,
+5992031,"Nakamura, Bernard",8/21/19,8/20/19,8/31/19,57,Male,83.6,176,1.32,N,none,,N,Y,N,N,N,3,N,41,N,none,Urgent,Isolated CABG,N,N,,,none,N,N,9.9,Alive,Alive,returned to OR? see note
+7638881,"Whitlock, Calvin",2/2/20,2/1/20,2/13/20,79,male,92.9,181,71,,IDDM,,,,,,x,I,,46,,none,elective,Isolated CABG,,x,114,87,none,,,11,Alive,Alive,
+6650661,"Kowalczyk, Priya",1/27/2024,1/27/2024,2/5/2024,69,M,114.2,175,1.17,,oral,,,,,,,3,,45-49,,no,Elective,single non-CABG,,x,172,128,stage 1,,,2.7,alive,alive,
+6607650,"Pemberton, Lena",6/20/2024,6/17/2024,6/25/2024,52,male,109.4,190,1,N,oral,Y,N,N,N,N,N,2,N,41,N,none,urgent,3+,N,Y,172,121,stage 1,N,N,7.9,Alive,Alive,
+9497940,"Ramaswamy, Ingrid",2022-03-16,2022-03-16,2022-03-28,62,F,148 lbs,156,1.05,N,Diet only,N,N,N,N,N,N,3,N,47,N,,elective,CABG only,N,Y,47,37,none,N,Y,4,Home,Alive,redo sternotomy
+6238217,"Achebe, Lena",30-Jan-23,30-Jan-23,07-Feb-23,75,female,54.7,151,0.81,N,None,Y,N,N,N,N,N,class 2,Y,47-51,N,none,elective,2 procedures,Y,Y,102,61,none,N,N,8,Home,Alive,
+4080867,"Halvorsen, Priya",04-Oct-22,03-Oct-22,09-Oct-22,61,female,76.9,167,1.04,N,insulin,,N,N,N,N,N,3,N,48,N,none,urgent,CABG only,N,Y,129,73,none,N,N,1,Home,alive,
+4950443,"Kowalczyk, Dorothy",13-Jul-23,12-Jul-23,22-Jul-23,65,Male,96.5,172,0.73,N,no,N,N,N,N,N,N,,N,40,N,no,elective,2 procedures,N,Y,169,94,none,N,N,7.2,Home,alive,
+5680859,"Achebe, Imani",11/19/2022,11/19/2022,11/30/2022,62,M,75.9,177,0.93,no,Oral,no,no,no,no,no,no,NYHA IV,no,53,no,mod,Elective,CABG only,no,yes,142,88,none,no,no,6,Home,Alive,
+5504453,"Ramaswamy, Rosa",07-May-19,07-May-19,10-May-19,82,male,78.3,175,0.58,N,no,N,N,N,N,N,N,II,N,61,N,no,Elective,Isolated CABG,N,Y,183,115,0,N,N,5.7,alive,alive,"chart incomplete, see op note"
+7973925,"Pemberton, Rudy",2019-07-24,2019-07-23,2019-08-05,71,F,42.4,158,0.65,N,none,N,Y,N,N,N,N,2,N,59,N,severe,elective,CABG only,N,Y,107,84,0,N,N,7,Alive,alive,"chart incomplete, see op note"
+8755801,"Thibodeaux, Tomas",1/27/2022,1/22/2022,2/4/2022,72,female,102,166,0.75,,no,,,,,,,2,,41,,no,urgent,single non-CABG,x,x,169,94,0,,,31.1,alive,Alive,
+4985341,"Kowalczyk, Elias",2021-10-19,2021-10-18,2021-10-23,53,F,107.8,173,0.7,N,None,N,Y,Y,N,N,N,2,N,68,Y,no,elective,Isolated CABG,N,Y,135,78,0,N,N,7.2,Home,alive,
+8425227,"Lindqvist, Marcus",44451,9/7/2021,9/15/2021,60,female,72.8,160,0.62,N,Oral,N,N,N,N,N,N,1,N,40,N,mod,Urgent,single non-CABG,N,Y,98,68,0,N,N,5.2,alive,alive,
+8425227,"Lindqvist, Marcus",44451,9/7/2021,9/15/2021,60,female,72.8,160,0.62,N,Oral,N,N,N,N,N,N,1,N,40,N,mod,Urgent,single non-CABG,N,Y,98,68,0,N,N,5.2,alive,alive,see above
+8815029,"Delgado, Imani",10/3/24,10/3/24,10/11/24,69,Male,69.6,180,1.33,N,none,Y,N,N,N,N,N,2,N,37,N,sev,Elective,single non-CABG,N,Y,150,118,none,N,N,12.3,alive,Alive,
+6056610,"Achebe, Rudy",6/2/2021,6/1/2021,6/12/2021,68,Male,115.1,174,1.08,N,metformin,N,N,N,N,N,N,NYHA I,N,20,N,no,urgent,Isolated CABG,N,Y,49,79,stage 2,N,Y,11.7,Alive,Alive,
+8707630,"Abernathy, Nadia",11/20/2020,11/18/2020,12/3/2020,59,male,113.6,173,0.98,no,none,no,yes,no,no,no,no,NYHA III,no,45,no,,Elective,CABG only,no,yes,134,87,stage 1,no,no,4.9,Home,alive,
+4670729,"Brennan, Tomas",05-Feb-20,04-Feb-20,13-Feb-20,60,F,60.9,157,0.52,no,insulin,no,no,no,no,no,no,3,yes,54,no,none,urgent,CABG only,no,no,,,none,no,no,7.6,alive,Alive,
+7916204,"Osei, Harold",1/6/2022,1/5/2022,1/9/2022,79,male,76.1,169,0.83,N,Oral,N,N,N,N,N,N,2,N,60,N,mod,elective,Isolated CABG,N,Y,104,78,none,N,N,18.7,Alive,alive,
+8832952,"Kowalczyk, Priya",24-Jan-19,24-Jan-19,30-Jan-19,65,Male,113.1,171,1.12,0,None,0,0,0,0,0,1,2,0,61,0,no,Emergent,CABG only,0,1,103,78,1,0,0,6.8,Alive,alive,IABP pre-op
+7409248,"Castellanos, Tomas",2024-01-15,2024-01-07,2024-01-23,73,Male,162 lbs,170,0.85,no,no,yes,no,no,no,no,no,2,no,39-43,no,no,Urgent,CABG only,no,yes,107,61,0,no,no,2.2,Home,alive,
+9045617,"Pemberton, Ingrid",2/12/2021,2/4/2021,2/18/2021,56,F,66.5,161,0.77,0,Insulin,0,0,0,0,0,0,2,0,66,0,mod,Urgent,3+,0,1,128,70,none,0,0,2.9,Alive,Alive,
+6278147,"Nakamura, Bernard",3/17/2019,3/17/2019,3/25/2019,72,male,53.7,174,76,,no,N,N,N,N,N,Y,3,N,,N,mod,Emergency,Isolated CABG,N,Y,49,27,none,N,N,50.2,Home,alive,
+6771575,"Abernathy, Yvonne",16-Sep-24,15-Sep-24,24-Sep-24,58,male,102.2,174,0.87,N,None,N,N,N,N,N,N,3,N,49,N,none,Elective,Isolated CABG,N,Y,100,68,stage 1,N,N,40.5,Alive,Alive,
+9890339,"Ramaswamy, Marcus",7/25/2021,7/25/2021,8/4/2021,58,Female,64,163,0.8,N,none,N,N,N,N,N,Y,1,N,57,N,none,Emergency,2 procedures,N,Y,172,116,2,N,N,1.8,Alive,alive,redo sternotomy
+9890339,"Ramaswamy, Marcus",7/25/2021,7/25/2021,8/4/2021,58,Female,64,163,0.8,N,none,N,N,N,N,N,Y,1,N,57,N,none,Emergency,2 procedures,N,Y,172,116,2,N,N,1.8,Alive,alive,redo sternotomy
+4234387,"Brennan, Rudy",6/2/2021,6/1/2021,6/10/2021,57,male,62.7,192,0.89,N,Oral,N,N,N,N,N,N,II,N,50%,Y,mod,urgent,2 procedures,N,Y,149,83,0,N,N,20.8,Home,Alive,
+6691198,"Achebe, Rudy",12/24/2021,12/24/2021,44558,65,F,101.8,164,1.12,N,none,Y,Y,N,N,N,N,2,N,58,N,no,elective,CABG only,N,Y,93,72,none,N,N,2.5,Home,Alive,"chart incomplete, see op note"
+9758301,"Abernathy, Dorothy",12/30/2021,12/30/2021,1/2/2022,46,Male,85.8,161,0.78,0,none,0,0,0,1,0,0,2,0,57,0,no,elective,CABG only,0,1,118,87,0,0,0,2.9,alive,Alive,
+5743619,"Quintero, Dorothy",2023-02-21,2023-02-20,2023-03-04,63,Female,67.6,156,0.89,no,Insulin,no,no,no,no,no,no,1,no,49-53,no,none,Elective,single non-CABG,yes,yes,180,122,3,no,no,9.3,Alive,alive,
+5582259,"Achebe, Calvin",2020-05-09,2020-05-06,2020-05-16,58,M,114.3,177,0.9,no,None,no,no,no,no,no,no,class 3,no,24,no,no,Urgent,single non-CABG,no,yes,131,76,1,no,no,9.4,alive,alive,
+4710639,"Ellery, Lena",2024-12-26,2024-12-23,2024-12-29,70,Male,62.1,158,71,no,oral,,no,no,no,no,no,2,no,53,yes,none,Urgent,CABG only,no,yes,106,65,none,no,no,5.1,Home,Alive,ECMO not used
+9124571,"Delgado, Rosa",10/23/21,10/22/21,10/28/21,75,male,123.9,183,0.75,N,None,N,N,N,N,N,N,2,N,43,N,none,urgent,2 procedures,N,Y,140,95,0,N,N,20.3,Home,Alive,
+6205054,"Achebe, Grace",2/17/2021,2/17/2021,2/22/2021,71,M,186 lbs,170,0.89,,IDDM,,,,,,,I,,42,,no,elective,Isolated CABG,,,,,0,,,4.6,Home,Alive,
+7162828,"Brennan, Tomas",2024-07-03,2024-07-03,2024-07-09,76,male,58.7,181,0.85,0,insulin,0,0,0,0,0,0,1,0,65-69,0,no,elective,Isolated CABG,0,1,64,43,0,0,0,16.6,Home,alive,
+6921454,"Nakamura, Imani",11/26/2021,11/26/2021,12/6/2021,66,Male,94.3,171,1.5,N,oral,N,N,N,N,N,N,I,N,74,N,no,Elective,Isolated CABG,N,Y,139,95,0,N,N,7.4,Alive,alive,
+4951111,"Ramaswamy, Mae",22-Jan-21,21-Jan-21,26-Jan-21,56,Male,108.5,174,1.06,no,oral,no,no,no,no,no,no,2,no,54,yes,no,urgent,2 procedures,no,yes,146,113,none,no,no,4.9,alive,Alive,
+4225837,"Thibodeaux, Rosa",1/17/2021,44211,1/25/2021,74,F,89.5,158,0.99,N,insulin,N,Y,N,N,N,N,2,N,33,N,no,Urgent,Isolated CABG,N,Y,124,77,none,N,N,5.4,Alive,Alive,IABP pre-op
+7660254,"Quintero, Rudy",6/11/2023,6/10/2023,6/15/2023,55,female,84,165,0.95,N,None,N,N,N,N,N,N,II,N,44,N,none,urgent,CABG only,N,Y,66,39,none,N,N,3.9,alive,alive,
+7022538,"Okafor, Lena",11/23/2023,11/20/2023,12/2/2023,52,M,83.9,178,1.48,N,oral,N,N,N,N,N,N,2,N,56,N,moderate,Urgent,2 procedures,Y,Y,105,63,0,N,N,3.4,alive,Alive,
+7316026,"Thibodeaux, Otis",7/24/2022,7/23/2022,8/1/2022,46,male,161,167,1.18,N,no,Y,N,N,N,N,N,3,N,47,N,no,elective,single non-CABG,N,Y,186,142,0,N,N,2.8,Alive,alive,redo sternotomy
+9248606,"Nakamura, Imani",2024-10-21,2024-10-21,45594,87,Male,154 lbs,178,1.17,,no,,,x,,,,3,,54,,no,Elective,CABG only,,x,119,86,none,,,38,Alive,Alive,
+5198977,"Brennan, Grace",12-Jun-24,10-Jun-24,18-Jun-24,57,male,87.3,186,1.7,,no,,,,x,,,II,,50-54,,no,urgent,2 procedures,,x,142,96,none,,,2.5,Home,alive,
+8895902,"Okafor, Tomas",3/22/2019,3/21/2019,3/29/2019,54,M,85.7,173,2.05,no,no,no,no,no,no,no,no,II,no,31,no,none,elective,CABG only,no,yes,114,63,stage 1,no,no,1.4,Alive,alive,
+8579845,"Fairbanks, Imani",2/22/2022,2/21/2022,2/25/2022,80,M,122.6,180,1.29,N,Insulin,N,N,N,N,N,N,II,N,59,N,moderate,Urgent,single non-CABG,N,Y,115,84,1,N,N,2.4,alive,Alive,ECMO not used
+4311659,"Ellery, Elias",2021-07-31,2021-07-30,2021-08-08,61,Female,56.6,159,0.93,no,Oral,no,no,no,no,no,no,II,no,56,no,none,elective,single non-CABG,no,yes,151,98,1,no,no,22.7,Home,alive,"chart incomplete, see op note"
+6086409,"Halvorsen, Dorothy",22-Feb-19,22-Feb-19,05-Mar-19,84,female,78.5,161,0.99,N,IDDM,N,N,N,N,N,N,2,N,75,N,no,Elective,single non-CABG,N,Y,167,132,stage 1,N,N,6.3,Alive,alive,
+5114146,"Okafor, Otis",9/20/2019,9/17/2019,9/29/2019,53,male,118.1,175,66,no,oral,yes,no,no,no,no,no,2,no,44,yes,none,urgent,2 procedures,yes,yes,191,116,1,no,no,59.5,Home,Alive,daughter (Dorothy Okafor) is HCP
+5008118,"Yilmaz, Desmond",3/11/2021,3/8/2021,3/17/2021,67,F,69.2,169,0.95,N,no,N,N,N,N,Y,N,3,N,73,Y,none,urgent,2 procedures,N,Y,124,71,0,N,N,4.1,Home,Alive,
+4065435,"Abernathy, Nadia",1/8/2024,1/3/2024,1/14/2024,58,M,65.3,178,0.92,0,none,0,0,0,0,0,0,class 3,0,49,1,no,Urgent,single non-CABG,0,1,151,109,none,0,0,3.5,alive,alive,
+6517154,"Thibodeaux, Elias",11/25/2024,11/24/2024,12/3/2024,78,male,88.8,170,0.83,N,None,N,N,N,N,N,N,,N,60-64,N,no,urgent,single non-CABG,N,Y,120,79,none,N,N,12.2,Home,alive,
+5065434,"Whitlock, Rosa",8/27/2019,8/26/2019,8/30/2019,63,Male,133.9,186,1.39,,diet,,,,,,,2,,49,,none,Elective,single non-CABG,,x,161,127,2,,,20.4,Home,alive,IABP pre-op
+8030808,"Achebe, Imani",4/29/2020,4/29/2020,5/4/2020,63,Male,137,186,1.61,N,no,N,N,N,N,N,N,III,N,49%,N,moderate,Elective,single non-CABG,N,Y,170,99,none,N,N,3.2,Home,Alive,
+5872944,"Ellery, Marcus",10/29/2020,10/29/2020,11/4/2020,57,Male,85.1,186,1.19,N,no,N,N,N,N,N,Y,III,N,68,N,moderate,Elective,2 procedures,Y,Y,126,85,0,N,N,4.1,Alive,alive,
+9782985,"Fairbanks, Desmond",6/20/22,6/18/22,7/3/22,68,male,103.4,174,0.91,N,None,N,N,N,N,N,N,II,N,65,Y,moderate,Urgent,2 procedures,N,Y,156,87,3,Y,N,7.7,alive,Alive,
+9033877,"Thibodeaux, Bernard",7/4/2019,7/4/2019,7/9/2019,91,female,78.6,160,1.16,,metformin,,,,,,,3,,48,,none,Elective,single non-CABG,,x,111,80,0,,,4.9,alive,Alive,
+5233034,"Abernathy, Grace",24-Feb-21,24-Feb-21,04-Mar-21,60,F,161,154,0.97,,no,,,,,,,3,,20,,none,Elective,single non-CABG,,x,176,109,none,,,2.6,Alive,alive,
+6383735,"Quintero, Elias",7/11/2024,7/10/2024,7/20/2024,63,male,107.1,178,0.95,N,oral,N,N,N,N,N,N,3,N,53,N,mod,Elective,Isolated CABG,N,Y,57,89,none,N,N,7.1,alive,Alive,
+5683319,"Ellery, Imani",7/18/2021,7/17/2021,7/21/2021,60,Female,85,166,1.14,no,metformin,no,no,no,yes,no,no,class 2,no,34,no,none,Urgent,Isolated CABG,no,yes,121,94,1,no,no,8,Alive,Alive,
+6087788,"Delgado, Calvin",8/5/2021,8/5/2021,8/14/2021,61,Male,74.2,187,0.89,no,insulin,no,no,no,no,no,no,II,no,48%,no,none,Elective,Isolated CABG,no,yes,140,108,none,no,no,4,alive,alive,
+8128380,"Osei, Priya",9/2/2022,9/1/2022,9/8/2022,74,Female,72.5,162,1.01,,metformin,,,,,,,class 3,,56,,no,Elective,CABG only,,x,165,127,none,,,3.3,Home,Alive,
+5217101,"Quintero, Nadia",11-Aug-23,06-Aug-23,22-Aug-23,55,male,166 lb,168,0.97,,None,,,,,,,1,,41,,none,Urgent,single non-CABG,,x,98,65,2,,,3.9,Home,unknown,
+4942095,"Lindqvist, Harold",4/25/2019,4/24/2019,4/29/2019,42,Male,79.9,162,0.83,0,None,0,0,0,0,0,,3,0,,0,no,elective,Isolated CABG,0,1,122,91,0,0,0,8.5,alive,alive,
+7123658,"Delgado, Ingrid",08-Oct-21,08-Oct-21,16-Oct-21,67,Male,65.6,163,0.65,,oral,,,,,,,3,,51,,moderate,elective,CABG only,,x,74,51,stage 1,,,11.2,Alive,lost,
+7872566,"Yilmaz, Grace",8/2/2022,8/2/2022,8/19/2022,82,M,100,191,0.83,N,None,N,N,N,N,N,N,NYHA I,N,60,N,moderate,Emergent,single non-CABG,N,Y,150,104,3,Y,N,8.2,alive,Alive,
+6134673,"Okafor, Walter",3/13/2024,3/11/2024,3/21/2024,56,F,61,153,0.8,,none,,,,,,,2,,53,,mod,Urgent,CABG only,,x,137,104,0,,,3.4,Alive,Alive,"AF post-op, amio"
+5798947,"Nakamura, Tomas",12/24/2024,12/23/2024,12/30/2024,59,M,94.1,171,0.9,0,None,0,0,0,0,0,0,class 3,0,62,0,none,urgent,Isolated CABG,0,1,67,39,0,0,0,3.8,Alive,alive,"chart incomplete, see op note"
+9419162,"Halvorsen, Ingrid",2/3/2022,2/2/2022,2/12/2022,78,female,90.4,161,0.97,N,diet,N,Y,N,N,N,N,IV,N,46,Y,moderate,urgent,CABG only,N,Y,119,77,0,N,N,11.9,Alive,alive,
+8531045,"Fairbanks, Priya",10/12/2020,10/11/2020,10/18/2020,67,M,129 lb,174,1.44,0,Oral,0,0,0,0,0,0,2,0,60,1,no,urgent,2 procedures,0,1,143,94,none,0,0,7.7,Home,Alive,redo sternotomy
+8945576,"Marchetti, Priya",14-Oct-24,13-Oct-24,18-Oct-24,54,male,254 lbs,183,0.66,no,Oral,no,no,no,no,no,no,3,no,56,yes,none,Urgent,Isolated CABG,no,yes,150,108,stage 1,no,no,9.3,Home,alive,"chart incomplete, see op note"
+9057687,"Pemberton, Yvonne",6/1/2019,5/31/2019,6/9/2019,71,female,63.2,156,1.06,no,none,no,no,yes,no,no,no,2,no,63%,no,none,elective,Isolated CABG,no,yes,117,91,1,no,no,2.5,alive,Alive,
+7416220,"Whitlock, Walter",2022-02-25,2022-02-24,2022-03-05,58,Female,83.9,165,0.7,,None,,,,,,,4,,48,,none,Elective,single non-CABG,,x,156,92,0,,,17.4,alive,Alive,
+5918821,"Halvorsen, Rudy",11/28/2020,11/28/2020,12/3/2020,60,M,108.1,172,1.77,N,no,N,N,N,N,N,N,II,N,33,N,mod,Emergent,Isolated CABG,N,Y,106,81,stage 2,N,N,3.8,Home,Alive,
+8217089,"Kowalczyk, Imani",4/29/2024,4/24/2024,5/2/2024,58,M,105.3,176,1.38,no,oral,no,no,no,no,no,no,1,no,72,no,none,Urgent,single non-CABG,no,yes,140,82,1,no,no,11.2,alive,Alive,
+9104002,"Achebe, Bernard",4/21/2019,4/20/2019,5/2/2019,57,M,91.8,173,1.15,N,oral,Y,N,N,N,N,N,2,N,45,N,no,urgent,Isolated CABG,N,Y,90,64,stage 1,N,N,9.4,alive,alive,
+9834679,"Ramaswamy, Rosa",29-Aug-24,26-Aug-24,03-Sep-24,76,F,80.2,165,1.05,N,Oral,Y,N,N,N,N,N,class 2,N,45,Y,none,urgent,Isolated CABG,N,Y,113,69,stage 2,N,N,52.1,Alive,Alive,
+8686076,"Castellanos, Bernard",2019-10-06,2019-10-01,2019-10-11,68,Male,87.4,176,0.67,N,none,N,N,N,N,N,N,2,,61,Y,none,urgent,single non-CABG,N,Y,89,51,none,N,N,20.8,alive,Alive,IABP pre-op
+4229826,"Ramaswamy, Desmond",11/6/2020,11/5/2020,11/10/2020,58,female,92.5,159,1.01,,None,yes,no,no,no,no,no,2,no,57,no,mod,Elective,CABG only,no,no,,,0,no,no,6.2,alive,alive,
+5703517,"Okafor, Grace",23-Jul-23,23-Jul-23,02-Aug-23,77,M,56.2,167,1.83,N,insulin,N,N,N,N,N,N,2,N,55,,none,elective,Isolated CABG,N,Y,143,93,none,N,N,2.7,alive,alive,
+8235927,"Fairbanks, Elias",9/24/2020,9/23/2020,10/5/2020,69,female,65,158,0.93,0,IDDM,0,0,0,0,0,0,2,0,43,0,no,Elective,CABG only,0,1,88,63,0,0,0,1.1,alive,Alive,
+9915737,"Okafor, Yvonne",8/11/2024,8/6/2024,8/19/2024,68,Female,66,150,0.83,N,none,N,N,N,N,N,N,NYHA III,N,42,N,no,Urgent,3+,N,Y,106,67,0,N,N,7.9,alive,alive,
+9843074,"Delgado, Elias",29-Nov-22,26-Nov-22,11-Dec-22,72,M,101.4,173,1.34,0,oral,0,0,0,0,0,0,1,0,53,0,moderate,Urgent,Isolated CABG,0,1,72,114,stage 3,0,0,5.6,Home,Alive,
+5731656,"Thibodeaux, Walter",2024-01-03,2023-12-31,2024-01-14,66,female,84.5,171,0.45,0,no,0,1,0,1,0,0,NYHA III,0,53,0,no,urgent,single non-CABG,0,1,160,117,none,0,0,57.7,Alive,alive,Pt Thibodeaux called re: meds
+4773296,"Pemberton, Marcus",1/9/2022,1/9/2022,1/18/2022,88,male,112.2,183,1.28,,no,,,,,,,II,,36,,none,Elective,Isolated CABG,,x,104,79,0,,,22.9,Alive,alive,
+6346866,"Fairbanks, Desmond",5/24/2023,5/24/2023,5/29/2023,75,Female,64.3,159,0.79,N,diet,N,N,N,N,N,N,II,N,68,N,no,Elective,Isolated CABG,N,Y,44,26,none,N,N,2.3,alive,alive,
+5337571,"Whitlock, Lena",4/8/2020,4/5/2020,4/15/2020,77,male,111.7,174,1.09,,IDDM,,,,,,,class 2,,62,,moderate,urgent,Isolated CABG,,x,145,97,0,,,4,Home,Alive,
+4686951,"Kowalczyk, Elias",43483,15-Jan-19,03-Feb-19,80,male,78.2,172,0.86,N,Oral,N,N,N,N,N,N,IV,N,36,N,sev,Urgent,single non-CABG,N,Y,213,164,stage 3,Y,N,3.8,Alive,Alive,
+9228449,"Castellanos, Harold",6/7/2024,6/6/2024,6/10/2024,61,male,51.5,174,1.08,N,metformin,N,N,N,N,N,Y,1,N,73,N,no,urgent,Isolated CABG,N,Y,197,110,stage 1,N,N,3,Home,alive,
+6237207,"Abernathy, Calvin",4/14/2020,4/12/2020,4/30/2011,67,Male,81.1,166,1.32,N,no,N,N,N,N,N,N,3,Y,64,N,sev,urgent,single non-CABG,N,Y,93,54,stage 3,N,N,6.3,Home,Alive,IABP pre-op
+4018383,"Nakamura, Walter",2/7/2022,2/7/2022,2/14/2022,58,male,133 lbs,187,143,N,metformin,N,N,N,N,N,N,3,N,71,Y,sev,elective,CABG only,N,Y,141,113,none,N,N,17.2,alive,alive,
+4623879,"Okafor, Otis",8/11/21,8/10/21,8/14/21,63,M,312 lbs,184,0.76,,Oral,,,,,,,I,,55,,none,elective,CABG only,,x,134,86,0,,,3.2,alive,Alive,
+6694238,"Whitlock, Imani",4/27/2021,44311,5/3/2021,51,male,135.9,183,1.32,0,no,0,0,0,1,1,0,4,0,53,0,none,urgent,single non-CABG,0,1,158,123,0,0,0,5.4,Home,alive,
+7977216,"Thibodeaux, Elias",11/26/2021,11/26/2021,11/30/2021,88,female,65.5,161,0.91,no,metformin,no,no,no,no,no,,III,no,45,no,none,Elective,Isolated CABG,no,yes,126,94,none,no,no,13,Home,Alive,
+7977216,"Thibodeaux, Elias",11/26/2021,11/26/2021,11/30/2021,88,female,65.5,161,0.91,no,metformin,no,no,no,no,no,,III,no,45,no,none,Elective,Isolated CABG,no,yes,126,94,none,no,no,13,Home,Alive,see above
+8698514,"Achebe, Priya",6/28/2020,6/26/2020,7/8/2020,63,Male,111.8,178,0.77,N,None,N,N,N,N,N,N,III,N,,N,mod,Elective,Isolated CABG,N,N,,,0,N,N,3.8,alive,alive,redo sternotomy
+6063714,"Fairbanks, Grace",6/4/2022,6/1/2022,6/15/2022,59,Male,109,179,88,0,None,0,0,0,0,0,0,3,0,48,1,none,urgent,CABG only,0,1,76,55,none,0,0,15.5,alive,alive,
+9157788,"Yilmaz, Harold",45034,4/13/2023,5/2/2023,74,Male,76.7,170,0.55,N,diet,N,N,N,Y,N,N,2,N,67,N,none,urgent,single non-CABG,N,Y,164,120,0,N,N,2.8,Alive,alive,
+4135665,"Fairbanks, Mae",2022-07-25,2022-07-25,44773,80,male,62.6,164,1.13,0,None,0,0,0,0,0,0,4,0,42%,1,no,elective,Isolated CABG,0,1,148,118,none,0,0,12.7,alive,alive,"AF post-op, amio"
+5325384,"Achebe, Rosa",10/17/22,10/16/22,10/24/22,77,Male,97.7,176,0.93,N,Insulin,N,N,N,N,N,N,1,N,37,N,mod,Urgent,CABG only,N,N,,,0,N,N,1.8,alive,alive,"Achebe, Rosa - redo sternotomy"
+6126503,"Lindqvist, Mae",2022-08-10,2022-08-08,2022-08-13,62,female,76.9,157,0.92,0,none,0,0,0,0,0,0,I,0,52,1,no,urgent,Isolated CABG,0,1,134,95,0,0,0,10.6,Alive,alive,ECMO not used
+7002958,"Castellanos, Imani",04-Oct-22,01-Oct-22,07-Oct-22,67,male,79.8,176,1.14,N,none,N,N,Y,Y,N,N,2,N,75,Y,none,Urgent,Isolated CABG,N,Y,163,99,none,N,N,8.8,Home,alive,
+4607696,"Brennan, Harold",28-Oct-24,27-Oct-24,01-Nov-24,59,male,79.5,163,1.02,,Insulin,N,N,N,N,N,N,2,N,68,Y,none,Elective,2 procedures,N,Y,171,98,none,N,N,16.5,Home,lost,
+7652755,"Halvorsen, Mae",02-Feb-21,02-Feb-21,10-Feb-21,57,Male,57.9,167,5.33,Y,None,N,N,N,N,N,Y,3,N,47,N,no,Emergent,Isolated CABG,N,Y,47,78,none,N,N,14.4,Expired,dead,
+5510233,"Halvorsen, Yvonne",2021-08-03,2021-08-02,2021-08-06,52,Male,90.9,164,1.03,,none,x,,,,x,,class 2,,57,,sev,urgent,Isolated CABG,,x,79,108,none,,,13.4,Home,alive,redo sternotomy
+8306856,"Marchetti, Rudy",01-Jul-19,26-Jun-19,07-Jul-19,69,M,123.7,179,0.96,N,none,N,N,N,N,N,N,1,N,69,N,none,urgent,CABG only,N,Y,163,116,stage 1,N,N,39.6,Alive,alive,
+7239765,"Pemberton, Otis",7/18/2023,7/18/2023,7/27/2023,47,M,115.8,192,1.2,N,metformin,Y,N,N,N,N,N,1,N,58,N,moderate,Elective,CABG only,N,Y,165,126,1,N,N,13.4,Home,Alive,
+5477504,"Osei, Imani",10-Aug-19,10-Aug-19,19-Aug-19,81,Male,87.7,177,0.92,no,no,no,no,no,no,no,no,2,no,52,no,none,Elective,single non-CABG,no,yes,188,117,none,no,no,19.9,Alive,Alive,
+8619239,"Delgado, Tomas",3/31/2024,3/30/2024,4/11/2024,78,male,98.7,185,1.63,no,None,no,no,yes,no,no,no,II,no,67,no,no,Urgent,Isolated CABG,no,yes,138,87,1,no,no,6.4,alive,Alive,
+5128524,"Lindqvist, Dorothy",6/7/2021,6/6/2021,6/14/2021,68,female,155 lb,167,0.96,,Diet only,,,,,,,1,,60,,none,urgent,single non-CABG,,x,204,137,none,,,11.7,Alive,Alive,
+5418166,"Kowalczyk, Elias",44267,3/11/2021,3/16/2021,54,male,90,184,5.66,Y,no,N,N,N,N,N,N,class 1,N,44,N,none,urgent,single non-CABG,N,Y,137,99,none,N,N,1,Home,alive,
+5207355,"Okafor, Otis",11/21/2019,11/20/2019,11/30/2019,51,female,76.6,155,0.69,N,None,N,N,N,N,N,N,IV,N,50,N,no,Elective,Isolated CABG,N,Y,96,157,0,N,N,1.9,alive,Alive,
+5696711,"Delgado, Imani",15-Dec-22,15-Dec-22,23-Dec-22,65,Female,73.1,160,0.63,,None,,,,,,,II,,43-47,,none,Elective,CABG only,,x,149,105,none,,,6,Alive,Alive,"chart incomplete, see op note"
+9555287,"Quintero, Dorothy",2/25/2024,2/22/2024,45352,70,female,76.5,157,0.49,no,None,no,no,no,yes,no,no,2,no,52,no,no,urgent,Isolated CABG,no,no,,,0,no,no,5.2,Alive,alive,
+4059346,"Halvorsen, Priya",16-May-23,15-May-23,25-May-23,66,M,107.1,175,0.99,N,None,N,N,N,N,N,N,2,N,48%,N,none,Elective,Isolated CABG,N,Y,54,41,none,N,N,6.3,Alive,alive,IABP pre-op
+8753430,"Whitlock, Otis",18-Feb-21,15-Feb-21,21-Feb-21,65,M,78,184,1.27,,none,,,,,,,III,,49,,severe,urgent,3+,,x,113,160,1,,,10.5,Alive,alive,
+8856082,"Ellery, Imani",7/13/2024,7/8/2024,7/21/2024,68,F,62.1,166,0.99,no,oral,no,no,no,yes,no,no,2,yes,62,no,none,Urgent,Isolated CABG,no,yes,204,160,0,no,no,3.7,Home,alive,
+4261756,"Fairbanks, Bernard",20-Mar-21,15-Mar-21,44285,50,male,276 lb,188,1.35,N,no,Y,N,N,N,N,N,,N,60,N,no,Urgent,single non-CABG,N,Y,171,137,1,N,N,2.5,alive,lost,
+5873982,"Okafor, Marcus",2/19/2024,2/18/2024,3/2/2024,61,M,62.7,176,0.99,N,no,N,N,N,N,N,N,3,N,61,N,mod,Elective,2 procedures,N,Y,142,92,1,N,N,8.4,Alive,Alive,
+5886979,"Abernathy, Dorothy",16-Jul-23,16-Jul-23,24-Jul-23,58,male,108,188,1.24,N,metformin,N,N,N,N,N,N,II,N,34%,N,mod,Elective,Isolated CABG,N,Y,104,63,1,N,N,4.5,Home,Alive,
+6778848,"Marchetti, Nadia",2024-07-26,2024-07-23,2024-08-02,67,male,90,174,0.76,N,diet,N,N,N,N,N,N,class 2,N,,N,no,urgent,CABG only,N,Y,183,145,none,N,N,3.6,Home,alive,
+4855387,"Marchetti, Desmond",2/14/2024,2/12/2024,2/22/2024,70,M,183 lbs,174,1.14,no,no,no,no,no,no,no,no,2,no,45,no,no,urgent,Isolated CABG,no,yes,82,51,0,no,no,6.2,Home,alive,
+5188653,"Lindqvist, Calvin",3/14/2020,3/14/2020,3/22/2020,55,male,103.6,175,1.11,N,None,N,Y,N,N,N,N,3,N,43-47,N,severe,Elective,single non-CABG,N,Y,155,122,0,N,N,33.1,Alive,alive,"AF post-op, amio"
+5479224,"Fairbanks, Yvonne",9/7/2019,9/6/2019,9/12/2019,45,Male,66,174,0.87,N,oral,N,N,N,N,N,N,II,N,43,Y,moderate,urgent,single non-CABG,N,Y,162,90,1,N,N,1.9,Alive,alive,
+4475093,"Brennan, Bernard",7/14/2020,7/13/2020,7/18/2020,57,Male,59.1,181,65,N,None,N,N,N,Y,N,N,III,N,61,N,sev,urgent,Isolated CABG,N,Y,93,70,none,N,N,16.9,Alive,Alive,
+4861745,"Achebe, Rudy",43890,43889,3/6/20,68,male,131.4,176,1.3,N,None,N,N,N,N,N,N,,N,43,N,none,elective,Isolated CABG,N,Y,139,99,stage 1,N,N,2.2,Alive,alive,Pt Achebe called re: meds
+9807065,"Okafor, Yvonne",10/18/2020,10/10/2020,10/25/2020,72,male,109.9,185,0.93,N,Oral,N,N,N,N,N,N,NYHA II,N,56%,N,mod,urgent,2 procedures,Y,Y,128,100,stage 2,N,N,15.8,Alive,alive,returned to OR? see note
+9218362,"Delgado, Elias",11/9/2021,11/9/2021,11/15/2021,48,M,273 lbs,188,1.24,N,None,Y,N,N,N,N,N,class 3,N,63,N,mod,Elective,Isolated CABG,N,N,,,stage 2,N,N,7.8,Home,Alive,
+7388880,"Abernathy, Rudy",29-Sep-21,28-Sep-21,05-Oct-21,70,male,59.7,180,46,no,no,no,no,no,yes,no,no,class 3,no,59,no,no,Elective,single non-CABG,no,yes,108,77,stage 1,no,no,5.7,alive,alive,
+6029141,"Yilmaz, Marcus",1/20/2020,1/20/2020,1/26/2020,88,female,107.5,168,0.59,N,None,N,N,N,N,N,N,class 3,N,68,N,no,elective,CABG only,N,Y,52,31,2,N,N,2.3,Alive,alive,returned to OR? see note
+9656438,"Lindqvist, Elias",6/2/2024,45444,6/12/2024,65,M,86.8,176,1.63,N,insulin,N,Y,N,N,N,N,1,,61-65,N,no,elective,single non-CABG,N,Y,40,73,none,N,N,9.5,Alive,Alive,
+9730217,"Ellery, Ingrid",7/9/2022,7/9/2022,7/14/2022,48,male,72.3,165,0.71,,none,,,,,,,class 2,,41,,no,Elective,CABG only,,x,97,65,0,,,2.6,Home,alive,daughter (Grace Ellery) is HCP
+9247291,"Abernathy, Walter",10-Oct-22,08-Oct-22,19-Oct-22,64,M,102,178,1.38,,none,,,x,,,,III,,47,,no,elective,CABG only,,x,56,96,stage 2,,,5.5,Alive,Alive,
+6428854,"Quintero, Elias",4/14/2022,4/14/2022,4/24/2022,65,male,70.2,166,1.41,N,None,N,N,N,Y,N,N,2,Y,59,N,no,Elective,2 procedures,N,Y,144,92,stage 3,Y,N,1.6,Alive,Alive,redo sternotomy
+9356860,"Delgado, Nadia",4/11/2024,4/11/2024,4/17/2024,52,M,89.8,170,49,N,no,N,N,N,N,N,N,1,N,52,N,no,Elective,2 procedures,N,Y,121,69,none,N,N,3,alive,unknown,
+9003637,"Whitlock, Harold",29-May-20,29-May-20,10-Jun-20,59,M,82,175,88,,oral,,,x,,x,,I,,42,,none,Elective,single non-CABG,,x,176,120,none,,,8,alive,Alive,
+5714633,"Yilmaz, Ingrid",1/13/2020,1/12/2020,1/20/2020,50,Male,89.4,175,1.32,,Oral,x,,,,,,II,,47,,no,Elective,Isolated CABG,,x,128,91,0,,,3.3,Home,Alive,daughter (Desmond Yilmaz) is HCP
+5458819,"Halvorsen, Marcus",3/6/19,3/4/19,43534,79,M,87.4,196,1,N,Oral,N,N,N,N,N,N,II,N,59,N,moderate,Elective,single non-CABG,N,Y,113,67,none,N,N,10.4,Alive,Alive,
+8719098,"Yilmaz, Mae",5/12/2022,5/12/2022,5/16/2022,66,Male,101.6,175,0.97,N,no,N,N,N,N,N,N,2,N,44,N,sev,elective,2 procedures,N,Y,132,75,stage 1,N,N,6.5,Alive,Alive,
+4522347,"Delgado, Mae",7/16/2023,7/16/2023,7/29/2023,60,Female,38.5,141,0.62,no,None,no,no,no,no,no,,NYHA III,no,35,no,none,Elective,CABG only,no,yes,156,94,none,no,no,8.3,Home,alive,
+7794854,"Kowalczyk, Yvonne",5/6/23,5/6/23,5/9/23,86,Female,67.1,162,0.64,N,none,N,N,N,N,N,N,2,N,46,N,none,elective,2 procedures,N,Y,151,119,none,N,N,6.5,alive,alive,IABP pre-op
+8009963,"Kowalczyk, Nadia",12/24/24,12/22/24,12/31/24,76,M,113.3,184,1.68,no,None,yes,no,no,no,no,no,NYHA I,no,61,no,mod,Elective,Isolated CABG,no,yes,73,55,none,no,no,9.1,Home,alive,
+7944454,"Pemberton, Yvonne",6/27/2024,6/26/2024,7/6/2024,81,male,100.1,178,1.52,no,no,no,no,no,no,no,no,3,no,42%,no,none,Urgent,Isolated CABG,no,yes,108,64,0,no,no,9.8,Alive,alive,
+6875461,"Pemberton, Dorothy",9/12/2023,45179,45189,57,Male,88.4,183,1.45,,metformin,,,,,,,NYHA I,x,55,x,none,urgent,Isolated CABG,,x,77,46,none,,,6.7,Alive,alive,
+5997935,"Thibodeaux, Imani",9/28/2023,9/23/2023,10/10/2023,52,Female,58.7,166,0.58,N,None,N,N,N,N,N,N,I,N,64,Y,no,urgent,CABG only,N,N,,,none,N,N,4.1,alive,alive,
+9355943,"Thibodeaux, Mae",9/14/2021,9/9/2021,9/19/2021,69,M,77.1,161,1.29,,None,,,,,,,1,,62,,none,Urgent,2 procedures,x,x,189,140,none,,,35,Home,Alive,
+9253660,"Ramaswamy, Lena",6/21/2023,6/19/2023,7/1/2023,69,male,100.2,172,0.81,N,Insulin,N,N,N,N,N,N,IV,N,66-70,N,sev,Urgent,CABG only,N,Y,94,67,0,N,N,16.2,alive,alive,
+6545801,"Whitlock, Walter",5/14/2021,5/14/2021,5/23/2021,57,Female,151 lbs,157,8.66,x,oral,,,,x,,,NYHA II,,54,,moderate,Elective,CABG only,,x,78,49,none,,,9.3,Alive,Alive,
+8327883,"Nakamura, Otis",2/3/20,2/3/20,2/8/20,65,male,108.3,177,1.22,,none,,,,,,,II,,57%,,moderate,elective,Isolated CABG,,x,91,60,0,,,12.2,Alive,alive,ECMO not used
+9972892,"Nakamura, Otis",10/15/2020,10/14/2020,44126,71,Male,84.5,175,1.05,,Diet only,,,,,,,II,,71,,no,elective,Isolated CABG,,x,90,121,none,,,3.5,alive,Alive,
+5280971,"Kowalczyk, Rosa",7/3/2023,7/2/2023,7/11/2023,60,male,279 lbs,185,0.97,no,IDDM,no,yes,no,no,no,no,1,no,53,no,no,elective,Isolated CABG,no,yes,104,69,none,no,no,7,Alive,Alive,"AF post-op, amio"
+9878111,"Whitlock, Imani",11/17/2023,11/17/2023,11/30/2023,48,male,201,162,0.68,,none,,,,x,,,III,,47,,none,Elective,single non-CABG,,x,138,85,0,,,5,Alive,alive,
+8733884,"Lindqvist, Yvonne",4/14/2022,4/13/2022,4/26/2022,62,male,87.7,172,0.6,,None,x,,,,,,III,,60,,none,Urgent,CABG only,,x,67,52,1,,,12.7,alive,alive,
+7757116,"Nakamura, Bernard",11/29/22,11/29/22,12/13/22,74,M,90.9,177,0.85,no,oral,no,no,no,no,no,no,class 1,yes,47,no,no,elective,2 procedures,no,yes,154,90,stage 1,no,no,5.7,alive,unknown,"AF post-op, amio"
+8934796,"Pemberton, Bernard",8/16/2023,8/15/2023,8/19/2023,68,F,58.1,162,0.96,N,oral,N,N,N,N,N,N,2,N,59,N,no,Elective,CABG only,N,Y,76,60,none,N,N,11.7,alive,Alive,
+9273871,"Castellanos, Walter",5/25/2021,5/24/2021,6/3/2021,76,Male,81.6,178,1.19,N,metformin,Y,N,N,N,N,N,2,N,51%,N,no,Elective,single non-CABG,Y,Y,159,117,none,N,N,13.6,alive,Alive,
+5765633,"Lindqvist, Priya",07-Oct-22,07-Oct-22,16-Oct-22,65,male,82.8,170,4.4,Y,none,N,N,N,N,N,N,2,N,58,Y,no,Elective,single non-CABG,N,Y,142,94,0,N,N,12.2,alive,alive,
+8898149,"Lindqvist, Rudy",7/9/2024,7/4/2024,7/20/2024,59,Male,85.7,182,1.12,,none,no,no,no,no,no,no,2,no,62,no,moderate,Urgent,Isolated CABG,no,yes,115,89,none,no,no,4.3,Alive,Alive,
+4658364,"Lindqvist, Lena",12/10/2023,12/9/2023,12/18/2023,79,Female,65.6,172,0.85,,metformin,,,,,,,I,,49,,none,elective,CABG only,,x,92,69,2,,x,10.9,Alive,Alive,
+4201889,"Marchetti, Priya",44847,12-Oct-22,44854,72,M,85.5,177,1.18,,none,,,,,,,3,,48,,moderate,elective,single non-CABG,,x,95,69,0,,,7.4,alive,Alive,
+8982031,"Marchetti, Otis",2022-12-28,2022-12-28,2023-01-11,57,male,121.9,183,0.83,0,none,1,0,0,1,0,,III,0,66,0,none,Elective,Isolated CABG,0,0,,,3,0,0,8.3,Home,Alive,
+4461691,"Abernathy, Mae",4/14/2024,45395,4/20/2024,58,M,78.2,172,69,N,diet,N,N,N,N,N,N,NYHA I,N,53,N,no,Elective,Isolated CABG,N,Y,148,102,none,N,N,1.3,Home,Alive,
+6499684,"Quintero, Calvin",7/1/2023,45107,7/4/2023,56,Male,62.1,171,1.3,,none,x,,,,,,III,,67,,none,elective,2 procedures,,x,123,78,none,,,3.5,Alive,alive,
+9274344,"Yilmaz, Ingrid",5/8/2019,5/8/2019,5/16/2019,55,M,89.9,179,0.87,no,none,no,no,no,no,yes,no,III,no,45,no,none,Emergency,2 procedures,yes,yes,217,164,stage 2,no,no,4.8,Alive,Alive,
+9812921,"Quintero, Imani",18-May-22,18-May-22,30-May-22,79,male,80.3,171,0.95,,no,,,,,,,III,,55,,none,Salvage,2 procedures,x,x,96,59,stage 1,,,13.6,Home,alive,
+7863093,"Osei, Nadia",12/26/2019,12/25/2019,1/7/2020,55,male,88.2,168,1.19,N,IDDM,Y,N,N,N,N,N,III,N,62,N,moderate,Elective,Isolated CABG,N,Y,127,96,stage 3,N,N,3.1,Home,alive,
+6503671,"Achebe, Ingrid",10/18/2019,10/15/2019,10/26/2019,78,Male,111.6,184,0.88,N,oral,N,N,N,N,N,N,class 2,N,48-52,Y,no,urgent,single non-CABG,Y,Y,56,43,0,N,N,2.1,alive,alive,
+7562542,"Quintero, Harold",5/13/2019,5/12/2019,5/23/2019,56,Female,95.8,167,93,N,None,N,N,N,N,N,N,2,N,62,N,none,elective,CABG only,N,Y,98,78,stage 1,N,N,17.5,Alive,Alive,
+7659881,"Abernathy, Harold",43770,2019-11-01,2019-11-07,75,M,113.9,166,1.21,N,None,N,N,N,N,N,N,class 2,N,50,N,no,elective,CABG only,N,Y,115,84,none,N,N,7,Home,alive,"chart incomplete, see op note"
+4375242,"Fairbanks, Desmond",2/23/2022,2/22/2022,3/7/2022,63,M,78,174,0.89,N,IDDM,N,N,N,N,N,N,1,N,56,,no,elective,CABG only,N,Y,78,47,none,N,N,10.8,Alive,Alive,
+8146307,"Fairbanks, Grace",12/6/2020,12/6/2020,12/12/2020,62,male,95.2,171,4.16,x,oral,,,,,,,NYHA II,,20-24,,none,elective,2 procedures,,x,164,129,0,,,11.7,Alive,Alive,
+7777728,"Whitlock, Elias",4/9/24,4/9/24,4/17/24,61,F,100.2,159,0.62,N,Oral,Y,N,N,N,N,N,class 2,N,41%,N,mod,Elective,CABG only,N,Y,82,50,none,N,N,10.8,Home,Alive,
+4173642,"Okafor, Calvin",04-May-19,03-May-19,15-May-19,62,Female,77.1,172,1.06,N,none,N,N,N,N,N,Y,,N,30,N,mod,Elective,CABG only,N,Y,80,59,0,N,N,7.7,Home,Alive,
+4034436,"Okafor, Yvonne",5/15/2020,5/14/2020,5/25/2020,82,female,103.4,164,0.73,,no,,,,x,x,,I,,37,,none,Elective,Isolated CABG,,x,123,90,none,,,9.7,Home,Alive,
+5848388,"Abernathy, Calvin",7/13/2022,44747,7/21/2022,80,M,90.4,170,0.77,N,IDDM,N,N,N,N,N,N,2,N,58,N,none,Urgent,single non-CABG,N,Y,133,94,1,N,N,19.5,alive,Alive,transferred from OSH
+5582118,"Delgado, Bernard",10/12/19,10/9/19,10/18/19,63,Male,108.2,186,1.01,N,metformin,N,N,N,N,N,N,,N,50,N,no,urgent,CABG only,N,Y,100,67,0,N,N,6.5,alive,alive,
+9736900,"Okafor, Grace",7/24/2024,7/22/2024,8/3/2024,72,M,82.2,170,1.3,N,None,N,N,N,N,N,N,4,N,64,Y,none,Urgent,single non-CABG,N,Y,210,157,none,N,N,5.1,Home,alive,
+5448266,"Osei, Harold",6/3/2019,6/1/2019,6/9/2019,61,M,86.5,181,1.06,N,Insulin,N,N,N,N,N,N,2,N,51,N,moderate,urgent,Isolated CABG,N,Y,133,79,none,N,N,34.6,alive,alive,
+8296303,"Delgado, Desmond",2024-11-25,2024-11-24,45629,72,Male,86.7,172,0.73,N,oral,N,N,N,N,N,N,III,N,34-38,Y,none,Urgent,2 procedures,Y,Y,177,105,none,N,N,8.5,Alive,alive,
+8296303,"Delgado, Desmond",2024-11-25,2024-11-24,45629,72,Male,86.7,172,0.73,N,oral,N,N,N,N,N,N,III,N,34-38,Y,none,Urgent,2 procedures,Y,Y,177,105,none,N,N,8.5,Alive,alive,see above
+9009719,"Brennan, Rudy",30-Jan-20,30-Jan-20,06-Feb-20,77,female,79.5,163,1.05,N,none,N,N,Y,N,N,N,3,N,56%,N,moderate,Elective,CABG only,N,Y,41,28,0,N,N,3.4,Home,Alive,
+5441660,"Castellanos, Otis",4/26/2021,4/23/2021,5/4/2021,66,male,95.3,169,8.4,Y,none,N,N,N,N,N,N,NYHA II,N,60,N,none,urgent,single non-CABG,N,Y,123,90,0,N,N,4.8,Alive,Alive,
+5648775,"Achebe, Bernard",21-Apr-22,18-Apr-22,03-May-22,63,female,139 lbs,160,0.88,,insulin,,,,,,,class 4,x,60,,mod,urgent,CABG only,,x,87,61,none,,,2.6,Home,alive,
+5366912,"Pemberton, Rosa",10/28/23,10/27/23,11/4/23,79,female,46.2,159,1.09,,metformin,x,,,,,,I,,46,,sev,Elective,single non-CABG,,x,117,73,none,,,1.4,alive,Alive,
+5992615,"Nakamura, Nadia",11/12/23,11/11/23,11/19/23,65,M,179,168,1.85,N,Oral,N,N,N,N,N,N,II,N,53,N,no,elective,2 procedures,N,Y,123,72,stage 1,N,N,17.6,Alive,alive,"AF post-op, amio"
+8366719,"Castellanos, Elias",3/3/2023,3/2/2023,3/6/2023,49,M,91.8,173,1.39,N,none,Y,N,N,N,N,N,NYHA II,N,33,N,no,elective,Isolated CABG,N,Y,88,70,1,N,N,3.5,Alive,Alive,
+7543814,"Ramaswamy, Walter",09-Jan-20,08-Jan-20,20-Jan-20,62,male,75.9,173,100,N,Diet only,N,N,N,N,Y,N,NYHA III,N,48,N,none,elective,2 procedures,N,Y,126,166,none,N,N,9.9,Home,Alive,IABP pre-op
+9844391,"Marchetti, Dorothy",4/10/2021,4/9/2021,4/16/2021,65,Male,89.5,177,0.66,N,None,N,N,N,N,N,N,2,N,59,N,mod,Urgent,2 procedures,N,Y,112,79,stage 2,N,N,9.3,alive,Alive,Pt Marchetti called re: meds
+5713669,"Pemberton, Rudy",4/4/2023,4/3/2023,4/11/2023,63,male,84.4,170,1.04,no,None,no,no,no,no,no,no,3,no,49,no,no,urgent,single non-CABG,yes,yes,151,84,1,no,no,7,alive,alive,MRN 5713669 dup chart?
+6424483,"Delgado, Lena",2019-01-29,2019-01-28,43502,64,female,102.7,168,0.92,no,Oral,no,no,no,no,no,no,III,no,42,no,no,Elective,Isolated CABG,no,yes,111,74,0,no,no,11.8,Alive,Alive,"AF post-op, amio"
+6030312,"Ellery, Grace",2019-03-24,2019-03-24,2019-03-27,85,Male,89.1,179,0.94,N,None,N,Y,N,N,N,N,1,N,47,N,none,Elective,Isolated CABG,N,Y,175,132,0,N,N,2.5,Home,unknown,
+8039810,"Quintero, Nadia",2/23/21,2/22/21,3/2/21,59,female,91.5,163,0.75,,insulin,N,N,N,N,N,N,I,Y,39,N,no,elective,CABG only,N,Y,146,100,none,N,N,10.6,Home,Alive,
+7987691,"Achebe, Rosa",43708,29-Aug-19,09-Sep-19,73,male,106.7,176,0.88,,no,,,,,,,I,,64,,none,Elective,CABG only,,x,121,78,none,,,5.9,alive,Alive,
+6020310,"Kowalczyk, Tomas",3/13/2023,3/12/2023,3/25/2023,73,M,90.2,177,1.68,N,Oral,N,N,N,N,N,N,3,N,46,N,no,elective,Isolated CABG,N,Y,104,73,1,N,N,7.8,Home,Alive,
+4821217,"Yilmaz, Lena",11-May-24,11-May-24,18-May-24,66,F,90.6,158,1.39,no,Insulin,no,no,no,yes,no,no,II,no,49,no,none,elective,single non-CABG,no,yes,165,96,0,no,no,4.3,Alive,alive,
+5082813,"Osei, Ingrid",2021-04-06,2021-04-05,2021-04-23,66,female,79.4,169,0.62,0,None,0,0,0,0,0,0,4,0,47,0,severe,urgent,2 procedures,0,1,169,125,3,1,0,4.6,Alive,lost,
+7213767,"Nakamura, Bernard",8/29/2023,8/28/2023,9/6/2023,52,Female,73,164,0.68,no,no,no,no,no,no,no,no,class 4,no,53,yes,no,Elective,CABG only,no,yes,95,72,stage 1,no,no,5.8,alive,Alive,
+6696732,"Ramaswamy, Otis",2024-09-28,2024-09-28,2024-10-01,64,Male,93.5,181,0.95,no,None,yes,no,no,no,no,,class 2,no,52,no,none,elective,CABG only,no,yes,60,45,none,no,no,1.8,Home,Alive,
+9281532,"Fairbanks, Lena",7/25/2023,7/22/2023,8/2/2023,61,F,72.4,157,0.74,N,none,N,Y,Y,N,N,N,3,N,45%,N,none,urgent,Isolated CABG,N,Y,104,71,0,N,N,4.9,Alive,alive,
+4221687,"Halvorsen, Priya",09-Jan-21,06-Jan-21,17-Jan-21,77,male,91.3,176,1.02,N,None,N,N,N,Y,N,N,1,N,28,Y,none,urgent,CABG only,N,Y,90,56,stage 1,N,N,11.9,alive,alive,
+5120616,"Halvorsen, Priya",2/18/2020,2/17/2020,2/21/2020,58,M,98,174,1.49,N,Oral,N,N,N,N,N,N,II,N,27,N,no,Urgent,CABG only,N,N,,,none,N,N,11.6,Home,alive,
+5493236,"Kowalczyk, Rudy",26-Apr-23,26-Apr-23,06-May-23,72,M,98.6,185,0.73,N,no,N,N,N,N,N,N,2,N,53,N,no,Elective,single non-CABG,N,Y,189,122,stage 1,N,N,8.2,Home,Alive,
+4487856,"Achebe, Grace",6/10/2021,6/7/2021,6/30/2021,73,Male,104,177,1.06,N,None,N,N,N,N,N,Y,1,N,42-46,N,none,urgent,CABG only,N,Y,144,108,3,Y,N,5.6,alive,alive,
+6751045,"Okafor, Walter",5/1/2019,5/1/2019,43601,59,M,117.5,176,0.71,no,Oral,no,no,no,yes,no,no,2,no,46,no,no,elective,Isolated CABG,no,yes,85,59,3,no,no,4.2,alive,Alive,
+8290354,"Lindqvist, Rosa",1/11/2024,1/11/2024,1/19/2024,74,female,149,151,1.01,N,no,N,N,N,N,N,N,1,N,65%,N,moderate,elective,2 procedures,N,Y,147,116,none,N,N,4.2,Alive,alive,
+9973088,"Achebe, Desmond",07-Jul-24,06-Jul-24,11-Jul-24,58,male,86.9,179,1.51,,metformin,N,Y,N,N,N,N,,N,64,N,moderate,Elective,Isolated CABG,N,Y,109,79,0,N,N,8.7,Alive,alive,"AF post-op, amio"
+7381802,"Pemberton, Otis",2024-07-17,2024-07-15,2024-07-22,64,Male,70.7,169,57,N,None,N,N,N,N,N,N,2,N,34,N,none,urgent,CABG only,N,Y,40,29,stage 1,N,N,4.7,alive,alive,
+7889904,"Castellanos, Elias",5/8/2022,5/5/2022,5/18/2022,76,female,80.1,172,1.06,N,no,N,N,N,N,N,N,2,N,55,N,moderate,Urgent,single non-CABG,N,Y,130,96,none,N,N,1.5,Alive,Alive,
+6322985,"Ellery, Tomas",12/2/2020,11/27/2020,12/10/2020,70,male,75.6,179,1.02,N,IDDM,N,N,N,N,N,N,II,N,60,N,no,urgent,CABG only,N,Y,128,90,none,N,N,11.8,Alive,Alive,MRN 6322985 dup chart?
+4939275,"Ellery, Ingrid",44608,15-Feb-22,22-Feb-22,57,Female,73.9,167,0.89,N,none,N,N,N,N,N,N,III,N,69,N,no,Elective,CABG only,N,Y,140,108,1,N,N,49.7,alive,alive,
+7996784,"Halvorsen, Elias",5/2/21,4/24/21,5/7/21,72,F,200,159,4.3,Y,no,N,N,N,N,N,N,4,N,61,,no,Urgent,Isolated CABG,N,Y,49,84,none,N,N,10.8,Alive,alive,
+4523646,"Okafor, Tomas",4/20/2019,4/19/2019,5/1/2019,56,male,68.6,180,0.72,no,diet,yes,no,no,yes,no,no,IV,no,39,no,mod,elective,Isolated CABG,no,yes,103,66,0,no,no,2.4,Home,Alive,
+8385316,"Pemberton, Ingrid",7/14/2020,7/11/2020,7/22/2020,74,female,93.8,171,0.88,N,None,N,N,N,N,N,N,I,Y,35,N,moderate,urgent,single non-CABG,Y,Y,153,107,none,N,N,11.2,alive,Alive,
+7561950,"Fairbanks, Marcus",11-Sep-20,11-Sep-20,14-Sep-20,57,male,76.3,176,0.77,no,Oral,no,no,no,no,no,no,3,no,55,no,no,elective,Isolated CABG,no,yes,150,86,stage 1,no,no,3.8,alive,Alive,
+4069919,"Ramaswamy, Mae",43754,10/16/2019,10/25/2019,50,Female,78,159,0.72,N,None,N,N,N,N,N,N,III,N,73,N,none,elective,Isolated CABG,N,Y,71,55,none,N,N,8.7,alive,Alive,redo sternotomy
+9246591,"Kowalczyk, Rosa",2/24/2020,2/24/2020,3/3/2020,70,M,87.8,184,0.77,N,Insulin,N,N,N,N,N,N,4,N,54,N,none,elective,CABG only,N,Y,111,156,0,N,N,2.6,Dead,Dead,"AF post-op, amio"
+8503536,"Achebe, Lena",4/3/21,4/3/21,4/11/21,78,M,74.9,180,0.95,N,none,N,N,N,N,N,N,3,N,63,N,no,Elective,single non-CABG,N,Y,143,106,0,N,N,4.3,Home,alive,
+9306670,"Okafor, Dorothy",8/16/2024,8/15/2024,8/19/2024,78,female,53.2,160,0.86,N,insulin,N,N,N,N,N,N,NYHA III,N,63,N,severe,urgent,single non-CABG,N,Y,158,113,stage 2,N,N,3.3,alive,Alive,

@@ -1,0 +1,77 @@
+Event ID,Form ID,Form name,Item group ID,Order,Item ID,Output Field ID,Label,Type,Decimal digits,Unit,Min,Max,Code list,Required,Visibility,Visibility JavaScript,Function logic (JavaScript),CDASH variable,STS ACSD v4.20.1 short name,STS match,Source
+SCR,DM,Demographics,DMG,1,BRTHDAT,,Date of birth,date,,,,,,Yes,always,,,BRTHDAT,DOB,same,library
+SCR,DM,Demographics,DMG,2,DMAGE,AGE,Age at surgery,number,0,years,18,110,,Yes,always,,,AGE,Age,same,library
+SCR,DM,Demographics,DMG,3,SEX,,Sex,radio,,,,,SEX,Yes,always,,,SEX,Gender,related,library
+SCR,DM,Demographics,DMG,4,ETHNIC,,Ethnicity,radio,,,,,ETHNIC,Yes,always,,,ETHNIC,,,library
+SCR,DM,Demographics,DMG,5,RACE,,Race (tick all that apply),checkbox,,,,,RACE,Yes,always,,,RACE,,,library
+SCR,ELIG,Eligibility,ELIGG,1,CONSDAT,,Date of informed consent,date,,,,,,Yes,always,,,RFICDAT,,,study-specific
+SCR,ELIG,Eligibility,ELIGG,2,INCL01,,Adult scheduled for cardiac surgery with bypass,radio,,,,,NY,Yes,always,,,,,,study-specific
+SCR,ELIG,Eligibility,ELIGG,3,INCL02,,Able to attend the 30-day visit,radio,,,,,NY,Yes,always,,,,,,study-specific
+SCR,ELIG,Eligibility,ELIGG,4,EXCL01,,Emergency or salvage operation,radio,,,,,NY,Yes,always,,,,,,study-specific
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,1,ADMDAT,,Date of index admission,date,,,,,,Yes,always,,,,AdmitDt,same,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,2,HEIGHT,HEIGHT_VSORRES,Height,number,0,cm,120,220,,Yes,always,,,VSORRES,HeightCm,same,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,3,WEIGHT,WEIGHT_VSORRES,Weight,number,1,kg,30,250,,Yes,always,,,VSORRES,WeightKg,same,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,4,VSBMI,BMI_VSORRES,Body mass index (calculated),calc,1,kg/m2,,,,No,always,,if (WEIGHT == null || HEIGHT == null) return null; return Math.round((WEIGHT / ((HEIGHT / 100) * (HEIGHT / 100))) * 10) / 10;,VSORRES,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,5,CREAT,CREAT_LBORRES,Last serum creatinine before surgery,number,2,mg/dL,0.2,15,,Yes,always,,,LBORRES,CreatLst,same,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,6,CRCL,,"Creatinine clearance, Cockcroft-Gault (calculated)",calc,1,mL/min,,,,No,always,,if (SCR.DM.DMAGE == null || WEIGHT == null || CREAT == null || SCR.DM.SEX == null || CREAT <= 0) return null; return Math.round((140 - SCR.DM.DMAGE) * WEIGHT * (SCR.DM.SEX == 'F' ? 0.85 : 1) / (72 * CREAT) * 10) / 10;,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,7,DIALYS,,On dialysis before surgery,radio,,,,,NY,Yes,always,,,,Dialysis,same,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,8,DIABETES,,Diabetes,radio,,,,,DIAB,Yes,always,,,,Diabetes,related,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,9,ECA,,Extracardiac arteriopathy,radio,,,,,NY,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,10,POORMOB,,Poor mobility,radio,,,,,NY,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,11,PRVCSURG,,Previous cardiac surgery,radio,,,,,NY,Yes,always,,,,PrCVInt,related,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,12,CLD,,Chronic lung disease,radio,,,,,NY,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,13,ACTENDO,,Active endocarditis,radio,,,,,NY,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,14,CRITPRE,,Critical preoperative state,radio,,,,,NY,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,15,NYHA,,NYHA class,radio,,,,,NYHA,Yes,always,,,,ClassNYH,same,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,16,CCS4,,CCS class 4 angina,radio,,,,,NY,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,17,LVEF,,Left ventricular ejection fraction,number,0,%,5,80,,Yes,always,,,,HDEF,same,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,18,RECMI,,Myocardial infarction within 90 days,radio,,,,,NY,Yes,always,,,,MIWhen,related,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,19,PASP,,"PA systolic pressure, if measured",number,0,mmHg,10,120,,No,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,20,PHTN,,Pulmonary hypertension band,radio,,,,,PHT,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,21,URGENCY,,Urgency,radio,,,,,URG,Yes,always,,,,Status,related,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,22,WEIGHTINT,,Weight of intervention,radio,,,,,WOI,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,23,AORTA,,Surgery on the thoracic aorta,radio,,,,,NY,Yes,always,,,,,,library
+SCR,PREOP,Pre-Op Risk Factors,PREOPG,24,ES2,,EuroSCORE II predicted mortality (calculated),calc,2,%,,,,No,always,,if (SCR.DM.DMAGE == null || SCR.DM.SEX == null || DIALYS == null || CRCL == null || ECA == null || POORMOB == null || PRVCSURG == null || CLD == null || ACTENDO == null || CRITPRE == null || DIABETES == null || NYHA == null || CCS4 == null || LVEF == null || RECMI == null || PHTN == null || URGENCY == null || WEIGHTINT == null || AORTA == null) return null; var lp = -5.324537; lp += 0.0285181 * (SCR.DM.DMAGE <= 60 ? 1 : SCR.DM.DMAGE - 59); if (SCR.DM.SEX == 'F') lp += 0.2196434; if (DIALYS == 'Y') lp += 0.6421508; else if (CRCL <= 50) lp += 0.8592256; else if (CRCL <= 85) lp += 0.303553; if (ECA == 'Y') lp += 0.5360268; if (POORMOB == 'Y') lp += 0.2407181; if (PRVCSURG == 'Y') lp += 1.118599; if (CLD == 'Y') lp += 0.1886564; if (ACTENDO == 'Y') lp += 0.6194522; if (CRITPRE == 'Y') lp += 1.086517; if (DIABETES == 'INSULIN') lp += 0.3542749; if (NYHA == '2') lp += 0.1070545; else if (NYHA == '3') lp += 0.2958358; else if (NYHA == '4') lp += 0.5597929; if (CCS4 == 'Y') lp += 0.2226147; if (LVEF <= 20) lp += 0.9346919; else if (LVEF <= 30) lp += 0.8084096; else if (LVEF <= 50) lp += 0.3150652; if (RECMI == 'Y') lp += 0.1528943; if (PHTN == 'MOD') lp += 0.1788899; else if (PHTN == 'SEV') lp += 0.3491475; if (URGENCY == 'URGENT') lp += 0.3174673; else if (URGENCY == 'EMERG') lp += 0.7039121; else if (URGENCY == 'SALV') lp += 1.362947; if (WEIGHTINT == 'ONENON') lp += 0.0062118; else if (WEIGHTINT == 'TWO') lp += 0.5521478; else if (WEIGHTINT == 'THREEPL') lp += 0.9724533; if (AORTA == 'Y') lp += 0.6527205; return Math.round(10000 / (1 + Math.exp(-lp))) / 100;,,,,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,1,SURGDAT,PRSTDAT,Date of surgery,date,,,,,,Yes,always,,,PRSTDAT,SurgDt,same,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,2,PROC,,Procedures performed,checkbox,,,,,PROC,Yes,always,,,PRTRT,,,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,3,NUMDIST,,Distal anastomoses,number,0,anastomoses,0,8,,No,always,,,,,,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,4,CPB,,Cardiopulmonary bypass used,radio,,,,,NY,Yes,always,,,,,,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,5,CPBTIME,,Bypass time,number,0,min,0,900,,Yes,simple: CPB is Y,(CPB == 'Y'),,,PerfusTm,same,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,6,XCLAMP,,Aortic cross-clamp time,number,0,min,0,600,,Yes,simple: CPB is Y,(CPB == 'Y'),,,XClampTm,same,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,7,CIRCARR,,Circulatory arrest,radio,,,,,NY,Yes,simple: CPB is Y,(CPB == 'Y'),,,,,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,8,CIRCTIME,,Circulatory arrest time,number,0,min,0,180,,Yes,simple: CIRCARR is Y,(CIRCARR == 'Y'),,,,,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,9,LOWTEMP,,Lowest core temperature,number,1,°C,10,37.5,,No,always,,,,,,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,10,IABP,,Balloon pump or other mechanical support started in theatre,radio,,,,,NY,Yes,always,,,,,,library
+SURG,INTRAOP,Intra-Op Metrics,INTRAOPG,11,TXRBC,,Red cell units transfused in theatre,number,0,units,0,60,,No,always,,,,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,1,DSCHDAT,,Hospital discharge date,date,,,,,,Yes,always,,,,DischDt,same,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,2,DSCHSTAT,,Status at discharge,radio,,,,,DSTAT,Yes,always,,,,DischMortStat,same,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,3,DTHDAT,,Date of death,date,,,,,,Yes,simple: DSCHSTAT is DEAD,(DSCHSTAT == 'DEAD'),,DTHDAT,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,4,AKISTG,,Highest AKI stage within 7 days (KDIGO),radio,,,,,AKI,Yes,always,,,,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,5,NEWRRT,,New dialysis after surgery,radio,,,,,NY,Yes,always,,,,CRenDial,related,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,6,STROKE,,Permanent stroke,radio,,,,,NY,Yes,always,,,,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,7,REOPBLD,,Re-operation for bleeding,radio,,,,,NY,Yes,always,,,,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,8,NEWAF,,New atrial fibrillation,radio,,,,,NY,Yes,always,,,,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,9,DSWI,,Deep sternal wound infection,radio,,,,,NY,Yes,always,,,,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,10,VENTHRS,,Total post-op ventilation,number,1,hours,0,2000,,Yes,always,,,,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,11,ICUHRS,,ICU stay,number,0,hours,0,5000,,No,always,,,,,,library
+DSCH,POSTOP,Post-Op Outcomes,POSTOPG,12,LOSPO,,Post-op length of stay (calculated),calc,0,days,,,,No,always,,if (SURG.INTRAOP.SURGDAT == null || DSCHDAT == null) return null; return Math.round((+DSCHDAT - +SURG.INTRAOP.SURGDAT) / 86400000);,,,,library
+D30,FU30,30-Day Status,FU30G,1,MORT30,,Status at 30 days after surgery,radio,,,,,M30,Yes,always,,,,Mt30Stat,same,library
+D30,FU30,30-Day Status,FU30G,2,READM30,,Readmitted within 30 days,radio,,,,,NY,Yes,always,,,,Readmit,related,library
+D30,FU30,30-Day Status,FU30G,3,FUDAT,,Date status confirmed,date,,,,,,Yes,always,,,,,,library
+AELOG,AE,Adverse Events,AEG,1,AETERM,,Adverse event (verbatim),text,,,,,,Yes,always,,,AETERM,,,library
+AELOG,AE,Adverse Events,AEG,2,AESTDAT,,Start date,date,,,,,,Yes,always,,,AESTDAT,,,library
+AELOG,AE,Adverse Events,AEG,3,AEONGO,,Ongoing,radio,,,,,NY,Yes,always,,,AEONGO,,,library
+AELOG,AE,Adverse Events,AEG,4,AEENDAT,,End date,date,,,,,,Yes,simple: AEONGO is N,(AEONGO == 'N'),,AEENDAT,,,library
+AELOG,AE,Adverse Events,AEG,5,AESEV,,Severity,radio,,,,,AESEV,Yes,always,,,AESEV,,,library
+AELOG,AE,Adverse Events,AEG,6,AESER,,Serious,radio,,,,,NY,Yes,always,,,AESER,,,library
+AELOG,AE,Adverse Events,AEG,7,AESDTH,,Resulted in death,radio,,,,,NY,Yes,simple: AESER is Y,(AESER == 'Y'),,AESDTH,,,library
+AELOG,AE,Adverse Events,AEG,8,AESLIFE,,Life-threatening,radio,,,,,NY,Yes,simple: AESER is Y,(AESER == 'Y'),,AESLIFE,,,library
+AELOG,AE,Adverse Events,AEG,9,AESHOSP,,Required or prolonged hospitalization,radio,,,,,NY,Yes,simple: AESER is Y,(AESER == 'Y'),,AESHOSP,,,library
+AELOG,AE,Adverse Events,AEG,10,AESDISAB,,Persistent or significant disability,radio,,,,,NY,Yes,simple: AESER is Y,(AESER == 'Y'),,AESDISAB,,,library
+AELOG,AE,Adverse Events,AEG,11,AESCONG,,Congenital anomaly or birth defect,radio,,,,,NY,Yes,simple: AESER is Y,(AESER == 'Y'),,AESCONG,,,library
+AELOG,AE,Adverse Events,AEG,12,AESMIE,,Other medically important event,radio,,,,,NY,Yes,simple: AESER is Y,(AESER == 'Y'),,AESMIE,,,library
+AELOG,AE,Adverse Events,AEG,13,AEREL,,Relationship to study procedure,radio,,,,,AEREL,Yes,always,,,AEREL,,,library
+AELOG,AE,Adverse Events,AEG,14,AEOUT,,Outcome,radio,,,,,AEOUT,Yes,always,,,AEOUT,,,library
+EOS,DS,Study Completion,DSG,1,DSDECOD,,Completion status,radio,,,,,NCOMPLT,Yes,always,,,DSDECOD,,,library
+EOS,DS,Study Completion,DSG,2,DSSTDAT,,Date of completion or discontinuation,date,,,,,,Yes,always,,,DSSTDAT,,,library
+EOS,DS,Study Completion,DSG,3,DSTERM,,"Reason, if other",text,,,,,,Yes,simple: DSDECOD is OTHER,(DSDECOD == 'OTHER'),,DSTERM,,,library

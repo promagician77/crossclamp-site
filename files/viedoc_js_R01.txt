@@ -1,0 +1,68 @@
+// R-01 Acute kidney injury after cardiac surgery with bypass, design version 1.1
+// Viedoc-style JavaScript for every data check, visibility condition and function in this design.
+// Generated from the library; run against the UAT rows in uat_R01.csv.
+
+// ADM.PREOP.VSBMI function logic
+if (WEIGHT == null || HEIGHT == null) return null;
+return Math.round((WEIGHT / ((HEIGHT / 100) * (HEIGHT / 100))) * 10) / 10;
+
+// ADM.PREOP.CRCL function logic
+if (ADM.DM.DMAGE == null || WEIGHT == null || CREAT == null || ADM.DM.SEX == null || CREAT <= 0) return null;
+return Math.round((140 - ADM.DM.DMAGE) * WEIGHT * (ADM.DM.SEX == 'F' ? 0.85 : 1) / (72 * CREAT) * 10) / 10;
+
+// ADM.PREOP.ES2 function logic
+if (ADM.DM.DMAGE == null || ADM.DM.SEX == null || DIALYS == null || CRCL == null || ECA == null || POORMOB == null || PRVCSURG == null || CLD == null || ACTENDO == null || CRITPRE == null || DIABETES == null || NYHA == null || CCS4 == null || LVEF == null || RECMI == null || PHTN == null || URGENCY == null || WEIGHTINT == null || AORTA == null) return null;
+var lp = -5.324537;
+lp += 0.0285181 * (ADM.DM.DMAGE <= 60 ? 1 : ADM.DM.DMAGE - 59);
+if (ADM.DM.SEX == 'F') lp += 0.2196434;
+if (DIALYS == 'Y') lp += 0.6421508; else if (CRCL <= 50) lp += 0.8592256; else if (CRCL <= 85) lp += 0.303553;
+if (ECA == 'Y') lp += 0.5360268;
+if (POORMOB == 'Y') lp += 0.2407181;
+if (PRVCSURG == 'Y') lp += 1.118599;
+if (CLD == 'Y') lp += 0.1886564;
+if (ACTENDO == 'Y') lp += 0.6194522;
+if (CRITPRE == 'Y') lp += 1.086517;
+if (DIABETES == 'INSULIN') lp += 0.3542749;
+if (NYHA == '2') lp += 0.1070545; else if (NYHA == '3') lp += 0.2958358; else if (NYHA == '4') lp += 0.5597929;
+if (CCS4 == 'Y') lp += 0.2226147;
+if (LVEF <= 20) lp += 0.9346919; else if (LVEF <= 30) lp += 0.8084096; else if (LVEF <= 50) lp += 0.3150652;
+if (RECMI == 'Y') lp += 0.1528943;
+if (PHTN == 'MOD') lp += 0.1788899; else if (PHTN == 'SEV') lp += 0.3491475;
+if (URGENCY == 'URGENT') lp += 0.3174673; else if (URGENCY == 'EMERG') lp += 0.7039121; else if (URGENCY == 'SALV') lp += 1.362947;
+if (WEIGHTINT == 'ONENON') lp += 0.0062118; else if (WEIGHTINT == 'TWO') lp += 0.5521478; else if (WEIGHTINT == 'THREEPL') lp += 0.9724533;
+if (AORTA == 'Y') lp += 0.6527205;
+return Math.round(10000 / (1 + Math.exp(-lp))) / 100;
+
+// ADM.PREOP data check ADM_LE_SURG on ADMDAT: "Admission date is after the date of surgery."
+ADMDAT == null || ADM.INTRAOP.SURGDAT == null || (+ADMDAT <= +ADM.INTRAOP.SURGDAT)
+
+// ADM.PREOP data check BMI_PLAUS on WEIGHT: "BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height."
+VSBMI == null || ((VSBMI >= 13) && (VSBMI <= 70))
+
+// ADM.PREOP data check PHTN_PASP on PHTN: "Pulmonary hypertension band does not match the measured PA systolic pressure."
+PASP == null || PHTN == null || (((PASP < 31) && (PHTN == 'NO')) || ((PASP >= 31) && (PASP <= 55) && (PHTN == 'MOD')) || ((PASP > 55) && (PHTN == 'SEV')))
+
+// ADM.INTRAOP data check XCL_LE_CPB on XCLAMP: "Cross-clamp time is longer than bypass time. Check both times."
+XCLAMP == null || CPBTIME == null || (XCLAMP <= CPBTIME)
+
+// ADM.INTRAOP data check CIRC_LE_CPB on CIRCTIME: "Circulatory arrest time is longer than bypass time."
+CIRCTIME == null || CPBTIME == null || (CIRCTIME <= CPBTIME)
+
+// ADM.POSTOP.LOSPO function logic
+if (ADM.INTRAOP.SURGDAT == null || DSCHDAT == null) return null;
+return Math.round((+DSCHDAT - +ADM.INTRAOP.SURGDAT) / 86400000);
+
+// ADM.POSTOP data check DSCH_GE_SURG on DSCHDAT: "Discharge date is before the date of surgery."
+DSCHDAT == null || ADM.INTRAOP.SURGDAT == null || (+DSCHDAT >= +ADM.INTRAOP.SURGDAT)
+
+// ADM.POSTOP data check DTH_EQ_DSCH on DTHDAT: "Died in hospital: date of death should equal the discharge date."
+DTHDAT == null || DSCHDAT == null || (+DTHDAT == +DSCHDAT)
+
+// ADM.POSTOP data check RRT_AKI3 on AKISTG: "New dialysis is Yes, so the KDIGO stage must be 3."
+NEWRRT == null || AKISTG == null || (!((NEWRRT == 'Y')) || ((AKISTG == '3')))
+
+// ADM.FU30 data check FU_GE_SURG on FUDAT: "Status date is before the date of surgery."
+FUDAT == null || ADM.INTRAOP.SURGDAT == null || (+FUDAT >= +ADM.INTRAOP.SURGDAT)
+
+// ADM.FU30 data check M30_INHOSP on MORT30: "Died in hospital within 30 days of surgery: 30-day status must be Dead."
+ADM.POSTOP.DSCHSTAT == null || ADM.INTRAOP.SURGDAT == null || ADM.POSTOP.DTHDAT == null || MORT30 == null || (!(((ADM.POSTOP.DSCHSTAT == 'DEAD') && (Math.round((+ADM.POSTOP.DTHDAT - +ADM.INTRAOP.SURGDAT) / 86400000) <= 30))) || ((MORT30 == 'DEAD')))

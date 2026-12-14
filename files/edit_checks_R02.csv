@@ -1,0 +1,11 @@
+Event ID,Form ID,Check ID,On item,True constraint expression (JavaScript),Query message when false,Prevent form save
+ADM,PREOP,ADM_LE_SURG,ADMDAT,ADMDAT == null || ADM.INTRAOP.SURGDAT == null || (+ADMDAT <= +ADM.INTRAOP.SURGDAT),Admission date is after the date of surgery.,No
+ADM,PREOP,BMI_PLAUS,WEIGHT,VSBMI == null || ((VSBMI >= 13) && (VSBMI <= 70)),BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.,No
+ADM,PREOP,PHTN_PASP,PHTN,PASP == null || PHTN == null || (((PASP < 31) && (PHTN == 'NO')) || ((PASP >= 31) && (PASP <= 55) && (PHTN == 'MOD')) || ((PASP > 55) && (PHTN == 'SEV'))),Pulmonary hypertension band does not match the measured PA systolic pressure.,No
+ADM,INTRAOP,XCL_LE_CPB,XCLAMP,XCLAMP == null || CPBTIME == null || (XCLAMP <= CPBTIME),Cross-clamp time is longer than bypass time. Check both times.,No
+ADM,INTRAOP,CIRC_LE_CPB,CIRCTIME,CIRCTIME == null || CPBTIME == null || (CIRCTIME <= CPBTIME),Circulatory arrest time is longer than bypass time.,No
+ADM,POSTOP,DSCH_GE_SURG,DSCHDAT,DSCHDAT == null || ADM.INTRAOP.SURGDAT == null || (+DSCHDAT >= +ADM.INTRAOP.SURGDAT),Discharge date is before the date of surgery.,No
+ADM,POSTOP,DTH_EQ_DSCH,DTHDAT,DTHDAT == null || DSCHDAT == null || (+DTHDAT == +DSCHDAT),Died in hospital: date of death should equal the discharge date.,No
+ADM,POSTOP,RRT_AKI3,AKISTG,NEWRRT == null || AKISTG == null || (!((NEWRRT == 'Y')) || ((AKISTG == '3'))),"New dialysis is Yes, so the KDIGO stage must be 3.",No
+ADM,FU30,FU_GE_SURG,FUDAT,FUDAT == null || ADM.INTRAOP.SURGDAT == null || (+FUDAT >= +ADM.INTRAOP.SURGDAT),Status date is before the date of surgery.,No
+ADM,FU30,M30_INHOSP,MORT30,ADM.POSTOP.DSCHSTAT == null || ADM.INTRAOP.SURGDAT == null || ADM.POSTOP.DTHDAT == null || MORT30 == null || (!(((ADM.POSTOP.DSCHSTAT == 'DEAD') && (Math.round((+ADM.POSTOP.DTHDAT - +ADM.INTRAOP.SURGDAT) / 86400000) <= 30))) || ((MORT30 == 'DEAD'))),Died in hospital within 30 days of surgery: 30-day status must be Dead.,No

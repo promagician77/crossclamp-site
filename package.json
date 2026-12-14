@@ -1,0 +1,6 @@
+{
+  "name": "cardiac-ecrf-library-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static site, no build step"
+}

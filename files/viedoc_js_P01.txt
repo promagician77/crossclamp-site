@@ -1,0 +1,95 @@
+// P-01 Prospective device study with 30-day follow-up, design version 1.0
+// Viedoc-style JavaScript for every data check, visibility condition and function in this design.
+// Generated from the library; run against the UAT rows in uat_P01.csv.
+
+// SCR.DM data check AGE_DOB on DMAGE: "Age does not match date of birth and date of surgery. Check both dates."
+(function () { function ageAt(b, d) { var a = d.getFullYear() - b.getFullYear(); if (d.getMonth() < b.getMonth() || (d.getMonth() == b.getMonth() && d.getDate() < b.getDate())) a--; return a; } return DMAGE == null || BRTHDAT == null || SURG.INTRAOP.SURGDAT == null || (DMAGE == ageAt(BRTHDAT, SURG.INTRAOP.SURGDAT)); })()
+
+// SCR.ELIG data check CONS_LE_SURG on CONSDAT: "Consent date is after the date of surgery."
+CONSDAT == null || SURG.INTRAOP.SURGDAT == null || (+CONSDAT <= +SURG.INTRAOP.SURGDAT)
+
+// SCR.ELIG data check ELIG_MET on EXCL01: "The subject does not meet eligibility. Confirm with the investigator before continuing."
+INCL01 == null || INCL02 == null || EXCL01 == null || ((INCL01 == 'Y') && (INCL02 == 'Y') && (EXCL01 == 'N'))
+
+// SCR.PREOP.VSBMI function logic
+if (WEIGHT == null || HEIGHT == null) return null;
+return Math.round((WEIGHT / ((HEIGHT / 100) * (HEIGHT / 100))) * 10) / 10;
+
+// SCR.PREOP.CRCL function logic
+if (SCR.DM.DMAGE == null || WEIGHT == null || CREAT == null || SCR.DM.SEX == null || CREAT <= 0) return null;
+return Math.round((140 - SCR.DM.DMAGE) * WEIGHT * (SCR.DM.SEX == 'F' ? 0.85 : 1) / (72 * CREAT) * 10) / 10;
+
+// SCR.PREOP.ES2 function logic
+if (SCR.DM.DMAGE == null || SCR.DM.SEX == null || DIALYS == null || CRCL == null || ECA == null || POORMOB == null || PRVCSURG == null || CLD == null || ACTENDO == null || CRITPRE == null || DIABETES == null || NYHA == null || CCS4 == null || LVEF == null || RECMI == null || PHTN == null || URGENCY == null || WEIGHTINT == null || AORTA == null) return null;
+var lp = -5.324537;
+lp += 0.0285181 * (SCR.DM.DMAGE <= 60 ? 1 : SCR.DM.DMAGE - 59);
+if (SCR.DM.SEX == 'F') lp += 0.2196434;
+if (DIALYS == 'Y') lp += 0.6421508; else if (CRCL <= 50) lp += 0.8592256; else if (CRCL <= 85) lp += 0.303553;
+if (ECA == 'Y') lp += 0.5360268;
+if (POORMOB == 'Y') lp += 0.2407181;
+if (PRVCSURG == 'Y') lp += 1.118599;
+if (CLD == 'Y') lp += 0.1886564;
+if (ACTENDO == 'Y') lp += 0.6194522;
+if (CRITPRE == 'Y') lp += 1.086517;
+if (DIABETES == 'INSULIN') lp += 0.3542749;
+if (NYHA == '2') lp += 0.1070545; else if (NYHA == '3') lp += 0.2958358; else if (NYHA == '4') lp += 0.5597929;
+if (CCS4 == 'Y') lp += 0.2226147;
+if (LVEF <= 20) lp += 0.9346919; else if (LVEF <= 30) lp += 0.8084096; else if (LVEF <= 50) lp += 0.3150652;
+if (RECMI == 'Y') lp += 0.1528943;
+if (PHTN == 'MOD') lp += 0.1788899; else if (PHTN == 'SEV') lp += 0.3491475;
+if (URGENCY == 'URGENT') lp += 0.3174673; else if (URGENCY == 'EMERG') lp += 0.7039121; else if (URGENCY == 'SALV') lp += 1.362947;
+if (WEIGHTINT == 'ONENON') lp += 0.0062118; else if (WEIGHTINT == 'TWO') lp += 0.5521478; else if (WEIGHTINT == 'THREEPL') lp += 0.9724533;
+if (AORTA == 'Y') lp += 0.6527205;
+return Math.round(10000 / (1 + Math.exp(-lp))) / 100;
+
+// SCR.PREOP data check ADM_LE_SURG on ADMDAT: "Admission date is after the date of surgery."
+ADMDAT == null || SURG.INTRAOP.SURGDAT == null || (+ADMDAT <= +SURG.INTRAOP.SURGDAT)
+
+// SCR.PREOP data check BMI_PLAUS on WEIGHT: "BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height."
+VSBMI == null || ((VSBMI >= 13) && (VSBMI <= 70))
+
+// SCR.PREOP data check PHTN_PASP on PHTN: "Pulmonary hypertension band does not match the measured PA systolic pressure."
+PASP == null || PHTN == null || (((PASP < 31) && (PHTN == 'NO')) || ((PASP >= 31) && (PASP <= 55) && (PHTN == 'MOD')) || ((PASP > 55) && (PHTN == 'SEV')))
+
+// SURG.INTRAOP data check XCL_LE_CPB on XCLAMP: "Cross-clamp time is longer than bypass time. Check both times."
+XCLAMP == null || CPBTIME == null || (XCLAMP <= CPBTIME)
+
+// SURG.INTRAOP data check CIRC_LE_CPB on CIRCTIME: "Circulatory arrest time is longer than bypass time."
+CIRCTIME == null || CPBTIME == null || (CIRCTIME <= CPBTIME)
+
+// DSCH.POSTOP.LOSPO function logic
+if (SURG.INTRAOP.SURGDAT == null || DSCHDAT == null) return null;
+return Math.round((+DSCHDAT - +SURG.INTRAOP.SURGDAT) / 86400000);
+
+// DSCH.POSTOP data check DSCH_GE_SURG on DSCHDAT: "Discharge date is before the date of surgery."
+DSCHDAT == null || SURG.INTRAOP.SURGDAT == null || (+DSCHDAT >= +SURG.INTRAOP.SURGDAT)
+
+// DSCH.POSTOP data check DTH_EQ_DSCH on DTHDAT: "Died in hospital: date of death should equal the discharge date."
+DTHDAT == null || DSCHDAT == null || (+DTHDAT == +DSCHDAT)
+
+// DSCH.POSTOP data check RRT_AKI3 on AKISTG: "New dialysis is Yes, so the KDIGO stage must be 3."
+NEWRRT == null || AKISTG == null || (!((NEWRRT == 'Y')) || ((AKISTG == '3')))
+
+// D30.FU30 data check FU_GE_SURG on FUDAT: "Status date is before the date of surgery."
+FUDAT == null || SURG.INTRAOP.SURGDAT == null || (+FUDAT >= +SURG.INTRAOP.SURGDAT)
+
+// D30.FU30 data check M30_INHOSP on MORT30: "Died in hospital within 30 days of surgery: 30-day status must be Dead."
+DSCH.POSTOP.DSCHSTAT == null || SURG.INTRAOP.SURGDAT == null || DSCH.POSTOP.DTHDAT == null || MORT30 == null || (!(((DSCH.POSTOP.DSCHSTAT == 'DEAD') && (Math.round((+DSCH.POSTOP.DTHDAT - +SURG.INTRAOP.SURGDAT) / 86400000) <= 30))) || ((MORT30 == 'DEAD')))
+
+// AELOG.AE data check AEEND_GE_ST on AEENDAT: "End date is before the start date."
+AEENDAT == null || AESTDAT == null || (+AEENDAT >= +AESTDAT)
+
+// AELOG.AE data check AE_SER_CRIT on AESER: "Serious is Yes: tick at least one seriousness criterion."
+AESER == null || (!((AESER == 'Y')) || (((AESDTH == 'Y') || (AESLIFE == 'Y') || (AESHOSP == 'Y') || (AESDISAB == 'Y') || (AESCONG == 'Y') || (AESMIE == 'Y'))))
+
+// AELOG.AE data check AE_DTH_FATAL on AEOUT: "Resulted in death is Yes, so the outcome must be Fatal."
+AESDTH == null || AEOUT == null || (!((AESDTH == 'Y')) || ((AEOUT == 'FATAL')))
+
+// AELOG.AE data check AE_FATAL_DTH on AESDTH: "Outcome is Fatal: mark the event serious with Resulted in death."
+AEOUT == null || (!((AEOUT == 'FATAL')) || (((AESER == 'Y') && (AESDTH == 'Y'))))
+
+// AELOG.AE data check AE_ONGO_OUT on AEOUT: "An ongoing event cannot have a recovered or fatal outcome."
+AEONGO == null || AEOUT == null || (!((AEONGO == 'Y')) || (!(['RECOV', 'RECSEQ', 'FATAL'].indexOf(String(AEOUT)) >= 0)))
+
+// EOS.DS data check DS_GE_SURG on DSSTDAT: "Completion date is before the date of surgery."
+DSSTDAT == null || SURG.INTRAOP.SURGDAT == null || (+DSSTDAT >= +SURG.INTRAOP.SURGDAT)

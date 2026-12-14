@@ -1,0 +1,81 @@
+Code list,Name,Order,Code,Label,CDISC submission value,CDISC CT code
+NY,No / Yes,1,N,No,N,C66742
+NY,No / Yes,2,Y,Yes,Y,C66742
+SEX,Sex,1,F,Female,F,C66731
+SEX,Sex,2,M,Male,M,C66731
+SEX,Sex,3,U,Unknown,U,C66731
+ETHNIC,Ethnicity,1,HISP,Hispanic or Latino,HISPANIC OR LATINO,C66790
+ETHNIC,Ethnicity,2,NHISP,Not Hispanic or Latino,NOT HISPANIC OR LATINO,C66790
+ETHNIC,Ethnicity,3,NR,Not reported,NOT REPORTED,C66790
+ETHNIC,Ethnicity,4,UNK,Unknown,UNKNOWN,C66790
+RACE,Race,1,AIAN,American Indian or Alaska Native,AMERICAN INDIAN OR ALASKA NATIVE,C74457
+RACE,Race,2,ASIAN,Asian,ASIAN,C74457
+RACE,Race,3,BLACK,Black or African American,BLACK OR AFRICAN AMERICAN,C74457
+RACE,Race,4,NHPI,Native Hawaiian or Other Pacific Islander,NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER,C74457
+RACE,Race,5,WHITE,White,WHITE,C74457
+RACE,Race,6,NR,Not reported,NOT REPORTED,C74457
+RACE,Race,7,UNK,Unknown,UNKNOWN,C74457
+DIAB,Diabetes treatment,1,NONE,No diabetes,,
+DIAB,Diabetes treatment,2,DIET,Diet only,,
+DIAB,Diabetes treatment,3,ORAL,Oral or non-insulin injectable,,
+DIAB,Diabetes treatment,4,INSULIN,Insulin,,
+NYHA,NYHA class,1,1,I: no symptoms on moderate exertion,,
+NYHA,NYHA class,2,2,II: symptoms on moderate exertion,,
+NYHA,NYHA class,3,3,III: symptoms on light exertion,,
+NYHA,NYHA class,4,4,IV: symptoms at rest,,
+PHT,PA systolic pressure band,1,NO,Below 31 mmHg or not elevated,,
+PHT,PA systolic pressure band,2,MOD,31 to 55 mmHg,,
+PHT,PA systolic pressure band,3,SEV,Above 55 mmHg,,
+URG,Urgency,1,ELECT,Elective,,
+URG,Urgency,2,URGENT,Urgent (same admission),,
+URG,Urgency,3,EMERG,Emergency (before next working day),,
+URG,Urgency,4,SALV,Salvage,,
+WOI,Weight of intervention,1,CABG,Isolated CABG,,
+WOI,Weight of intervention,2,ONENON,Single non-CABG major procedure,,
+WOI,Weight of intervention,3,TWO,Two major procedures,,
+WOI,Weight of intervention,4,THREEPL,Three or more major procedures,,
+PROC,Procedures performed,1,CABG,Coronary bypass,,
+PROC,Procedures performed,2,AVR,Aortic valve replacement,,
+PROC,Procedures performed,3,AVREP,Aortic valve repair,,
+PROC,Procedures performed,4,MVR,Mitral valve replacement,,
+PROC,Procedures performed,5,MVREP,Mitral valve repair,,
+PROC,Procedures performed,6,TVSURG,Tricuspid valve surgery,,
+PROC,Procedures performed,7,ROOT,Aortic root,,
+PROC,Procedures performed,8,ASCAO,Ascending aorta,,
+PROC,Procedures performed,9,ARCH,Aortic arch,,
+PROC,Procedures performed,10,OTHER,Other cardiac procedure,,
+AKI,AKI stage (KDIGO),1,0,No AKI,,
+AKI,AKI stage (KDIGO),2,1,Stage 1,,
+AKI,AKI stage (KDIGO),3,2,Stage 2,,
+AKI,AKI stage (KDIGO),4,3,Stage 3 (includes new dialysis),,
+DSTAT,Status at discharge,1,ALIVE,Alive,,
+DSTAT,Status at discharge,2,DEAD,Dead,,
+M30,Status at 30 days,1,ALIVE,Alive,,
+M30,Status at 30 days,2,DEAD,Dead,,
+M30,Status at 30 days,3,UNK,Unknown,,
+AESEV,Severity,1,MILD,Mild,MILD,C66769
+AESEV,Severity,2,MOD,Moderate,MODERATE,C66769
+AESEV,Severity,3,SEV,Severe,SEVERE,C66769
+AEREL,Relationship to study procedure,1,NOT,Not related,,
+AEREL,Relationship to study procedure,2,UNLIK,Unlikely,,
+AEREL,Relationship to study procedure,3,POSS,Possible,,
+AEREL,Relationship to study procedure,4,PROB,Probable,,
+AEREL,Relationship to study procedure,5,DEF,Definite,,
+AEOUT,Outcome,1,RECOV,Recovered or resolved,RECOVERED/RESOLVED,C66768
+AEOUT,Outcome,2,RECSEQ,Recovered with sequelae,RECOVERED/RESOLVED WITH SEQUELAE,C66768
+AEOUT,Outcome,3,RECING,Recovering or resolving,RECOVERING/RESOLVING,C66768
+AEOUT,Outcome,4,NOTREC,Not recovered or not resolved,NOT RECOVERED/NOT RESOLVED,C66768
+AEOUT,Outcome,5,FATAL,Fatal,FATAL,C66768
+AEOUT,Outcome,6,UNK,Unknown,UNKNOWN,C66768
+NCOMPLT,Completion status,1,COMPL,Completed,COMPLETED,C66727
+NCOMPLT,Completion status,2,WDSUBJ,Withdrawal by subject,WITHDRAWAL BY SUBJECT,C66727
+NCOMPLT,Completion status,3,DEATH,Death,DEATH,C66727
+NCOMPLT,Completion status,4,LOST,Lost to follow-up,LOST TO FOLLOW-UP,C66727
+NCOMPLT,Completion status,5,OTHER,Other,OTHER,C66727
+DISSECT,Aortic dissection,1,NONE,No dissection,,
+DISSECT,Aortic dissection,2,TYPEA,Stanford type A,,
+DISSECT,Aortic dissection,3,TYPEB,Stanford type B,,
+EXTENT,Extent of aortic repair,1,ROOT,Root,,
+EXTENT,Extent of aortic repair,2,ASC,Ascending only,,
+EXTENT,Extent of aortic repair,3,HEMI,Hemiarch,,
+EXTENT,Extent of aortic repair,4,TOTAL,Total arch,,

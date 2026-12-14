@@ -1,0 +1,20 @@
+Event ID,Form ID,Check ID,On item,True constraint expression (JavaScript),Query message when false,Prevent form save
+SCR,DM,AGE_DOB,DMAGE,"(function () { function ageAt(b, d) { var a = d.getFullYear() - b.getFullYear(); if (d.getMonth() < b.getMonth() || (d.getMonth() == b.getMonth() && d.getDate() < b.getDate())) a--; return a; } return DMAGE == null || BRTHDAT == null || SURG.INTRAOP.SURGDAT == null || (DMAGE == ageAt(BRTHDAT, SURG.INTRAOP.SURGDAT)); })()",Age does not match date of birth and date of surgery. Check both dates.,No
+SCR,ELIG,CONS_LE_SURG,CONSDAT,CONSDAT == null || SURG.INTRAOP.SURGDAT == null || (+CONSDAT <= +SURG.INTRAOP.SURGDAT),Consent date is after the date of surgery.,No
+SCR,ELIG,ELIG_MET,EXCL01,INCL01 == null || INCL02 == null || EXCL01 == null || ((INCL01 == 'Y') && (INCL02 == 'Y') && (EXCL01 == 'N')),The subject does not meet eligibility. Confirm with the investigator before continuing.,No
+SCR,PREOP,ADM_LE_SURG,ADMDAT,ADMDAT == null || SURG.INTRAOP.SURGDAT == null || (+ADMDAT <= +SURG.INTRAOP.SURGDAT),Admission date is after the date of surgery.,No
+SCR,PREOP,BMI_PLAUS,WEIGHT,VSBMI == null || ((VSBMI >= 13) && (VSBMI <= 70)),BMI is outside 13 to 70. Check weight units (pounds entered as kg?) and height.,No
+SCR,PREOP,PHTN_PASP,PHTN,PASP == null || PHTN == null || (((PASP < 31) && (PHTN == 'NO')) || ((PASP >= 31) && (PASP <= 55) && (PHTN == 'MOD')) || ((PASP > 55) && (PHTN == 'SEV'))),Pulmonary hypertension band does not match the measured PA systolic pressure.,No
+SURG,INTRAOP,XCL_LE_CPB,XCLAMP,XCLAMP == null || CPBTIME == null || (XCLAMP <= CPBTIME),Cross-clamp time is longer than bypass time. Check both times.,No
+SURG,INTRAOP,CIRC_LE_CPB,CIRCTIME,CIRCTIME == null || CPBTIME == null || (CIRCTIME <= CPBTIME),Circulatory arrest time is longer than bypass time.,No
+DSCH,POSTOP,DSCH_GE_SURG,DSCHDAT,DSCHDAT == null || SURG.INTRAOP.SURGDAT == null || (+DSCHDAT >= +SURG.INTRAOP.SURGDAT),Discharge date is before the date of surgery.,No
+DSCH,POSTOP,DTH_EQ_DSCH,DTHDAT,DTHDAT == null || DSCHDAT == null || (+DTHDAT == +DSCHDAT),Died in hospital: date of death should equal the discharge date.,No
+DSCH,POSTOP,RRT_AKI3,AKISTG,NEWRRT == null || AKISTG == null || (!((NEWRRT == 'Y')) || ((AKISTG == '3'))),"New dialysis is Yes, so the KDIGO stage must be 3.",No
+D30,FU30,FU_GE_SURG,FUDAT,FUDAT == null || SURG.INTRAOP.SURGDAT == null || (+FUDAT >= +SURG.INTRAOP.SURGDAT),Status date is before the date of surgery.,No
+D30,FU30,M30_INHOSP,MORT30,DSCH.POSTOP.DSCHSTAT == null || SURG.INTRAOP.SURGDAT == null || DSCH.POSTOP.DTHDAT == null || MORT30 == null || (!(((DSCH.POSTOP.DSCHSTAT == 'DEAD') && (Math.round((+DSCH.POSTOP.DTHDAT - +SURG.INTRAOP.SURGDAT) / 86400000) <= 30))) || ((MORT30 == 'DEAD'))),Died in hospital within 30 days of surgery: 30-day status must be Dead.,No
+AELOG,AE,AEEND_GE_ST,AEENDAT,AEENDAT == null || AESTDAT == null || (+AEENDAT >= +AESTDAT),End date is before the start date.,No
+AELOG,AE,AE_SER_CRIT,AESER,AESER == null || (!((AESER == 'Y')) || (((AESDTH == 'Y') || (AESLIFE == 'Y') || (AESHOSP == 'Y') || (AESDISAB == 'Y') || (AESCONG == 'Y') || (AESMIE == 'Y')))),Serious is Yes: tick at least one seriousness criterion.,No
+AELOG,AE,AE_DTH_FATAL,AEOUT,AESDTH == null || AEOUT == null || (!((AESDTH == 'Y')) || ((AEOUT == 'FATAL'))),"Resulted in death is Yes, so the outcome must be Fatal.",No
+AELOG,AE,AE_FATAL_DTH,AESDTH,AEOUT == null || (!((AEOUT == 'FATAL')) || (((AESER == 'Y') && (AESDTH == 'Y')))),Outcome is Fatal: mark the event serious with Resulted in death.,No
+AELOG,AE,AE_ONGO_OUT,AEOUT,"AEONGO == null || AEOUT == null || (!((AEONGO == 'Y')) || (!(['RECOV', 'RECSEQ', 'FATAL'].indexOf(String(AEOUT)) >= 0)))",An ongoing event cannot have a recovered or fatal outcome.,No
+EOS,DS,DS_GE_SURG,DSSTDAT,DSSTDAT == null || SURG.INTRAOP.SURGDAT == null || (+DSSTDAT >= +SURG.INTRAOP.SURGDAT),Completion date is before the date of surgery.,No
